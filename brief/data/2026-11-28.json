@@ -1,0 +1,184 @@
+{
+ "date": "2026-11-28",
+ "generated": "2026-11-28T21:49:05Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Nvidia CEO黄仁勋将访华盛顿受议员质询",
+     "d": "Nvidia新任回归CEO黄仁勋下周将前往华盛顿，与美国立法者就公司业务接受严厉提问。此行可能影响对AI芯片行业的监管环境。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "数学家核查AI是否破解百年难题",
+     "d": "研究人员正在确认人工智能是否真的解决了一项已存在百年的数学难题。若属实，将展示AI在科研突破方面的潜在力量。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "亚洲高度依赖Nvidia AI，股市波动显现风险",
+     "d": "Nvidia股价剧涨后因监管和政治担忧回落，使日本、韩国、台湾等亚洲股指大幅波动；这些地区在芯片生产和AI投资上高度依赖Nvidia。此情形凸显AI产业链的地区性风险敞口。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "11/27 周五 收盘：标普500 ETF（SPY）+1.62%，纳指100 ETF（QQQ）+2.69%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.8；64% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：COHR +14.1%、LITE +8.0%、STX +7.9%；跌幅最大：VRTX -5.2%、SNDK -2.7%、PODD -2.6%",
+     "d": "扫描范围约 513 只股票（标普 500 为主）。信息技术、医疗保健 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "11/30 周一的重要财报：RBRK（盘后）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：EIA 原油库存（11/26 周四）",
+     "d": "Crude Oil Inventories 实际 1.109M（预期 2.000M，前值 3.380M）；Cushing Crude Oil Inventories 实际 -0.534M（预期 —，前值 -1.209M）。库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：JOLTS 职位空缺（重要性：中）",
+     "d": "劳动力市场松紧的指标，空缺下降代表就业降温，利好降息预期。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "台湾地方选举国民党夺回台北市",
+     "d": "在本周的地方选举中，国民党（KMT）击败民进党候选人，重新掌控台北市长职务，尽管民进党在全岛多数城市保持优势。台北的政治倾向可能影响两岸关系及地区稳定。",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "以色列空袭导致两名无国界医生在加沙死亡",
+     "d": "以色列军事行动导致人道组织人员遇难，可能加剧国际舆论压力并影响中东冲突的外交动态。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas"
+      }
+     ]
+    },
+    {
+     "t": "逾1200名移民抵达希腊克里特和加夫多斯两岛",
+     "d": "过去两天，约1200名来自北非的移民乘船抵达希腊克里特岛和加夫多斯岛，期间发现两具遗体。大规模入境加剧了欧盟在移民政策和人道救援方面的压力。",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/world/greece-retrieves-two-dead-migrants-rescues-41-near-crete-6589706"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "亚洲押注Nvidia后市走向未知",
+  "d": "Nvidia CEO的意外回归直接导致亚洲股市剧烈波动，揭示AI芯片供应链与市场情绪的高度联动，值得关注其对全球科技估值的连锁反应。"
+ },
+ "week": []
+}
