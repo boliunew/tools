@@ -1,36 +1,23 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-11-28T04:24:20Z",
- "date": "2026-11-27",
+ "generated": "2026-11-28T18:16:35Z",
+ "date": "2026-11-28",
  "engine": "edge",
- "total": 449.0,
- "short": 269.0,
+ "total": 387.2,
+ "short": 235.0,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611272023",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611281015",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "11月27日 星期五",
-   "dur": 10.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611272023",
+   "sub": "11月28日 星期六",
+   "dur": 11.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "周五了，坚持一下就周末了！11月27日，星期五，通勤电台准时上线。不想听的直接按下一首。"
-    }
-   ]
-  },
-  {
-   "id": "weather",
-   "title": "🌤️ 天气",
-   "sub": "Upland 阴天 82°/54°F",
-   "dur": 29.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611272023",
-   "text": [
-    {
-     "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏54度，12摄氏度，体感48度。傍晚5点下班大约华氏74度，23摄氏度，体感68度。白天最高82度，约28摄氏度；最低54度。基本不会下雨。白天空气质量良好，指数最高45。今天日落时间是傍晚4点41分。"
+     "t": "周末还出门，辛苦了。这里是你的通勤电台。今天是11月28日，星期六，方向盘上的下一首可以随时跳段。"
     }
    ]
   },
@@ -39,7 +26,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 35.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611272023",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
@@ -51,8 +38,8 @@
    "id": "pool",
    "title": "📈 股票池",
    "sub": "21 个候选",
-   "dur": 61.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611272023",
+   "dur": 61.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
@@ -60,7 +47,7 @@
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了500只股票，其中回踩金坑12个，血筹码6个，RSI2 超跌反弹3个。评分最高的三个是："
+     "t": "细节：一共扫描了499只股票，其中回踩金坑12个，血筹码6个，RSI2 超跌反弹3个。评分最高的三个是："
     },
     {
      "lang": "zh",
@@ -83,22 +70,30 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "今明两天清静",
-   "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611272023",
+   "sub": "2 件大事",
+   "dur": 26.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "今明两天没有重要经济数据，也没有千亿市值以上的公司发财报。"
+     "t": "12月1日，有2家大公司发财报。"
+    },
+    {
+     "lang": "zh",
+     "t": "BHP，代码 B H P，发财报。期权定价波动正负7.8%。标签：样本不足。"
+    },
+    {
+     "lang": "zh",
+     "t": "Marvell Technology，代码 M R V L，盘后发财报。期权定价波动正负13.5%。标签：大波动、利好出尽型。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · BBC · NPR",
-   "dur": 86.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611272023",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 63.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +101,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：为什么在也门北部，即使有粮食出售，仍有家庭挨饿？。"
+     "t": "第1条，来自BBC，科学，难度B2。"
     },
     {
      "lang": "en",
-     "t": "Why are families going hungry in northern Yemen even where food is on sale?"
+     "t": "Tribute to farmer who 'saved rare cattle breed'"
     },
     {
      "lang": "en",
-     "t": "Flour and oil still reach markets in Hodeidah and Sanaa."
+     "t": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，国际，难度B2。大意是：“我们不能那么轻易地放弃”：感恩节游行重新安排后，游行乐队争相筹集费用。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。"
     },
     {
      "lang": "en",
-     "t": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged"
+     "t": "Parts of US clean up after Thanksgiving storm lashes East Coast"
     },
     {
      "lang": "en",
-     "t": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
+     "t": "Power is being slowly restored to hundreds of thousands of customers following a round of heavy wind, rain and snow."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。大意是：感恩节风暴袭击东海岸。此外，黑色星期五的销售额将创下历史新高。"
+     "t": "第3条，来自NPR，综合，难度B2。"
     },
     {
      "lang": "en",
-     "t": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels"
+     "t": "Sudan's lost generation: War is stealing the childhood of millions"
     },
     {
      "lang": "en",
-     "t": "A powerful storm knocked out power for nearly 1 million customers and flooded streets."
+     "t": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "tradition · el martes",
-   "dur": 33.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611272023",
+   "sub": "breeze · la bufanda",
+   "dur": 30.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +150,15 @@
     },
     {
      "lang": "en",
-     "t": "tradition"
+     "t": "breeze"
     },
     {
      "lang": "zh",
-     "t": "意思是：传统。拼写是："
+     "t": "意思是：微风。拼写是："
     },
     {
      "lang": "en",
-     "t": "t, r, a, d, i, t, i, o, n"
+     "t": "b, r, e, e, z, e"
     },
     {
      "lang": "zh",
@@ -171,7 +166,7 @@
     },
     {
      "lang": "en",
-     "t": "tradition"
+     "t": "breeze"
     },
     {
      "lang": "zh",
@@ -179,15 +174,15 @@
     },
     {
      "lang": "es",
-     "t": "el martes"
+     "t": "la bufanda"
     },
     {
      "lang": "zh",
-     "t": "意思是：星期二。跟着读一遍。"
+     "t": "意思是：围巾。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el martes"
+     "t": "la bufanda"
     }
    ]
   },
@@ -195,8 +190,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "习语",
-   "dur": 24.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611272023",
+   "dur": 25.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
@@ -204,11 +199,11 @@
     },
     {
      "lang": "en",
-     "t": "Don't cry over spilled milk"
+     "t": "burn the candle at both ends"
     },
     {
      "lang": "zh",
-     "t": "意思是：覆水难收。已经发生的事，难过也没用。"
+     "t": "意思是：蜡烛两头烧。没日没夜地透支自己。"
     },
     {
      "lang": "zh",
@@ -216,11 +211,11 @@
     },
     {
      "lang": "en",
-     "t": "We lost the game, but don't cry over spilled milk."
+     "t": "Working days and studying nights, she's burning the candle at both ends."
     },
     {
      "lang": "zh",
-     "t": "比赛输了，但覆水难收，别难过了。"
+     "t": "白天上班晚上读书，她在透支自己。"
     }
    ],
    "opt": true
@@ -228,61 +223,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "指挥倒车与安全",
-   "dur": 70.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611272023",
+   "sub": "和司机打交道",
+   "dur": 61.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：指挥倒车与安全。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：和司机打交道。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "请留在车里。"
+     "t": "请把单据拿到窗口。"
     },
     {
      "lang": "en",
-     "t": "Stay in your truck, please."
+     "t": "Please take your paperwork to the window."
     },
     {
      "lang": "en",
-     "t": "Stay in your truck, please."
+     "t": "Please take your paperwork to the window."
     },
     {
      "lang": "zh",
-     "t": "我在你后视镜里看不到你。"
+     "t": "抱歉让你久等了。"
     },
     {
      "lang": "en",
-     "t": "I can't see you in your mirror."
+     "t": "Sorry for the wait."
     },
     {
      "lang": "en",
-     "t": "I can't see you in your mirror."
+     "t": "Sorry for the wait."
     },
     {
      "lang": "zh",
-     "t": "等一下，有人在你后面走。"
+     "t": "可以走了。"
     },
     {
      "lang": "en",
-     "t": "Hold on, someone's walking behind you."
+     "t": "You're good to go."
     },
     {
      "lang": "en",
-     "t": "Hold on, someone's walking behind you."
+     "t": "You're good to go."
     },
     {
      "lang": "zh",
-     "t": "场内请慢行。"
+     "t": "路上小心。"
     },
     {
      "lang": "en",
-     "t": "Slow down in the yard, please."
+     "t": "Drive safe."
     },
     {
      "lang": "en",
-     "t": "Slow down in the yard, please."
+     "t": "Drive safe."
     },
     {
      "lang": "zh",
@@ -294,13 +289,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "多大的声音会伤耳朵",
-   "dur": 34.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611272023",
+   "sub": "煎鱼、煎豆腐不粘锅",
+   "dur": 18.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：多大的声音会伤耳朵。货场里的噪音和分贝。做法：分贝是对数刻度：每多 10 dB，声音能量是 10 倍，听起来大约响一倍；NIOSH 建议：85 dB 以上每天最多 8 小时，每多 3 dB 时间减半（88 dB 4 小时，91 dB 2 小时…）；卡车、叉车、气动扳手、倒车警报很多都在 85 dB 以上；要大声喊才能让一臂远的人听见，就说明已经够响了。"
+     "t": "今日一招：煎鱼、煎豆腐不粘锅。鱼皮完整，豆腐不碎。做法：鱼或豆腐用厨房纸把表面的水吸干；锅烧热再放油，油热了再下锅；下锅后别急着翻，等底面定型、晃锅能动了再翻。"
     }
    ],
    "opt": true
@@ -308,13 +303,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1895 · 1926 · 1978",
-   "dur": 23.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611272023",
+   "sub": "1963 · 1975 · 1989",
+   "dur": 17.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1895年，瑞典化学家阿尔弗雷德·诺贝尔在法国巴黎签署最后遗嘱，使用其大部分遗产设立诺贝尔奖。1926年，印度尼西亚共产党发动起义。1978年，苏联莫斯科克里姆林宫展开一项庞大的重修工程。"
+     "t": "历史上的今天。1963年，香港大屿山石壁水塘启用。1975年，东帝汶宣布独立。1989年，天鹅绒革命中，捷克斯洛伐克共产党宣布将废除一党专政制度。"
     }
    ],
    "opt": true
@@ -322,21 +317,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "洗儿戏作",
-   "dur": 28.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611272023",
+   "sub": "惠州一绝（食荔枝）",
+   "dur": 29.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：洗儿戏作。写于1083年，他46岁，在黄州。"
+     "t": "读一首苏轼：惠州一绝（食荔枝）。写于1096年，他59岁，在惠州。"
     },
     {
      "lang": "zh",
-     "t": "人皆养子望聪明，我被聪明误一生。惟愿孩儿愚且鲁，无灾无难到公卿。"
+     "t": "罗浮山下四时春，卢橘杨梅次第新。日啖荔枝三百颗，不辞长作岭南人。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：别人养孩子都希望他聪明，我却被「聪明」耽误了一辈子。只希望我的孩子又笨又迟钝，一辈子没灾没难，一路做到大官。"
+     "t": "白话意思是：罗浮山下一年四季都是春天，枇杷、杨梅一样接一样地成熟。每天吃上三百颗荔枝，我情愿一辈子做个岭南人。"
     }
    ],
    "opt": true
@@ -345,12 +340,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 6.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202611272023",
+   "dur": 5.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611281015",
    "text": [
     {
      "lang": "zh",
-     "t": "今天的通勤电台就到这里。开车注意安全，我们下次见！"
+     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
     }
    ]
   }
