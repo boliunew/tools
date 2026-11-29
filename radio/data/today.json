@@ -1,23 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-11-28T18:16:35Z",
- "date": "2026-11-28",
+ "generated": "2026-11-29T18:44:40Z",
+ "date": "2026-11-29",
  "engine": "edge",
- "total": 387.2,
- "short": 235.0,
+ "total": 425.5,
+ "short": 281.6,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611281015",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611291043",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "11月28日 星期六",
-   "dur": 11.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611281015",
+   "sub": "11月29日 星期日",
+   "dur": 9.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。这里是你的通勤电台。今天是11月28日，星期六，方向盘上的下一首可以随时跳段。"
+     "t": "周末还出门，辛苦了。星期日，11月29日。通勤电台陪你上路，按下一首可以跳段。"
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "🌤️ 天气",
+   "sub": "Upland 阴天 69°/51°F",
+   "dur": 27.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611291043",
+   "text": [
+    {
+     "lang": "zh",
+     "t": "Upland今天阴天。早上7点出门大约华氏51度，10摄氏度，体感46度。傍晚5点下班大约华氏63度，17摄氏度。白天最高69度，约21摄氏度；最低51度。基本不会下雨。白天空气质量中等，指数最高57。今天日落时间是傍晚4点41分。"
     }
    ]
   },
@@ -26,7 +39,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 35.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611281015",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
@@ -39,7 +52,7 @@
    "title": "📈 股票池",
    "sub": "21 个候选",
    "dur": 61.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611281015",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
@@ -72,7 +85,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "2 件大事",
    "dur": 26.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611281015",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
@@ -91,9 +104,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "BBC · Al Jazeera · NPR",
-   "dur": 63.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611281015",
+   "sub": "NPR · Al Jazeera · BBC",
+   "dur": 82.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
@@ -101,48 +114,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，科学，难度B2。"
+     "t": "第1条，来自NPR，综合，难度B2。大意是：海滩男孩乐队（Beach Boys）联合创始人迈克·洛夫（Mike Love）去世，享年85岁。"
     },
     {
      "lang": "en",
-     "t": "Tribute to farmer who 'saved rare cattle breed'"
+     "t": "Beach Boys co-founder Mike Love dies aged 85"
     },
     {
      "lang": "en",
-     "t": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire."
+     "t": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自Al Jazeera，国际，难度B2。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：西班牙投票，极右翼有望在半个世纪内首次进入政府。"
     },
     {
      "lang": "en",
-     "t": "Parts of US clean up after Thanksgiving storm lashes East Coast"
+     "t": "Spain votes as far right eyes first government role in half a century"
     },
     {
      "lang": "en",
-     "t": "Power is being slowly restored to hundreds of thousands of customers following a round of heavy wind, rain and snow."
+     "t": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。"
+     "t": "第3条，来自BBC，国际，难度B2。大意是：谷歌叫停比利时人工智能数据中心的“非法建设”。"
     },
     {
      "lang": "en",
-     "t": "Sudan's lost generation: War is stealing the childhood of millions"
+     "t": "Google halts 'illegal construction' of Belgian AI data centre"
     },
     {
      "lang": "en",
-     "t": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom."
+     "t": "The legal row comes as global backlash against data centres grows over environmental concerns."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "breeze · la bufanda",
-   "dur": 30.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611281015",
+   "sub": "heritage · el pecho",
+   "dur": 32.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
@@ -150,15 +163,15 @@
     },
     {
      "lang": "en",
-     "t": "breeze"
+     "t": "heritage"
     },
     {
      "lang": "zh",
-     "t": "意思是：微风。拼写是："
+     "t": "意思是：遗产。拼写是："
     },
     {
      "lang": "en",
-     "t": "b, r, e, e, z, e"
+     "t": "h, e, r, i, t, a, g, e"
     },
     {
      "lang": "zh",
@@ -166,7 +179,7 @@
     },
     {
      "lang": "en",
-     "t": "breeze"
+     "t": "heritage"
     },
     {
      "lang": "zh",
@@ -174,48 +187,40 @@
     },
     {
      "lang": "es",
-     "t": "la bufanda"
+     "t": "el pecho"
     },
     {
      "lang": "zh",
-     "t": "意思是：围巾。跟着读一遍。"
+     "t": "意思是：胸。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "la bufanda"
+     "t": "el pecho"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "习语",
-   "dur": 25.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611281015",
+   "sub": "口头禅",
+   "dur": 12.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一个地道习语。"
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "burn the candle at both ends"
+     "t": "literally"
     },
     {
      "lang": "zh",
-     "t": "意思是：蜡烛两头烧。没日没夜地透支自己。"
-    },
-    {
-     "lang": "zh",
-     "t": "例句："
+     "t": "意思是：简直；真的是"
     },
     {
      "lang": "en",
-     "t": "Working days and studying nights, she's burning the candle at both ends."
-    },
-    {
-     "lang": "zh",
-     "t": "白天上班晚上读书，她在透支自己。"
+     "t": "literally"
     }
    ],
    "opt": true
@@ -223,61 +228,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "和司机打交道",
-   "dur": 61.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611281015",
+   "sub": "仓库收发货",
+   "dur": 70.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：和司机打交道。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：仓库收发货。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "请把单据拿到窗口。"
+     "t": "你错过预约时间了。"
     },
     {
      "lang": "en",
-     "t": "Please take your paperwork to the window."
+     "t": "You missed your appointment."
     },
     {
      "lang": "en",
-     "t": "Please take your paperwork to the window."
+     "t": "You missed your appointment."
     },
     {
      "lang": "zh",
-     "t": "抱歉让你久等了。"
+     "t": "午饭后可以给你插进来。"
     },
     {
      "lang": "en",
-     "t": "Sorry for the wait."
+     "t": "We can fit you in after lunch."
     },
     {
      "lang": "en",
-     "t": "Sorry for the wait."
+     "t": "We can fit you in after lunch."
     },
     {
      "lang": "zh",
-     "t": "可以走了。"
+     "t": "到的时候封条完好。"
     },
     {
      "lang": "en",
-     "t": "You're good to go."
+     "t": "The seal was intact when it arrived."
     },
     {
      "lang": "en",
-     "t": "You're good to go."
+     "t": "The seal was intact when it arrived."
     },
     {
      "lang": "zh",
-     "t": "路上小心。"
+     "t": "好了，你可以开走了。"
     },
     {
      "lang": "en",
-     "t": "Drive safe."
+     "t": "We're done. You can pull out."
     },
     {
      "lang": "en",
-     "t": "Drive safe."
+     "t": "We're done. You can pull out."
     },
     {
      "lang": "zh",
@@ -289,13 +294,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "煎鱼、煎豆腐不粘锅",
-   "dur": 18.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611281015",
+   "sub": "沙漠长途的车上应急包",
+   "dur": 17.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：煎鱼、煎豆腐不粘锅。鱼皮完整，豆腐不碎。做法：鱼或豆腐用厨房纸把表面的水吸干；锅烧热再放油，油热了再下锅；下锅后别急着翻，等底面定型、晃锅能动了再翻。"
+     "t": "今日一招：沙漠长途的车上应急包。去拉斯维加斯这类路线。做法：每人至少一加仑水，再带点干粮；充电宝、手机线、手电筒；搭电线或便携启动电源、打气泵。"
     }
    ],
    "opt": true
@@ -303,13 +308,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1963 · 1975 · 1989",
-   "dur": 17.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611281015",
+   "sub": "1909 · 1945 · 1998",
+   "dur": 21.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1963年，香港大屿山石壁水塘启用。1975年，东帝汶宣布独立。1989年，天鹅绒革命中，捷克斯洛伐克共产党宣布将废除一党专政制度。"
+     "t": "历史上的今天。1909年，俄国小说家高尔基以“小资产阶级享乐主义”的罪名被革命党开除党籍。1945年，南斯拉夫联邦人民共和国宣告成立。1998年，瑞士公民投票，反对海洛因等毒品合法化。"
     }
    ],
    "opt": true
@@ -317,21 +322,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "惠州一绝（食荔枝）",
-   "dur": 29.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611281015",
+   "sub": "琴诗",
+   "dur": 23.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：惠州一绝（食荔枝）。写于1096年，他59岁，在惠州。"
+     "t": "读一首苏轼：琴诗。"
     },
     {
      "lang": "zh",
-     "t": "罗浮山下四时春，卢橘杨梅次第新。日啖荔枝三百颗，不辞长作岭南人。"
+     "t": "若言琴上有琴声，放在匣中何不鸣？若言声在指头上，何不于君指上听？"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：罗浮山下一年四季都是春天，枇杷、杨梅一样接一样地成熟。每天吃上三百颗荔枝，我情愿一辈子做个岭南人。"
+     "t": "白话意思是：如果说琴声在琴上，那把它放在盒子里，为什么不响？如果说琴声在手指上，那为什么不直接凑到你的手指上去听？"
     }
    ],
    "opt": true
@@ -340,12 +345,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611281015",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202611291043",
    "text": [
     {
      "lang": "zh",
-     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
