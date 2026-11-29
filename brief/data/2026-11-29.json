@@ -1,0 +1,185 @@
+{
+ "date": "2026-11-29",
+ "generated": "2026-11-29T21:52:10Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Nvidia CEO黄仁勋将赴华盛顿接受质询",
+     "d": "Nvidia重新任命的CEO黄仁勋下周将前往华盛顿，面对议员的严厉提问。此行显示美国监管机构对AI芯片巨头的关注升级，可能影响行业监管政策。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "数学家核实AI或突破百年难题",
+     "d": "数学界正在评估AI是否已解决一项已有百年历史的数学难题。若确认，标志着AI在理论科学中的突破，可能加速复杂问题的求解。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "OpenAI因前雇员被指窃密反诉苹果",
+     "d": "OpenAI在加州对苹果提起反诉，称苹果通过前员工盗取其机密资料并阻碍供应链合作。此案突显AI公司与传统硬件巨头在技术和知识产权上的激烈竞争。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "11/27 周五 收盘：标普500 ETF（SPY）+1.62%，纳指100 ETF（QQQ）+2.69%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.8；64% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：COHR +14.1%、LITE +8.0%、STX +7.9%；跌幅最大：VRTX -5.2%、SNDK -2.7%、PODD -2.6%",
+     "d": "扫描范围约 513 只股票（标普 500 为主）。信息技术、医疗保健 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "11/30 周一的重要财报：RBRK（盘后）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：EIA 原油库存（11/26 周四）",
+     "d": "Crude Oil Inventories 实际 1.109M（预期 2.000M，前值 3.380M）；Cushing Crude Oil Inventories 实际 -0.534M（预期 —，前值 -1.209M）。库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：JOLTS 职位空缺（重要性：中）",
+     "d": "劳动力市场松紧的指标，空缺下降代表就业降温，利好降息预期。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/4 周五 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "以色列政坛谈判未形成统一政府",
+     "d": "以色列反对派领袖埃森科特与总理内塔尼亚胡会晤两小时，讨论组建民族团结政府，但未达成明确结果。政治僵局延续影响地区政策稳定性。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "西班牙选举焦点住房，保守阵营或执政",
+     "d": "在投票率68%的选举中，保守的人民党与极右的Vox有望联手组阁，取代左翼首相桑切斯。住房危机成为选民主要关注点，可能改变西班牙的经济与社会政策走向。",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/spaniards-vote-election-dominated-housing-issues-potential-gains-138509484"
+      },
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/spain-election-housing-9.7441027?cmp=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "瑞士公投放宽武器出口限制",
+     "d": "瑞士选民以54.3%赞成放宽对36个西方国家的武器出口禁令，旨提升本国军工竞争力。此举虽提升出口潜力，却引发对中立性和人权风险的担忧。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/voters-switzerland-easing-weapons-export-rules-test-countrys-138510913"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "AI或破解百年数学难题 引发学界关注",
+  "d": "确认AI已解决长期数学难题，将标志其在高端科研中的突破性能力，可能加速AI在新材料、药物研发等领域的投入与监管讨论。"
+ },
+ "week": []
+}
