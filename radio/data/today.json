@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-11-29T18:44:40Z",
- "date": "2026-11-29",
+ "generated": "2026-11-30T23:26:56Z",
+ "date": "2026-11-30",
  "engine": "edge",
- "total": 425.5,
- "short": 281.6,
+ "total": 447.5,
+ "short": 278.7,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611291043",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611301526",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "11月29日 星期日",
-   "dur": 9.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611291043",
+   "sub": "11月30日 星期一",
+   "dur": 10.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。星期日，11月29日。通勤电台陪你上路，按下一首可以跳段。"
+     "t": "新的一周开始了，加油！11月30日，星期一，通勤电台准时上线。不想听的直接按下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 69°/51°F",
-   "dur": 27.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611291043",
+   "sub": "Upland 毛毛雨 65°/56°F",
+   "dur": 29.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏51度，10摄氏度，体感46度。傍晚5点下班大约华氏63度，17摄氏度。白天最高69度，约21摄氏度；最低51度。基本不会下雨。白天空气质量中等，指数最高57。今天日落时间是傍晚4点41分。"
+     "t": "Upland今天毛毛雨。早上7点出门大约华氏58度，14摄氏度。傍晚5点下班大约华氏60度，16摄氏度，那时下雨概率36%。白天最高65度，约18摄氏度；最低56度。降雨概率45%。白天空气质量中等，指数最高60。今天日落时间是傍晚4点41分。"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 35.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611291043",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +52,7 @@
    "title": "📈 股票池",
    "sub": "21 个候选",
    "dur": 61.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611291043",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
@@ -84,29 +84,29 @@
    "id": "calendar",
    "title": "🗓️ 财报与数据",
    "sub": "2 件大事",
-   "dur": 26.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611291043",
+   "dur": 26.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "12月1日，有2家大公司发财报。"
+     "t": "明天，有2家大公司发财报。"
     },
     {
      "lang": "zh",
-     "t": "BHP，代码 B H P，发财报。期权定价波动正负7.8%。标签：样本不足。"
+     "t": "BHP，代码 B H P，发财报。期权定价波动正负7.3%。标签：样本不足。"
     },
     {
      "lang": "zh",
-     "t": "Marvell Technology，代码 M R V L，盘后发财报。期权定价波动正负13.5%。标签：大波动、利好出尽型。"
+     "t": "Marvell Technology，代码 M R V L，盘后发财报。期权定价波动正负10.8%。标签：大波动、利好出尽型。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "NPR · Al Jazeera · BBC",
-   "dur": 82.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611291043",
+   "sub": "BBC · NPR · Al Jazeera",
+   "dur": 78.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
@@ -114,48 +114,44 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自NPR，综合，难度B2。大意是：海滩男孩乐队（Beach Boys）联合创始人迈克·洛夫（Mike Love）去世，享年85岁。"
+     "t": "第1条，来自BBC，商业，难度B2。大意是：黄仁勋是否威胁到国家安全？英伟达老板必须回答的问题。"
     },
     {
      "lang": "en",
-     "t": "Beach Boys co-founder Mike Love dies aged 85"
+     "t": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer"
     },
     {
      "lang": "en",
-     "t": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys."
+     "t": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：西班牙投票，极右翼有望在半个世纪内首次进入政府。"
+     "t": "第2条，来自NPR，综合，难度B2。大意是：根据美国交通部的计划，校车和危险品运输车将无需在许多铁路道口停车。"
     },
     {
      "lang": "en",
-     "t": "Spain votes as far right eyes first government role in half a century"
-    },
-    {
-     "lang": "en",
-     "t": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern."
+     "t": "Schoool buses, hazmats wouldn't have to stop at many rail crossings under DOT plan"
     },
     {
      "lang": "zh",
-     "t": "第3条，来自BBC，国际，难度B2。大意是：谷歌叫停比利时人工智能数据中心的“非法建设”。"
+     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：英超联赛中阿森纳对阵曼城的 handball 争议是什么？。"
     },
     {
      "lang": "en",
-     "t": "Google halts 'illegal construction' of Belgian AI data centre"
+     "t": "What was the Arsenal vs Man City handball controversy in the Premier League?"
     },
     {
      "lang": "en",
-     "t": "The legal row comes as global backlash against data centres grows over environmental concerns."
+     "t": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "heritage · el pecho",
-   "dur": 32.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611291043",
+   "sub": "belong · la fresa",
+   "dur": 30.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
@@ -163,15 +159,15 @@
     },
     {
      "lang": "en",
-     "t": "heritage"
+     "t": "belong"
     },
     {
      "lang": "zh",
-     "t": "意思是：遗产。拼写是："
+     "t": "意思是：属于。拼写是："
     },
     {
      "lang": "en",
-     "t": "h, e, r, i, t, a, g, e"
+     "t": "b, e, l, o, n, g"
     },
     {
      "lang": "zh",
@@ -179,7 +175,7 @@
     },
     {
      "lang": "en",
-     "t": "heritage"
+     "t": "belong"
     },
     {
      "lang": "zh",
@@ -187,40 +183,44 @@
     },
     {
      "lang": "es",
-     "t": "el pecho"
+     "t": "la fresa"
     },
     {
      "lang": "zh",
-     "t": "意思是：胸。跟着读一遍。"
+     "t": "意思是：草莓。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el pecho"
+     "t": "la fresa"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "口头禅",
-   "dur": 12.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611291043",
+   "sub": "易错",
+   "dur": 19.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一句口头禅。"
+     "t": "每日一句，今天说一个常见错误。不要说："
     },
     {
      "lang": "en",
-     "t": "literally"
+     "t": "look forward to see you"
     },
     {
      "lang": "zh",
-     "t": "意思是：简直；真的是"
+     "t": "应该说："
     },
     {
      "lang": "en",
-     "t": "literally"
+     "t": "look forward to seeing you"
+    },
+    {
+     "lang": "zh",
+     "t": "期待见到你。这里的 to 是介词，后面接 -ing"
     }
    ],
    "opt": true
@@ -228,61 +228,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "仓库收发货",
-   "dur": 70.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611291043",
+   "sub": "和主管沟通",
+   "dur": 74.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：仓库收发货。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：和主管沟通。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "你错过预约时间了。"
+     "t": "哪个更重要？"
     },
     {
      "lang": "en",
-     "t": "You missed your appointment."
+     "t": "Which one is more important?"
     },
     {
      "lang": "en",
-     "t": "You missed your appointment."
+     "t": "Which one is more important?"
     },
     {
      "lang": "zh",
-     "t": "午饭后可以给你插进来。"
+     "t": "我会晚一点，十五分钟到。"
     },
     {
      "lang": "en",
-     "t": "We can fit you in after lunch."
+     "t": "I'm running a little late. Be there in fifteen."
     },
     {
      "lang": "en",
-     "t": "We can fit you in after lunch."
+     "t": "I'm running a little late. Be there in fifteen."
     },
     {
      "lang": "zh",
-     "t": "到的时候封条完好。"
+     "t": "C 排做完了，接下来做什么？"
     },
     {
      "lang": "en",
-     "t": "The seal was intact when it arrived."
+     "t": "I finished row C. What's next?"
     },
     {
      "lang": "en",
-     "t": "The seal was intact when it arrived."
+     "t": "I finished row C. What's next?"
     },
     {
      "lang": "zh",
-     "t": "好了，你可以开走了。"
+     "t": "谢谢，感激。"
     },
     {
      "lang": "en",
-     "t": "We're done. You can pull out."
+     "t": "Thanks, I appreciate it."
     },
     {
      "lang": "en",
-     "t": "We're done. You can pull out."
+     "t": "Thanks, I appreciate it."
     },
     {
      "lang": "zh",
@@ -294,13 +294,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "沙漠长途的车上应急包",
-   "dur": 17.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611291043",
+   "sub": "蒙特雷 & 17 英里 Monterey",
+   "dur": 21.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：沙漠长途的车上应急包。去拉斯维加斯这类路线。做法：每人至少一加仑水，再带点干粮；充电宝、手机线、手电筒；搭电线或便携启动电源、打气泵。"
+     "t": "今日一招：蒙特雷 & 17 英里 Monterey。海獭、海狮和顶级高尔夫海岸。做法：从 Upland 开车约 5–6 小时，可接大苏尔一起走；蒙特雷湾水族馆很值得，订票以官网为准；17 英里路：孤柏树、Bird Rock 看海狮。"
     }
    ],
    "opt": true
@@ -308,13 +308,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1909 · 1945 · 1998",
-   "dur": 21.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611291043",
+   "sub": "1967 · 2014 · 2022",
+   "dur": 25.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1909年，俄国小说家高尔基以“小资产阶级享乐主义”的罪名被革命党开除党籍。1945年，南斯拉夫联邦人民共和国宣告成立。1998年，瑞士公民投票，反对海洛因等毒品合法化。"
+     "t": "历史上的今天。1967年，南也门宣布独立。2014年，荷兰城市祖特尔乌德的一座养鸡场爆发高致病性H5N8禽流感，自11月16日以来已属第5起，共有2.8万只鸡已经被处理。2022年，前任中华人民共和国最高领导人江泽民在上海逝世。"
     }
    ],
    "opt": true
@@ -322,21 +322,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "琴诗",
-   "dur": 23.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611291043",
+   "sub": "自题金山画像",
+   "dur": 27.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：琴诗。"
+     "t": "读一首苏轼：自题金山画像。写于1101年，他64岁，在镇江金山寺。"
     },
     {
      "lang": "zh",
-     "t": "若言琴上有琴声，放在匣中何不鸣？若言声在指头上，何不于君指上听？"
+     "t": "心似已灰之木，身如不系之舟。问汝平生功业，黄州惠州儋州。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：如果说琴声在琴上，那把它放在盒子里，为什么不响？如果说琴声在手指上，那为什么不直接凑到你的手指上去听？"
+     "t": "白话意思是：心像已经烧成灰的木头，身体像一条没有拴住的船。要问你这一生有什么功业？黄州、惠州、儋州。"
     }
    ],
    "opt": true
@@ -345,12 +345,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 6.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202611291043",
+   "dur": 6.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202611301526",
    "text": [
     {
      "lang": "zh",
-     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
+     "t": "今天的通勤电台就到这里。开车注意安全，我们下次见！"
     }
    ]
   }
