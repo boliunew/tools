@@ -1,0 +1,227 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-12-01T04:49:16Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Nvidia从游戏芯片到AI巨头的蜕变",
+     "d": "创立于1993年的Nvidia，最初专注高端游戏GPU，2022年因ChatGPT等生成式AI需求激增，市值从2021年的8000亿美元攀至2024年首超Apple和Microsoft，成为全球首家5万亿美元公司，后因CEO黄仁勋私事争议跌至约3.6万亿美元。其在AI芯片市场的主导地位推动了整个科技行业的算力升级。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "AI数据中心废弃后谁负责拆除？",
+     "d": "康涅狄格州哈特福德市长Arunan Arulampalam亲自指挥拆除一座废弃18年的255,000平方英尺老旧数据中心，费用接近1000万美元，凸显在AI基建快速扩张后，废弃数据中心的拆除与再利用可能由公共财政承担。此问题关系到地方财政负担及未来数据中心生命周期管理。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Nvidia CEO黄仁勋将接受美国国会质询",
+     "d": "因与 alleged 中国间谍的婚外情及与Megaspeed的关系，引发对芯片出口规避的担忧，Nvidia创始人兼CEO黄仁勋在辞职11天后复职，现将于本周二在闭门国会听证会上就国家安全及潜在芯片走私问题接受质询。此事涉及美国对高级AI芯片出口管制的执行力度及企业高层合规风险。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "11/27 周五 收盘：标普500 ETF（SPY）+1.62%，纳指100 ETF（QQQ）+2.69%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.8；64% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：COHR +14.1%、LITE +8.0%、STX +7.9%；跌幅最大：VRTX -5.2%、SNDK -2.7%、PODD -2.6%",
+     "d": "扫描范围约 513 只股票（标普 500 为主）。信息技术、医疗保健 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "今天的重要财报：RBRK（盘后）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：EIA 原油库存（11/26 周四）",
+     "d": "Crude Oil Inventories 实际 1.109M（预期 2.000M，前值 3.380M）；Cushing Crude Oil Inventories 实际 -0.534M（预期 —，前值 -1.209M）。库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：JOLTS 职位空缺（重要性：中）",
+     "d": "劳动力市场松紧的指标，空缺下降代表就业降温，利好降息预期。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/4 周五 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "金正恩应邀访华进行国事访问",
+     "d": "北韩领袖金正恩乘专列于本周一跨过丹东进入中国，进行自去年10月以来首次“国事访问”，为期数日并计划于周四返回平壤。此举正逢美国总统特朗普将出席佛罗里达G20峰会，显示中国在美韩关系中可能发挥调停者角色，且涉及高层战略沟通与潜在经济协商。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "前菲律宾总统杜特尔特在海牙被指控危害人类罪",
+     "d": "81岁的前菲律宾总统罗德里戈·杜特尔特因在任期间主持“毒品战争”导致数千人死亡，被控三项危害人类罪，已在国际刑事法院（ICC）开庭并不认罪。此案检验ICC在面对强权国家领袖时的司法独立性，也可能影响全球对政治领袖人权责任的认知。",
+     "src": [
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/rodrigo-duterte-icc-international-criminal-court-not-guilty-9.7441423?cmp=rss"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "德州福特胡德枪击案执行官暂缓死刑",
+     "d": "联邦法官临时阻止尼达尔·哈桑的枪决，凸显美国死刑程序的法律争议，对公共安全与司法改革讨论产生影响。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution"
+      },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "t": "萨科齐上诉失败 将继续服五年刑期",
+     "d": "法国前总统萨科齐对其因利比亚资金案的五年监禁上诉被驳，标志欧洲高层政治腐败审判的持续力度。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "Nvidia崛起为AI巨头背后的路径",
+  "d": "Nvidia的快速价值飙升展示了AI芯片在资本市场的磁吸力，对科技板块走势及投资者布局有直接指示意义。"
+ },
+ "week": [
+  {
+   "t": "12/2 周三 ISM 采购经理指数",
+   "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。"
+  },
+  {
+   "t": "12/2 周三 JOLTS 职位空缺",
+   "d": "劳动力市场松紧的指标，空缺下降代表就业降温，利好降息预期。"
+  },
+  {
+   "t": "12/4 周五 ISM 采购经理指数",
+   "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。"
+  },
+  {
+   "t": "11/30 周一 财报：RBRK",
+   "d": "当天共 1 家公司发布财报，这里列市值最大的几家。"
+  },
+  {
+   "t": "12/1 周二 财报：BHP、MRVL、OKTA、NTAP",
+   "d": "当天共 8 家公司发布财报，这里列市值最大的几家。"
+  },
+  {
+   "t": "12/2 周三 财报：CRM、BMO、BNS、SNOW",
+   "d": "当天共 4 家公司发布财报，这里列市值最大的几家。"
+  },
+  {
+   "t": "12/3 周四 财报：RY、TD、CM、VEEV",
+   "d": "当天共 11 家公司发布财报，这里列市值最大的几家。"
+  }
+ ]
+}
