@@ -162,8 +162,8 @@
 
 ## 更新日志
 
-- 2026-11-24 更新 [电影 Top 500（按国家分类）](top500-movies.md)
-- 2026-11-24 更新 [音乐 Top 500（按国家分类）](top500-music.md)
+- 2026-12-01 更新 [电影 Top 500（按国家分类）](top500-movies.md)
+- 2026-12-01 更新 [音乐 Top 500（按国家分类）](top500-music.md)
 - 2026-11-16 新增 [每天用得到的技巧](ubuntu-daily-tips.md)
 - 2026-11-16 新增 [Ubuntu 装好之后先做的事](ubuntu-first-steps.md)
 - 2026-11-16 新增 [把 Ubuntu 当家里的小服务器](ubuntu-home-server.md)
