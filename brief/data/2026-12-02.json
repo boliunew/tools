@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T12:32:54Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Nvidia CEO否认向疑似中国间谍泄露信息",
+     "d": "Nvidia首席执行官黄仁勋在国会闭门听证会前发表声明称，他不相信向涉嫌中国情报员的前同事Alice Huang透露任何敏感信息，并否认向中国转让受限芯片。该声明与其因婚外情被迫辞职后重新上任有关，凸显美国对高科技企业出口安全的监管关注。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Anthropic模型发现加密算法潜在缺陷",
+     "d": "Anthropic称其最新Claude模型在理论上找到ML‑KEM和ML‑DSA两种后量子加密算法的数学漏洞，虽未构成现实攻击威胁，却降低了对结构格点加密的长期信心。此发现提醒业界需加速转向更安全的后量子密码方案，对互联网安全格局产生潜在影响。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Nvidia从游戏芯片成长为AI巨头的历程",
+     "d": "BBC回顾Nvidia自1993年创立至2026年市值约3.6万亿美元的成长路径，重点在于GPU技术从游戏扩展至AI、数据中心，并在2022年ChatGPT热潮后需求激增，推动公司收入与利润大幅提升。该案例展示AI算力需求对科技公司估值与行业竞争格局的深远影响。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/1 周二 收盘：标普500 ETF（SPY）+0.84%，纳指100 ETF（QQQ）+1.80%",
+     "d": "大盘状态「谨慎」：大盘多空信号混杂，可以做，但要控制仓位、严格止损；VIX 恐慌指数 19.3；64% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：BE +18.1%、COHR +9.6%、PWR +9.4%；跌幅最大：CAH -5.5%、CPRT -5.4%、UHS -5.2%",
+     "d": "扫描范围约 513 只股票（标普 500 为主）。工业、医疗保健 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "今天的重要财报：CRM（盘后）、BMO（盘前）、BNS（盘前）、SNOW（盘后）",
+     "d": "按市值挑出最大的几家，共 4 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：ISM 采购经理指数（12/2 周三）",
+     "d": "ISM Manufacturing Employment 实际 54.2（预期 —，前值 52.4）；ISM Manufacturing New Orders Index 实际 56.9（预期 —，前值 55.5）。50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/2 周三 10:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/3 周四 10:30：EIA 原油库存（重要性：低）",
+     "d": "库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/4 周五 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "传奇投资者沃伦·巴菲特去世",
+     "d": "享年96岁的沃伦·巴菲特于本周二逝世，伯克希尔·哈撒韦发布公告悼念其生前对公司的长期领导与价值投资理念。巴菲特的离世标志着美国价值投资时代的终结，对金融市场及其追随者的投资理念可能产生情感与文化层面的影响。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261202-world-remembers-legendary-investor-warren-buffett-after-his-death-at-96"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "中国测试空间武器 引发美方警惕",
+     "d": "美国国防部称中国在2023年10月进行了一次低地轨道空间武器测试，涉及可击中卫星的动能系统。此举被视为对美国国家安全的潜在威胁，进一步加剧了美中在太空军事化方面的竞争。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Nvidia CEO在美议会受审质疑对华芯片出口",
+     "d": "在近12小时的国会闭门审讯中，黄仁勋因与涉嫌为中国情报员的前同事及其公司Megaspeed的关联被指责对中国安全风险“视而不见”，并否认向中国转让受限芯片。此事促使美国两党呼吁加强对高端AI芯片的出口管制，对行业监管环境产生直接影响。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "英伟达CEO黄仁勋在美国国会受质询",
+  "d": "该事件连接芯片巨头、AI技术与中美地缘政治，直接关系到高科技供应链安全和监管环境，值得聚焦。"
+ },
+ "week": []
+}
