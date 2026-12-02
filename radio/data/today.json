@@ -1,78 +1,78 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-11-30T23:26:56Z",
- "date": "2026-11-30",
+ "generated": "2026-12-02T08:03:18Z",
+ "date": "2026-12-02",
  "engine": "edge",
- "total": 447.5,
- "short": 278.7,
+ "total": 473.1,
+ "short": 305.2,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202611301526",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612020002",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "11月30日 星期一",
-   "dur": 10.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202611301526",
+   "sub": "12月2日 星期三",
+   "dur": 10.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "新的一周开始了，加油！11月30日，星期一，通勤电台准时上线。不想听的直接按下一首。"
+     "t": "一周过半了。今天是12月2日，星期三。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 毛毛雨 65°/56°F",
-   "dur": 29.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202611301526",
+   "sub": "Upland 毛毛雨 60°/51°F",
+   "dur": 31.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天毛毛雨。早上7点出门大约华氏58度，14摄氏度。傍晚5点下班大约华氏60度，16摄氏度，那时下雨概率36%。白天最高65度，约18摄氏度；最低56度。降雨概率45%。白天空气质量中等，指数最高60。今天日落时间是傍晚4点41分。"
+     "t": "Upland今天毛毛雨。早上7点出门大约华氏51度，11摄氏度。傍晚5点下班大约华氏58度，14摄氏度。白天最高60度，约16摄氏度；最低51度。降雨概率70%。白天空气质量良好，指数最高33。今天日落时间是傍晚4点41分。提醒一下：记得带伞，路面湿滑，车速放慢。"
     }
    ]
   },
   {
    "id": "market",
    "title": "📊 大盘",
-   "sub": "防守",
-   "dur": 35.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202611301526",
+   "sub": "谨慎",
+   "dur": 31.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股11月27日收盘。标普500 ETF 上涨1.6%，纳指100 ETF 上涨2.7%。恐慌指数VIX 23.8，偏高，市场有点紧张。标普成分股里，64%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
+     "t": "先看大盘，数据截至美股11月30日收盘。标普500 ETF 上涨0.6%，纳指100 ETF 上涨1.1%。恐慌指数VIX 22.0，偏高，市场有点紧张。标普成分股里，64%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "21 个候选",
-   "dur": 61.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202611301526",
+   "sub": "22 个候选",
+   "dur": 63.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天21个候选，评分最高的是Hasbro，代码 H A S。不想听细节可以按下一首。"
+     "t": "股票池今天22个候选，评分最高的是Darden Restaurants，代码 D R I。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了499只股票，其中回踩金坑12个，血筹码6个，RSI2 超跌反弹3个。评分最高的三个是："
+     "t": "细节：一共扫描了499只股票，其中回踩金坑12个，RSI2 超跌反弹5个，强势新高3个，血筹码2个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Hasbro，代码 H A S，RSI2 超跌反弹信号，收盘价109.09美元，止损参考101.26。"
+     "t": "第1，Darden Restaurants，代码 D R I，强势新高信号，收盘价244.26美元，止损参考231.83。"
     },
     {
      "lang": "zh",
-     "t": "第2，Moderna，代码 M R N A，回踩金坑信号，收盘价228.64美元，止损参考208.51。"
+     "t": "第2，Estée Lauder Companies (The)，代码 E L，强势新高信号，收盘价114.94美元，止损参考106.27。"
     },
     {
      "lang": "zh",
-     "t": "第3，Skyworks Solutions，代码 S W K S，回踩金坑信号，收盘价86.66美元，止损参考74.02。"
+     "t": "第3，Motorola Solutions，代码 M S I，强势新高信号，收盘价546.75美元，止损参考523.49。"
     },
     {
      "lang": "zh",
@@ -83,21 +83,37 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "2 件大事",
-   "dur": 26.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202611301526",
+   "sub": "5 件大事",
+   "dur": 55.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612020002",
    "text": [
+    {
+     "lang": "zh",
+     "t": "今天，有3家大公司发财报。"
+    },
+    {
+     "lang": "zh",
+     "t": "Salesforce，代码 C R M，盘后发财报。期权定价波动正负10.1%。标签：利好出尽型。"
+    },
+    {
+     "lang": "zh",
+     "t": "Bank Of Montreal，代码 B M O，盘前发财报。期权定价波动正负4.5%。"
+    },
+    {
+     "lang": "zh",
+     "t": "Bank of Nova Scotia (The)，代码 B N S，盘前发财报。期权定价波动正负6.0%。"
+    },
     {
      "lang": "zh",
      "t": "明天，有2家大公司发财报。"
     },
     {
      "lang": "zh",
-     "t": "BHP，代码 B H P，发财报。期权定价波动正负7.3%。标签：样本不足。"
+     "t": "Royal Bank Of Canada，代码 R Y，盘前发财报。期权定价波动正负4.4%。标签：利好出尽型。"
     },
     {
      "lang": "zh",
-     "t": "Marvell Technology，代码 M R V L，盘后发财报。期权定价波动正负10.8%。标签：大波动、利好出尽型。"
+     "t": "Toronto Dominion Bank (The)，代码 T D，盘前发财报。期权定价波动正负4.4%。"
     }
    ]
   },
@@ -105,8 +121,8 @@
    "id": "news",
    "title": "📰 英文新闻",
    "sub": "BBC · NPR · Al Jazeera",
-   "dur": 78.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202611301526",
+   "dur": 76.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
@@ -114,44 +130,44 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，商业，难度B2。大意是：黄仁勋是否威胁到国家安全？英伟达老板必须回答的问题。"
+     "t": "第1条，来自BBC，商业，难度B2。大意是：折扣零售商Poundstretcher将出售，老板向员工透露。"
     },
     {
      "lang": "en",
-     "t": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer"
+     "t": "Discount retailer Poundstretcher up for sale, boss tells staff"
     },
     {
      "lang": "en",
-     "t": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+     "t": "The discount chain has been put on the market just days after the collapse of rival Poundland."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自NPR，综合，难度B2。大意是：根据美国交通部的计划，校车和危险品运输车将无需在许多铁路道口停车。"
+     "t": "第2条，来自NPR，综合，难度B2。大意是：参议院民主党人将选出多数党领袖。此外，美国最高法院将审理枪支法案。"
     },
     {
      "lang": "en",
-     "t": "Schoool buses, hazmats wouldn't have to stop at many rail crossings under DOT plan"
+     "t": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case"
     },
     {
      "lang": "zh",
-     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：英超联赛中阿森纳对阵曼城的 handball 争议是什么？。"
+     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：智利议员投票否决对司法部长的弹劾动议。"
     },
     {
      "lang": "en",
-     "t": "What was the Arsenal vs Man City handball controversy in the Premier League?"
+     "t": "Lawmakers in Chile vote down impeachment bid against justice minister"
     },
     {
      "lang": "en",
-     "t": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal."
+     "t": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "belong · la fresa",
-   "dur": 30.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202611301526",
+   "sub": "seldom · bueno",
+   "dur": 30.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
@@ -159,15 +175,15 @@
     },
     {
      "lang": "en",
-     "t": "belong"
+     "t": "seldom"
     },
     {
      "lang": "zh",
-     "t": "意思是：属于。拼写是："
+     "t": "意思是：很少。拼写是："
     },
     {
      "lang": "en",
-     "t": "b, e, l, o, n, g"
+     "t": "s, e, l, d, o, m"
     },
     {
      "lang": "zh",
@@ -175,7 +191,7 @@
     },
     {
      "lang": "en",
-     "t": "belong"
+     "t": "seldom"
     },
     {
      "lang": "zh",
@@ -183,44 +199,40 @@
     },
     {
      "lang": "es",
-     "t": "la fresa"
+     "t": "bueno"
     },
     {
      "lang": "zh",
-     "t": "意思是：草莓。跟着读一遍。"
+     "t": "意思是：好的。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "la fresa"
+     "t": "bueno"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "易错",
-   "dur": 19.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202611301526",
+   "sub": "口头禅",
+   "dur": 12.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天说一个常见错误。不要说："
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "look forward to see you"
+     "t": "With all due respect"
     },
     {
      "lang": "zh",
-     "t": "应该说："
+     "t": "意思是：恕我直言"
     },
     {
      "lang": "en",
-     "t": "look forward to seeing you"
-    },
-    {
-     "lang": "zh",
-     "t": "期待见到你。这里的 to 是介词，后面接 -ing"
+     "t": "With all due respect"
     }
    ],
    "opt": true
@@ -228,61 +240,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "和主管沟通",
-   "dur": 74.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202611301526",
+   "sub": "休息室闲聊",
+   "dur": 59.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：和主管沟通。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：休息室闲聊。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "哪个更重要？"
+     "t": "听起来不错。"
     },
     {
      "lang": "en",
-     "t": "Which one is more important?"
+     "t": "That sounds great."
     },
     {
      "lang": "en",
-     "t": "Which one is more important?"
+     "t": "That sounds great."
     },
     {
      "lang": "zh",
-     "t": "我会晚一点，十五分钟到。"
+     "t": "假期有什么计划吗？"
     },
     {
      "lang": "en",
-     "t": "I'm running a little late. Be there in fifteen."
+     "t": "Any plans for the holiday?"
     },
     {
      "lang": "en",
-     "t": "I'm running a little late. Be there in fifteen."
+     "t": "Any plans for the holiday?"
     },
     {
      "lang": "zh",
-     "t": "C 排做完了，接下来做什么？"
+     "t": "今天好漫长啊。"
     },
     {
      "lang": "en",
-     "t": "I finished row C. What's next?"
+     "t": "Long day, huh?"
     },
     {
      "lang": "en",
-     "t": "I finished row C. What's next?"
+     "t": "Long day, huh?"
     },
     {
      "lang": "zh",
-     "t": "谢谢，感激。"
+     "t": "明天见。"
     },
     {
      "lang": "en",
-     "t": "Thanks, I appreciate it."
+     "t": "See you tomorrow."
     },
     {
      "lang": "en",
-     "t": "Thanks, I appreciate it."
+     "t": "See you tomorrow."
     },
     {
      "lang": "zh",
@@ -294,13 +306,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "蒙特雷 & 17 英里 Monterey",
-   "dur": 21.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202611301526",
+   "sub": "意大利罗马",
+   "dur": 21.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：蒙特雷 & 17 英里 Monterey。海獭、海狮和顶级高尔夫海岸。做法：从 Upland 开车约 5–6 小时，可接大苏尔一起走；蒙特雷湾水族馆很值得，订票以官网为准；17 英里路：孤柏树、Bird Rock 看海狮。"
+     "t": "今日一招：意大利罗马。「永恒之城」，古罗马遗迹与梵蒂冈艺术。做法：斗兽场、古罗马广场需提前订票（含限时段）；梵蒂冈博物馆、西斯廷礼拜堂、圣彼得大教堂；春秋最佳，夏季酷热，建议 3–4 天。"
     }
    ],
    "opt": true
@@ -308,13 +320,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1967 · 2014 · 2022",
-   "dur": 25.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202611301526",
+   "sub": "1805 · 1941 · 1991",
+   "dur": 23.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1967年，南也门宣布独立。2014年，荷兰城市祖特尔乌德的一座养鸡场爆发高致病性H5N8禽流感，自11月16日以来已属第5起，共有2.8万只鸡已经被处理。2022年，前任中华人民共和国最高领导人江泽民在上海逝世。"
+     "t": "历史上的今天。1805年，拿破仑一世率领的法军在奥斯特里兹战役中决定性的击败了反法同盟，第三次反法同盟瓦解。1941年，大日本帝国通知其盟友意大利王国，日美两国将会开战。1991年，苹果电脑推出第一代的QuickTime。"
     }
    ],
    "opt": true
@@ -322,21 +334,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "自题金山画像",
-   "dur": 27.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202611301526",
+   "sub": "记游松风亭",
+   "dur": 50.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：自题金山画像。写于1101年，他64岁，在镇江金山寺。"
+     "t": "读一首苏轼：记游松风亭。写于1094年，他57岁，在惠州。"
     },
     {
      "lang": "zh",
-     "t": "心似已灰之木，身如不系之舟。问汝平生功业，黄州惠州儋州。"
+     "t": "余尝寓居惠州嘉祐寺，纵步松风亭下。足力疲乏，思欲就亭止息。望亭宇尚在木末，意谓是如何得到？良久忽曰：「此间有甚么歇不得处？」由是如挂钩之鱼，忽得解脱。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：心像已经烧成灰的木头，身体像一条没有拴住的船。要问你这一生有什么功业？黄州、惠州、儋州。"
+     "t": "白话意思是：我曾经寄住在惠州的嘉祐寺，有一次随意散步到松风亭下。走得脚都软了，想到亭子里歇一歇。抬头一看，亭子还在高高的树梢那边，心想：这要怎么才走得到？想了很久，忽然对自己说：「这里有什么地方不能歇呢？」一下子就像被钩住的鱼脱了钩，整个人轻松了。"
     }
    ],
    "opt": true
@@ -345,12 +357,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 6.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202611301526",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612020002",
    "text": [
     {
      "lang": "zh",
-     "t": "今天的通勤电台就到这里。开车注意安全，我们下次见！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
