@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T16:43:34Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "美国英國警告量子電腦威脅傳統加密",
+     "d": "美國國家安全局與英國國家網安中心提醒企業在2031年前部署抗量子加密，因AI加速可能提前出現量子破解。此舉關乎未來資訊安全與數據保護，避免“先收集再解密”威脅。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英國禁公共機構支付勒索贖金",
+     "d": "英國將禁止醫院、學校等關鍵基礎設施向黑客支付贖金，違者或受罰，並要求報告勒索攻擊。此政策旨在削弱勒索軟件收益，提升國家網安韌性。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "美國擔憂Nvidia芯片流入中國軍方",
+     "d": "美國參議院聽證會上，專家稱Nvidia的高階AI芯片已被走私至中國軍事科研，違反出口管制。此事突顯美中軍事科技競爭加劇與供應鏈風險。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/2 周三 收盘：标普500 ETF（SPY）-0.03%，纳指100 ETF（QQQ）-0.56%",
+     "d": "大盘状态「谨慎」：大盘多空信号混杂，可以做，但要控制仓位、严格止损；VIX 恐慌指数 18.4；66% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：MRNA +5.9%、HUM +5.2%、CRL +5.1%；跌幅最大：ARE -8.6%、SWKS -8.4%、F -6.9%",
+     "d": "扫描范围约 513 只股票（标普 500 为主）。医疗保健 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "今天的重要财报：RY（盘前）、TD（盘前）、CM（盘前）、VEEV（盘后）、KR（盘前）",
+     "d": "按市值挑出最大的几家，共 11 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：EIA 原油库存（12/3 周四）",
+     "d": "Crude Oil Inventories 实际 3.288M（预期 1.000M，前值 1.109M）；Cushing Crude Oil Inventories 实际 -0.590M（预期 —，前值 -0.534M）。库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/4 周五 10:00：ISM 采购经理指数（重要性：中）",
+     "d": "50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格分项是通胀线索。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "金正恩訪華顯示中北關係升溫",
+     "d": "金正恩於12月1‑3日訪問中國，兩國領導人強調戰略友好，背後是北京在俄烏戰爭與美中對抗中的外交布局。此舉可能提升北韓的經濟與政治支援，同時影響區域安全格局。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "科技巨頭呼籲加速升級加密防AI威脅",
+     "d": "OpenAI、Microsoft等八大公司聯署提醒組織盡快採用後量子加密，因NSA稱AI新發現或危及現有加密。此警示凸顯AI與量子技術對資訊安全的雙重挑戰。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/business/britain-says-ai-advances-pose-encryption-threat-risk-not-immediate-6602501"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "聯合國警告史上最強厄爾尼諾將持續",
+     "d": "UN氣象組織稱2026/27厄爾尼諾為有記錄以來最強，將於12‑1月達峰並持續至2027年5月，預計加劇全球高溫與降雨異常。此氣候現象將加重能源、農業與防災壓力。",
+     "src": [
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss"
+      },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-rdf"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "中國測試太空動能武器 美方回應",
+     "d": "美國五角大樓稱中國於10月在低軌道測試擊中衛星的動能武器，指出太空已成軍事領域。此舉加劇美中太空軍備競賽，影響全球戰略平衡。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "南华早报",
+       "u": "https://www.scmp.com/news/china/science/article/3376699/chinese-firm-launches-commercial-space-station-test-manufacturing-orbit"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "Nvidia AI 芯片对中国军方的意义",
+  "d": "美国高端 AI 芯片可能进入中国军用，直接关系美中技术优势博弈与未来芯片出口政策，是今日最关键议题。"
+ },
+ "week": []
+}
