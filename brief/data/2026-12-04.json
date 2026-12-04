@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T22:05:09Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "英王促科技巨头签署AI十项原则",
+     "d": "英王查尔斯三世与英伟达、谷歌、微软等公司会晤后，十家大型科技公司同意遵守《Dumfries House原则》，包括保护环境和以人为本等十项AI发展准则。此举旨在推动AI安全与伦理，强化监管合作，对行业规范和全球AI治理产生示范效应。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英伟达CEO称AI芯片被走私至中国",
+     "d": "英伟达创始人兼CEO黄仁勋在美国参议院听证会上称公司芯片可能被走私到中国，但否认公司直接参与，并强调未发现证据。此表态暴露了高端AI硬件的出口监管风险，加剧了美中科技竞争的紧张局势。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "多家科技巨头呼吁升级AI时代加密安全",
+     "d": "OpenAI、Anthropic、微软、谷歌等八家科技公司联合敦促组织尽快升级加密技术，因美国国家安全局警示AI可能削弱现有加密。该呼声凸显AI对网络安全的潜在威胁，推动业界加速向后量子加密转型。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/4 周五 收盘：标普500 ETF（SPY）-1.50%，纳指100 ETF（QQQ）-2.64%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 21.7；65% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：FTNT +8.3%、AKAM +7.3%、ULTA +5.9%；跌幅最大：COHR -9.5%、ORCL -9.4%、MPWR -8.1%",
+     "d": "扫描范围约 511 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/8 周二的重要财报：BHP（时间未定）、SNPS（盘后）、AZO（盘前）、SUNB（盘前）、CASY（盘后）",
+     "d": "按市值挑出最大的几家，共 6 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：ISM 采购经理指数（12/4 周五）",
+     "d": "ISM Non-Manufacturing Business Activity 实际 59.4（预期 —，前值 53.8）；ISM Non-Manufacturing Employment 实际 48.9（预期 51.4，前值 51.4）。50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格…",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "前特朗普顾问约翰·博尔顿因泄露机密日记获刑六个月",
+     "d": "博尔顿因非法保留机密文件被判入狱，凸显美国对情报泄露的严厉惩处，可能影响政界涉密行为。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "两架飞机在哈瓦那投放宣传传单",
+     "d": "两架小型飞机在古巴哈瓦那上空投放呼吁自由选举、言论自由等内容的传单，古巴总统迪亚斯-卡内尔称其为挑衅并加强防御区。此事件可能加剧古巴内部政治紧张，并引发外部势力介入的猜测。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "俄罗斯核研究中心爆炸致5人死亡",
+     "d": "俄州萨罗夫核研究中心在进行非核弹药生产时发生“粉末装药”自爆，导致5名员工死亡，现场火灾已被控制，未出现辐射泄漏。事故凸显核设施安全管理的脆弱性，可能影响俄罗斯核工业的国际形象与安全监管。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/world/five-dead-russian-nuclear-arms-research-facility-after-ammunition-explosion-6605751"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "英伟达 CEO 坦承 AI 芯片走私中国",
+  "d": "此事直指 AI 芯片出口监管和技术竞争的核心，关联美国国家安全、供应链限制及行业估值，对市场走向影响深远。"
+ },
+ "week": []
+}
