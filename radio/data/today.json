@@ -1,23 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-03T12:42:15Z",
- "date": "2026-12-03",
+ "generated": "2026-12-04T19:10:42Z",
+ "date": "2026-12-04",
  "engine": "edge",
- "total": 461.5,
- "short": 231.0,
+ "total": 430.7,
+ "short": 241.8,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612030440",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612041109",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月3日 星期四",
-   "dur": 8.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612030440",
+   "sub": "12月4日 星期五",
+   "dur": 12.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "这里是你的通勤电台。今天是12月3日，星期四，方向盘上的下一首可以随时跳段。"
+     "t": "周五了，坚持一下就周末了！今天是12月4日，星期五。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "🌤️ 天气",
+   "sub": "Upland 阴天 59°/46°F",
+   "dur": 26.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612041109",
+   "text": [
+    {
+     "lang": "zh",
+     "t": "Upland今天阴天。早上7点出门大约华氏53度，11摄氏度。傍晚5点下班大约华氏53度，12摄氏度。白天最高59度，约15摄氏度；最低46度。基本不会下雨。白天空气质量良好，指数最高47。今天日落时间是傍晚4点40分。"
     }
    ]
   },
@@ -25,41 +38,41 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "谨慎",
-   "dur": 30.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612030440",
+   "dur": 29.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月2日收盘。标普500 ETF 下跌0.0%，纳指100 ETF 下跌0.6%。恐慌指数VIX 18.4，正常水平。标普成分股里，65%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
+     "t": "先看大盘，数据截至美股12月3日收盘。标普500 ETF 上涨0.0%，纳指100 ETF 上涨0.9%。恐慌指数VIX 18.5，正常水平。标普成分股里，65%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "22 个候选",
-   "dur": 63.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612030440",
+   "sub": "29 个候选",
+   "dur": 64.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天22个候选，评分最高的是Labcorp，代码 L H。不想听细节可以按下一首。"
+     "t": "股票池今天29个候选，评分最高的是Okta，代码 O K T A。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了500只股票，其中回踩金坑12个，RSI2 超跌反弹7个，血筹码2个，强势新高1个。评分最高的三个是："
+     "t": "细节：一共扫描了498只股票，其中回踩金坑12个，RSI2 超跌反弹9个，血筹码6个，强势新高1个，挤压突破1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Labcorp，代码 L H，强势新高信号，收盘价381.01美元，止损参考364.99。"
+     "t": "第1，Okta，代码 O K T A，强势新高信号，收盘价232.17美元，止损参考198.90。"
     },
     {
      "lang": "zh",
-     "t": "第2，Walmart，代码 W M T，RSI2 超跌反弹信号，收盘价126.64美元，止损参考119.39。"
+     "t": "第2，CrowdStrike，代码 C R W D，挤压突破信号，收盘价271.62美元，止损参考246.71。"
     },
     {
      "lang": "zh",
-     "t": "第3，HCA Healthcare，代码 H C A，RSI2 超跌反弹信号，收盘价456.92美元，止损参考415.60。"
+     "t": "第3，Walmart，代码 W M T，RSI2 超跌反弹信号，收盘价126.04美元，止损参考119.02。"
     },
     {
      "lang": "zh",
@@ -70,30 +83,22 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "2 件大事",
-   "dur": 23.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612030440",
+   "sub": "今明两天清静",
+   "dur": 6.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "今天，有2家大公司发财报。"
-    },
-    {
-     "lang": "zh",
-     "t": "Royal Bank Of Canada，代码 R Y，盘前发财报。期权定价波动正负4.0%。标签：利好出尽型。"
-    },
-    {
-     "lang": "zh",
-     "t": "Toronto Dominion Bank (The)，代码 T D，盘前发财报。期权定价波动正负4.5%。"
+     "t": "今明两天没有重要经济数据，也没有千亿市值以上的公司发财报。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "NPR · Al Jazeera · BBC",
-   "dur": 67.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612030440",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 66.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
@@ -101,15 +106,15 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自NPR，综合，难度B2。"
+     "t": "第1条，来自BBC，商业，难度B2。大意是：为什么人们看到的社交媒体评论截然不同。"
     },
     {
      "lang": "en",
-     "t": "'No parent should have to fight this hard' says Nolan Wells' mother"
+     "t": "Why people see totally different social media comments"
     },
     {
      "lang": "en",
-     "t": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers"
+     "t": "Why do Facebook and Instagram show different comments to different people and does it matter?"
     },
     {
      "lang": "zh",
@@ -117,32 +122,32 @@
     },
     {
      "lang": "en",
-     "t": "US Congress passes a new Epstein files bill. What would it do?"
+     "t": "US Muslim groups report bomb threat against mosques in North Carolina"
     },
     {
      "lang": "en",
-     "t": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice."
+     "t": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自BBC，国际，难度B2。"
+     "t": "第3条，来自NPR，综合，难度B2。"
     },
     {
      "lang": "en",
-     "t": "Chile judge frees French athletes held after posing at off-bounds geoglyph"
+     "t": "Supreme Court rules against parent challenging state vaccine laws on religious grounds"
     },
     {
      "lang": "en",
-     "t": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert."
+     "t": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "between · la vaca",
-   "dur": 31.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612030440",
+   "sub": "desert · de nada",
+   "dur": 30.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
@@ -150,15 +155,15 @@
     },
     {
      "lang": "en",
-     "t": "between"
+     "t": "desert"
     },
     {
      "lang": "zh",
-     "t": "意思是：在…之间。拼写是："
+     "t": "意思是：沙漠。拼写是："
     },
     {
      "lang": "en",
-     "t": "b, e, t, w, e, e, n"
+     "t": "d, e, s, e, r, t"
     },
     {
      "lang": "zh",
@@ -166,7 +171,7 @@
     },
     {
      "lang": "en",
-     "t": "between"
+     "t": "desert"
     },
     {
      "lang": "zh",
@@ -174,48 +179,40 @@
     },
     {
      "lang": "es",
-     "t": "la vaca"
+     "t": "de nada"
     },
     {
      "lang": "zh",
-     "t": "意思是：奶牛。跟着读一遍。"
+     "t": "意思是：不客气。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "la vaca"
+     "t": "de nada"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "习语",
-   "dur": 25.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612030440",
+   "sub": "口头禅",
+   "dur": 13.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一个地道习语。"
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "Better late than never"
+     "t": "That makes sense"
     },
     {
      "lang": "zh",
-     "t": "意思是：亡羊补牢，为时未晚。晚做总比不做好。"
-    },
-    {
-     "lang": "zh",
-     "t": "例句："
+     "t": "意思是：有道理；明白了"
     },
     {
      "lang": "en",
-     "t": "You finished your homework? Better late than never!"
-    },
-    {
-     "lang": "zh",
-     "t": "作业终于写完了？晚做总比不做好！"
+     "t": "That makes sense"
     }
    ],
    "opt": true
@@ -223,61 +220,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "给调度打电话",
-   "dur": 65.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612030440",
+   "sub": "对讲机用语",
+   "dur": 52.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：给调度打电话。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：对讲机用语。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "我的货现在在哪？"
+     "t": "收到。"
     },
     {
      "lang": "en",
-     "t": "Where's my load right now?"
+     "t": "Copy that."
     },
     {
      "lang": "en",
-     "t": "Where's my load right now?"
+     "t": "Copy that."
     },
     {
      "lang": "zh",
-     "t": "那个司机预计几点到？"
+     "t": "收到/明白。"
     },
     {
      "lang": "en",
-     "t": "What's the ETA on that driver?"
+     "t": "10-4."
     },
     {
      "lang": "en",
-     "t": "What's the ETA on that driver?"
+     "t": "10-4."
     },
     {
      "lang": "zh",
-     "t": "司机还没到。"
+     "t": "请讲。"
     },
     {
      "lang": "en",
-     "t": "The driver hasn't shown up yet."
+     "t": "Go ahead."
     },
     {
      "lang": "en",
-     "t": "The driver hasn't shown up yet."
+     "t": "Go ahead."
     },
     {
      "lang": "zh",
-     "t": "我们这边有延误。"
+     "t": "稍等。"
     },
     {
      "lang": "en",
-     "t": "We have a delay on our end."
+     "t": "Stand by."
     },
     {
      "lang": "en",
-     "t": "We have a delay on our end."
+     "t": "Stand by."
     },
     {
      "lang": "zh",
@@ -289,13 +286,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "美国婚礼礼金与 Registry",
-   "dur": 23.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612030440",
+   "sub": "中东：左手与鞋底",
+   "dur": 17.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：美国婚礼礼金与 Registry。新人会列出想要的礼物清单。做法：Registry 是新人在商店或网站登记的礼物清单，照单买最省心；给现金或支票也常见，有的新人会设蜜月基金；请帖上的 dress code 要遵守，宾客一般避免穿白色。"
+     "t": "今日一招：中东：左手与鞋底。身体部位也有礼仪含义。做法：吃饭、握手、递东西用右手；坐着翘腿时别让鞋底对着别人；用鞋子打人或扔鞋是很严重的侮辱。"
     }
    ],
    "opt": true
@@ -303,13 +300,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1904 · 1979 · 1990",
-   "dur": 27.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612030440",
+   "sub": "1881 · 1906 · 1945",
+   "dur": 19.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1904年，美国天文学家珀赖因在加利福尼亚州利克天文台发现木星的卫星木卫六。1979年，世界无线电行政大会通过决议，用更精确的协调世界时取代格林威治时间。1990年，中国历史上最大的字典《汉语大字典》出版，收单字5.6万多个，分八卷。"
+     "t": "历史上的今天。1881年，洛杉矶时报创刊。1906年，中国同盟会策动江西萍乡、湖南浏阳与醴陵同时起事，萍浏醴起义爆发。1945年，美国参议院批准美国加入联合国。"
     }
    ],
    "opt": true
@@ -317,21 +314,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "水调歌头·明月几时有",
-   "dur": 89.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612030440",
+   "sub": "念奴娇·赤壁怀古",
+   "dur": 86.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：水调歌头·明月几时有。写于1076年，他39岁，在密州（今山东诸城）。"
+     "t": "读一首苏轼：念奴娇·赤壁怀古。写于1082年，他45岁，在黄州（今湖北黄冈）赤壁矶。"
     },
     {
      "lang": "zh",
-     "t": "明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间。转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。"
+     "t": "大江东去，浪淘尽，千古风流人物。故垒西边，人道是，三国周郎赤壁。乱石穿空，惊涛拍岸，卷起千堆雪。江山如画，一时多少豪杰。遥想公瑾当年，小乔初嫁了，雄姿英发。羽扇纶巾，谈笑间，樯橹灰飞烟灭。故国神游，多情应笑我，早生华发。人生如梦，一尊还酹江月。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：明月是从什么时候开始有的？我端起酒杯问青天。不知道天上的宫殿里，今晚是哪一年。我想乘着风回到天上去，又怕那美玉砌成的楼阁太高，我受不住那里的寒冷。还是在月下起舞，与自己的影子为伴吧，天上哪里比得上人间。月光转过朱红的楼阁，低低照进雕花的门窗，照着睡不着的人。月亮不该对人有什么怨恨吧，为什么偏偏总在人们分别的时候变圆？人有悲伤、欢乐、分离、团聚，月有阴暗、明亮、圆满、残缺，这种事自古就难以两全。只希望我们都平安长久，即使相隔千里，也能共享这一轮明月。"
+     "t": "白话意思是：长江滚滚向东流去，波浪冲刷尽了千百年来的英雄人物。旧营垒的西边，人们说那就是三国时周瑜大破曹军的赤壁。乱石直插天空，惊涛拍打江岸，卷起千万堆雪白的浪花。江山美得像一幅画，那个时代涌现了多少豪杰！遥想当年的周瑜，小乔刚刚嫁给他，他英姿勃发。手摇羽扇、头戴纶巾，谈笑之间，曹军的战船就在火中化为灰烬。我神游当年的战场，该笑我太多情了吧，这么早就生出了白发。人生就像一场梦，还是举起一杯酒，洒给江上的明月吧。"
     }
    ],
    "opt": true
@@ -340,12 +337,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 6.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612030440",
+   "dur": 5.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612041109",
    "text": [
     {
      "lang": "zh",
-     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
+     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
     }
    ]
   }
