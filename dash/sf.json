@@ -1,8 +1,8 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-03T23:53:35.782653Z",
+ "eventsUpdatedAt": "2026-12-04T17:54:31.429556Z",
  "ranges": {
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "sat": "2026-12-05",
   "sun": "2026-12-06"
  },
@@ -11,76 +11,76 @@
    "bucket": "today",
    "category": "Festival",
    "city": "San Francisco",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
-   "endTime": "8:00 PM",
-   "note": "Free GPS scavenger race through downtown hunting movie filming locations; runs Dec 3-6.",
+   "dayLabel": "周五",
+   "endTime": "7:00 PM",
+   "note": "7th annual Winterfest returns Dec 4-6; holiday lighting celebration 5-7pm on Friday.",
    "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/03/",
-   "startTime": "10:00 AM",
-   "title": "Free Downtown SF Holiday Movie GPS Scavenger Race",
-   "venue": "Sue Bierman Park, San Francisco"
-  },
-  {
-   "bucket": "today",
-   "category": "Art",
-   "city": "San Francisco",
-   "date": "2026-12-03",
-   "day": "today",
-   "dayLabel": "周四",
-   "endTime": "6:00 PM",
-   "note": "Free winter exhibition with five Bay Area artists, on view Dec 3-Feb 14.",
-   "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/03/",
-   "startTime": "12:00 PM",
-   "title": "Free Winter Art Exhibition: \"What We Carry\"",
-   "venue": "Thacher Gallery, University of San Francisco"
+   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
+   "startTime": "5:00 PM",
+   "title": "SF's 2026 “Winterfest” at Salesforce Park",
+   "venue": "Salesforce Park, San Francisco"
   },
   {
    "bucket": "today",
    "category": "Festival",
    "city": "San Francisco",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
-   "endTime": "9:00 PM",
-   "note": "Annual tree lighting celebration at PIER 39 with a 60-foot tree and snowfall.",
+   "dayLabel": "周五",
+   "endTime": null,
+   "note": "Menorah lighting ceremony at 2:30pm; festival runs Dec 4-11.",
    "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/03/",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
+   "startTime": "2:30 PM",
+   "title": "Union Square's 2026 Chanukah Festival: 25-Foot-Tall Menorah",
+   "venue": "Union Square Park, San Francisco"
+  },
+  {
+   "bucket": "today",
+   "category": "Festival",
+   "city": "San Francisco",
+   "date": "2026-12-04",
+   "day": "today",
+   "dayLabel": "周五",
+   "endTime": "8:00 PM",
+   "note": "36th annual holiday stroll with snowfall and tap dancing trees, 5-8pm.",
+   "price": "Free",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
    "startTime": "5:00 PM",
-   "title": "PIER 39's 60-Foot Christmas Tree Lighting + \"Snow\" Fall",
-   "venue": "PIER 39, San Francisco"
+   "title": "Free 2026 Hayes Valley Holiday Stroll w/ Snowfall + Tap Dancing Trees",
+   "venue": "Hayes Valley, San Francisco"
+  },
+  {
+   "bucket": "today",
+   "category": "Festival",
+   "city": "San Francisco",
+   "date": "2026-12-04",
+   "day": "today",
+   "dayLabel": "周五",
+   "endTime": "10:00 PM",
+   "note": "Opening night of the free holiday projection arts festival, running Dec 4-13.",
+   "price": "Free",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
+   "startTime": "6:00 PM",
+   "title": "“Let's Glow SF” 2026: Holiday Projection Arts Fest (Opening Night)",
+   "venue": "Harry Bridges Plaza, San Francisco"
   },
   {
    "bucket": "today",
    "category": "Art",
    "city": "San Francisco",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
-   "endTime": "7:00 PM",
-   "note": "Free artist panel with five Bay Area artists from the What We Carry exhibition.",
-   "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/03/",
-   "startTime": "5:30 PM",
-   "title": "What We Carry: Free Artist Panel w/ 5 Bay Area Artists (USF)",
-   "venue": "Xavier Hall, Fromm Building, University of San Francisco"
-  },
-  {
-   "bucket": "today",
-   "category": "Comedy",
-   "city": "San Francisco",
-   "date": "2026-12-03",
-   "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "endTime": "9:00 PM",
-   "note": "Free weekly stand-up comedy night downtown.",
+   "note": "Monthly first-Friday art crawl through North Beach galleries and shops.",
    "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/03/",
-   "startTime": "7:30 PM",
-   "title": "Free HellaFunny Thursday Comedy Night",
-   "venue": "The Function, 1414 Market St, San Francisco"
+   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
+   "startTime": "5:00 PM",
+   "title": "North Beach First Fridays Art Crawl",
+   "venue": "North Beach, San Francisco"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 55,
-   "feelsLike": 55,
-   "high": 59,
-   "low": 49,
-   "description": "",
-   "precipChance": 12,
-   "humidity": 74,
-   "wind": "",
-   "uvIndex": null,
-   "airQualityIndex": 50,
+   "temp": 53,
+   "feelsLike": 50,
+   "high": 57,
+   "low": 46,
+   "description": "Overcast",
+   "precipChance": 11,
+   "humidity": 82,
+   "wind": "6 mph",
+   "uvIndex": 3,
+   "airQualityIndex": 37,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-03",
-   "high": 59,
-   "low": 49,
-   "precipChance": 12,
-   "summary": "Sunny. Highs around 59 and lows around 49."
+   "date": "2026-12-04",
+   "high": 57,
+   "low": 46,
+   "precipChance": 11,
+   "summary": "Overcast. Highs around 57 and lows around 46."
   },
   "daily": [
    {
-    "date": "2026-12-03",
-    "high": 59,
-    "low": 49,
-    "precipChance": 12
-   },
-   {
     "date": "2026-12-04",
-    "high": 59,
+    "high": 57,
     "low": 46,
     "precipChance": 11
    },
    {
     "date": "2026-12-05",
-    "high": 58,
-    "low": 46,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-06",
-    "high": 55,
-    "low": 45,
-    "precipChance": 7
-   },
-   {
-    "date": "2026-12-07",
-    "high": 58,
+    "high": 59,
     "low": 46,
     "precipChance": 1
    },
    {
+    "date": "2026-12-06",
+    "high": 58,
+    "low": 50,
+    "precipChance": 11
+   },
+   {
+    "date": "2026-12-07",
+    "high": 59,
+    "low": 49,
+    "precipChance": 0
+   },
+   {
     "date": "2026-12-08",
-    "high": 57,
-    "low": 46,
+    "high": 62,
+    "low": 51,
     "precipChance": 0
    },
    {
     "date": "2026-12-09",
-    "high": 58,
-    "low": 48,
-    "precipChance": 3
+    "high": 62,
+    "low": 52,
+    "precipChance": 1
+   },
+   {
+    "date": "2026-12-10",
+    "high": 61,
+    "low": 53,
+    "precipChance": 26
    }
   ],
   "weekend": [
    {
     "date": "2026-12-05",
     "day": "sat",
-    "high": 58,
+    "high": 59,
     "low": 46,
-    "precipChance": 0,
-    "summary": "Sunny. Highs around 58 and lows around 46.",
-    "wind": "3 mph",
+    "precipChance": 1,
+    "summary": "Overcast. Highs around 59 and lows around 46.",
+    "wind": "7 mph",
     "hourly": []
    },
    {
     "date": "2026-12-06",
     "day": "sun",
-    "high": 55,
-    "low": 45,
-    "precipChance": 7,
-    "summary": "Mostly Sunny. Highs around 55 and lows around 45.",
-    "wind": "3 mph",
+    "high": 58,
+    "low": 50,
+    "precipChance": 11,
+    "summary": "Overcast. Highs around 58 and lows around 50.",
+    "wind": "9 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-03T23:52:41.380783Z",
+  "fetchedAt": "2026-12-04T17:53:18.703589Z",
   "location": "San Francisco, CA"
  }
 }

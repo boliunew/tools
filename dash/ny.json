@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-03T23:53:35.798245Z",
+ "eventsUpdatedAt": "2026-12-04T17:54:31.440534Z",
  "ranges": {
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "sat": "2026-12-05",
   "sun": "2026-12-06"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Holiday",
+   "category": "Festival",
    "city": "New York",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
-   "endTime": "5:30 PM",
-   "note": "Day-long holiday festival with giveaways, live music and warm beverages; the 40-foot tree lighting is at 5:00 PM.",
+   "dayLabel": "周五",
+   "endTime": "10:00 PM",
+   "note": "Free-admission ice rink and holiday shops; rink open 8am-10pm (to midnight through Jan 3), shops 11am-8pm.",
    "price": "Free",
-   "sourceUrl": "https://www.eventbrite.com/e/madison-square-parks-holiday-festival-tickets-2003773903686?aff=oddtdtcreator",
-   "startTime": "12:00 PM",
-   "title": "Madison Square Park's Holiday Festival",
-   "venue": "Madison Square Park, 11 Madison Avenue, New York, NY"
+   "sourceUrl": "https://whosly.app/events/new-york",
+   "startTime": "8:00 AM",
+   "title": "Winter Village at Bryant Park",
+   "venue": "Bryant Park, New York, NY"
   },
   {
    "bucket": "today",
    "category": "Theater",
    "city": "New York",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "endTime": null,
-   "note": "Holiday classic starring the Radio City Rockettes; a 2:00 PM matinee runs the same day.",
+   "note": "Holiday classic starring the Radio City Rockettes; multiple shows daily through Jan 4.",
    "price": "Tickets",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?efeat_seg=0&page=23&categoryId=KZFzniwnSyZfZ7v7na",
-   "startTime": "5:00 PM",
+   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=26&categoryId=KZFzniwnSyZfZ7v7na",
+   "startTime": "7:00 PM",
    "title": "Christmas Spectacular Starring The Radio City Rockettes",
    "venue": "Radio City Music Hall, New York, NY"
   },
   {
    "bucket": "today",
-   "category": "Sports",
+   "category": "Theater",
    "city": "New York",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "endTime": null,
-   "note": "Rangers host the San Jose Sharks at the Garden.",
-   "price": null,
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=7",
+   "note": "The six wives of Henry VIII take the mic in the hit Broadway musical.",
+   "price": "Tickets",
+   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=23",
    "startTime": "7:00 PM",
-   "title": "New York Rangers vs. San Jose Sharks",
-   "venue": "Madison Square Garden, New York, NY"
+   "title": "Six (New York, NY)",
+   "venue": "Lena Horne Theatre, 256 W 47th St, New York, NY"
   },
   {
    "bucket": "today",
-   "category": "Theater",
+   "category": "Dance",
    "city": "New York",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "endTime": null,
-   "note": "Broadway matinee of the Fitzgerald classic at the Broadway Theatre.",
-   "price": null,
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?efeat_seg=0&page=23&categoryId=KZFzniwnSyZfZ7v7na",
-   "startTime": "2:00 PM",
-   "title": "The Great Gatsby",
-   "venue": "Broadway Theatre, New York, NY"
+   "note": "Keith Michael's staging of the holiday ballet classic in Queens.",
+   "price": "Tickets",
+   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=26&categoryId=KZFzniwnSyZfZ7v7na",
+   "startTime": "7:00 PM",
+   "title": "Keith Michael's The Nutcracker",
+   "venue": "Colden Auditorium, Kupferberg Center for the Arts, Flushing, Queens, NY"
   },
   {
    "bucket": "today",
    "category": "Music",
    "city": "New York",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "endTime": null,
-   "note": "LCD Soundsystem live in Brooklyn (16 and over).",
-   "price": null,
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?page=5&categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvl",
+   "note": "Kim Petras brings her pop show to Knockdown Center in Queens.",
+   "price": "Tickets",
+   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?efeat_seg=0&page=45&categoryId=KZFzniwnSyZfZ7v7nJ",
    "startTime": "8:00 PM",
-   "title": "LCD Soundsystem",
-   "venue": "Brooklyn Steel, Brooklyn, NY"
+   "title": "Kim Petras",
+   "venue": "Knockdown Center, Queens, NY"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 54,
-   "feelsLike": 54,
-   "high": null,
-   "low": 46,
-   "description": "Clear",
-   "precipChance": 0,
-   "humidity": 59,
-   "wind": "6 mph",
-   "uvIndex": null,
-   "airQualityIndex": 112,
-   "airQualityDescription": "Unhealthy for sensitive groups"
+   "temp": 57,
+   "feelsLike": 51,
+   "high": 60,
+   "low": 44,
+   "description": "Overcast",
+   "precipChance": 61,
+   "humidity": 53,
+   "wind": "10 mph",
+   "uvIndex": 2,
+   "airQualityIndex": 83,
+   "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-03",
-   "high": null,
-   "low": 46,
-   "precipChance": 0,
-   "summary": "Partly Cloudy. Lows around 46."
+   "date": "2026-12-04",
+   "high": 60,
+   "low": 44,
+   "precipChance": 61,
+   "summary": "Light drizzle. Highs around 60 and lows around 44."
   },
   "daily": [
    {
-    "date": "2026-12-03",
-    "high": null,
-    "low": 46,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-04",
-    "high": 58,
-    "low": 55,
-    "precipChance": 9
+    "high": 60,
+    "low": 44,
+    "precipChance": 61
    },
    {
     "date": "2026-12-05",
-    "high": 64,
+    "high": 68,
     "low": 47,
-    "precipChance": 100
+    "precipChance": 20
    },
    {
     "date": "2026-12-06",
-    "high": 58,
-    "low": 52,
+    "high": 53,
+    "low": 51,
     "precipChance": 10
    },
    {
     "date": "2026-12-07",
-    "high": 67,
-    "low": 42,
-    "precipChance": 97
+    "high": 62,
+    "low": 45,
+    "precipChance": 100
    },
    {
     "date": "2026-12-08",
-    "high": 49,
-    "low": 39,
-    "precipChance": 3
+    "high": 51,
+    "low": 41,
+    "precipChance": 0
    },
    {
     "date": "2026-12-09",
-    "high": 52,
+    "high": 51,
     "low": 43,
-    "precipChance": 9
+    "precipChance": 7
+   },
+   {
+    "date": "2026-12-10",
+    "high": 46,
+    "low": 42,
+    "precipChance": 33
    }
   ],
   "weekend": [
    {
     "date": "2026-12-05",
     "day": "sat",
-    "high": 64,
+    "high": 68,
     "low": 47,
-    "precipChance": 100,
-    "summary": "Light Rain then Partly Sunny. Highs around 64 and lows around 47.",
-    "wind": "7 mph",
+    "precipChance": 20,
+    "summary": "Cloudy. Highs around 68 and lows around 47.",
+    "wind": "8 mph",
     "hourly": []
    },
    {
     "date": "2026-12-06",
     "day": "sun",
-    "high": 58,
-    "low": 52,
+    "high": 53,
+    "low": 51,
     "precipChance": 10,
-    "summary": "Mostly Cloudy. Highs around 58 and lows around 52.",
-    "wind": "12 mph",
+    "summary": "Cloudy. Highs around 53 and lows around 51.",
+    "wind": "11 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-03T23:52:56.021685Z",
+  "fetchedAt": "2026-12-04T17:53:24.673698Z",
   "location": "New York, NY"
  }
 }
