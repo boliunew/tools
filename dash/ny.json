@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-04T17:54:31.440534Z",
+ "eventsUpdatedAt": "2026-12-05T11:55:06.402706Z",
  "ranges": {
-  "today": "2026-12-04",
+  "today": "2026-12-05",
   "sat": "2026-12-05",
   "sun": "2026-12-06"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Festival",
+   "category": "Market",
    "city": "New York",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "10:00 PM",
-   "note": "Free-admission ice rink and holiday shops; rink open 8am-10pm (to midnight through Jan 3), shops 11am-8pm.",
+   "dayLabel": "周六",
+   "endTime": "4:00 PM",
+   "note": "Saturday greenmarket at Lincoln Square, 8 AM-4 PM.",
    "price": "Free",
-   "sourceUrl": "https://whosly.app/events/new-york",
+   "sourceUrl": "https://caldiscovery.com/new-york-ny/src-129986.html",
    "startTime": "8:00 AM",
-   "title": "Winter Village at Bryant Park",
-   "venue": "Bryant Park, New York, NY"
+   "title": "Greenmarket at Richard Tucker Park",
+   "venue": "Richard Tucker Park, 130 Columbus Avenue, New York"
   },
   {
    "bucket": "today",
    "category": "Theater",
    "city": "New York",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Holiday classic starring the Radio City Rockettes; multiple shows daily through Jan 4.",
+   "note": "Blue Man Group's new holiday show, Saturday 11 AM.",
    "price": "Tickets",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=26&categoryId=KZFzniwnSyZfZ7v7na",
-   "startTime": "7:00 PM",
-   "title": "Christmas Spectacular Starring The Radio City Rockettes",
-   "venue": "Radio City Music Hall, New York, NY"
-  },
-  {
-   "bucket": "today",
-   "category": "Theater",
-   "city": "New York",
-   "date": "2026-12-04",
-   "day": "today",
-   "dayLabel": "周五",
-   "endTime": null,
-   "note": "The six wives of Henry VIII take the mic in the hit Broadway musical.",
-   "price": "Tickets",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=23",
-   "startTime": "7:00 PM",
-   "title": "Six (New York, NY)",
-   "venue": "Lena Horne Theatre, 256 W 47th St, New York, NY"
-  },
-  {
-   "bucket": "today",
-   "category": "Dance",
-   "city": "New York",
-   "date": "2026-12-04",
-   "day": "today",
-   "dayLabel": "周五",
-   "endTime": null,
-   "note": "Keith Michael's staging of the holiday ballet classic in Queens.",
-   "price": "Tickets",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=26&categoryId=KZFzniwnSyZfZ7v7na",
-   "startTime": "7:00 PM",
-   "title": "Keith Michael's The Nutcracker",
-   "venue": "Colden Auditorium, Kupferberg Center for the Arts, Flushing, Queens, NY"
+   "sourceUrl": "https://www.ticketsnewyork.net/whats-on/december-2026/",
+   "startTime": "11:00 AM",
+   "title": "Blue Man Group: A New Holiday Surprise",
+   "venue": "Lunt-Fontanne Theatre, New York"
   },
   {
    "bucket": "today",
    "category": "Music",
    "city": "New York",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Kim Petras brings her pop show to Knockdown Center in Queens.",
+   "note": "Free concert by Encore ROCKS singers with a live rock band; doors 1:30 PM.",
+   "price": "Free",
+   "sourceUrl": "https://www.eventbrite.com/e/encore-rocks-new-york-city-concert-tickets-2002569059966",
+   "startTime": "2:00 PM",
+   "title": "Encore ROCKS New York City Concert",
+   "venue": "St. Paul & St. Andrew United Methodist Church, 263 West 86th Street, New York"
+  },
+  {
+   "bucket": "today",
+   "category": "Festival",
+   "city": "New York",
+   "date": "2026-12-05",
+   "day": "today",
+   "dayLabel": "周六",
+   "endTime": "6:00 PM",
+   "note": "Holiday tree lighting at 5:30 PM, live music, decoration making and hot chocolate.",
+   "price": "Free",
+   "sourceUrl": "https://www.nycgovparks.org/events/2026/12/05/summer-on-the-hudson-holiday-on-the-hudson",
+   "startTime": "4:30 PM",
+   "title": "Summer on the Hudson: Holiday on the Hudson",
+   "venue": "Riverside Park, New York"
+  },
+  {
+   "bucket": "today",
+   "category": "Music",
+   "city": "New York",
+   "date": "2026-12-05",
+   "day": "today",
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "David Archuleta brings The Warm Me Up Holiday Tour to Sony Hall; doors 6 PM.",
    "price": "Tickets",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?efeat_seg=0&page=45&categoryId=KZFzniwnSyZfZ7v7nJ",
+   "sourceUrl": "https://timefeed.ai/en/calendars/cmtiuje40006su0pq6bb374e8",
    "startTime": "8:00 PM",
-   "title": "Kim Petras",
-   "venue": "Knockdown Center, Queens, NY"
+   "title": "David Archuleta: The Warm Me Up Holiday Tour",
+   "venue": "Sony Hall, 235 W 46th St, New York"
   }
  ],
  "events": [
@@ -192,67 +192,67 @@
  ],
  "weather": {
   "current": {
-   "temp": 57,
+   "temp": 54,
    "feelsLike": 51,
-   "high": 60,
-   "low": 44,
+   "high": 68,
+   "low": 46,
    "description": "Overcast",
-   "precipChance": 61,
-   "humidity": 53,
-   "wind": "10 mph",
-   "uvIndex": 2,
-   "airQualityIndex": 83,
+   "precipChance": 20,
+   "humidity": 96,
+   "wind": "8 mph",
+   "uvIndex": 3,
+   "airQualityIndex": 61,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-04",
-   "high": 60,
-   "low": 44,
-   "precipChance": 61,
-   "summary": "Light drizzle. Highs around 60 and lows around 44."
+   "date": "2026-12-05",
+   "high": 68,
+   "low": 46,
+   "precipChance": 20,
+   "summary": "Partly cloudy. Highs around 68 and lows around 46."
   },
   "daily": [
    {
-    "date": "2026-12-04",
-    "high": 60,
-    "low": 44,
-    "precipChance": 61
-   },
-   {
     "date": "2026-12-05",
     "high": 68,
-    "low": 47,
+    "low": 46,
     "precipChance": 20
    },
    {
     "date": "2026-12-06",
-    "high": 53,
+    "high": 52,
     "low": 51,
     "precipChance": 10
    },
    {
     "date": "2026-12-07",
-    "high": 62,
-    "low": 45,
+    "high": 60,
+    "low": 43,
     "precipChance": 100
    },
    {
     "date": "2026-12-08",
-    "high": 51,
+    "high": 46,
     "low": 41,
-    "precipChance": 0
+    "precipChance": 1
    },
    {
     "date": "2026-12-09",
-    "high": 51,
-    "low": 43,
-    "precipChance": 7
+    "high": 48,
+    "low": 40,
+    "precipChance": 8
    },
    {
     "date": "2026-12-10",
     "high": 46,
-    "low": 42,
-    "precipChance": 33
+    "low": 40,
+    "precipChance": 29
+   },
+   {
+    "date": "2026-12-11",
+    "high": 46,
+    "low": 38,
+    "precipChance": 28
    }
   ],
   "weekend": [
@@ -260,24 +260,24 @@
     "date": "2026-12-05",
     "day": "sat",
     "high": 68,
-    "low": 47,
+    "low": 46,
     "precipChance": 20,
-    "summary": "Cloudy. Highs around 68 and lows around 47.",
-    "wind": "8 mph",
+    "summary": "Partly cloudy. Highs around 68 and lows around 46.",
+    "wind": "9 mph",
     "hourly": []
    },
    {
     "date": "2026-12-06",
     "day": "sun",
-    "high": 53,
+    "high": 52,
     "low": 51,
     "precipChance": 10,
-    "summary": "Cloudy. Highs around 53 and lows around 51.",
-    "wind": "11 mph",
+    "summary": "Mostly cloudy. Highs around 52 and lows around 51.",
+    "wind": "10 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-04T17:53:24.673698Z",
+  "fetchedAt": "2026-12-05T11:52:41.137309Z",
   "location": "New York, NY"
  }
 }

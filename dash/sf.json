@@ -1,86 +1,86 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-04T17:54:31.429556Z",
+ "eventsUpdatedAt": "2026-12-05T11:55:06.397469Z",
  "ranges": {
-  "today": "2026-12-04",
+  "today": "2026-12-05",
   "sat": "2026-12-05",
   "sun": "2026-12-06"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Festival",
+   "category": "Market",
    "city": "San Francisco",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "7:00 PM",
-   "note": "7th annual Winterfest returns Dec 4-6; holiday lighting celebration 5-7pm on Friday.",
+   "dayLabel": "周六",
+   "endTime": "5:00 PM",
+   "note": "Two-day makers market with demos, workshops and holiday goods; Sat 10 AM-5 PM.",
    "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
-   "startTime": "5:00 PM",
-   "title": "SF's 2026 “Winterfest” at Salesforce Park",
-   "venue": "Salesforce Park, San Francisco"
+   "sourceUrl": "https://sf.funcheap.com/good-market-2026/",
+   "startTime": "10:00 AM",
+   "title": "Make Good Market 2026",
+   "venue": "Heath Ceramics, 2900 18th St, San Francisco"
   },
   {
    "bucket": "today",
-   "category": "Festival",
+   "category": "Museum",
    "city": "San Francisco",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Menorah lighting ceremony at 2:30pm; festival runs Dec 4-11.",
+   "note": "Free general admission for Bay Area residents every Saturday; timed tickets required.",
    "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
-   "startTime": "2:30 PM",
-   "title": "Union Square's 2026 Chanukah Festival: 25-Foot-Tall Menorah",
-   "venue": "Union Square Park, San Francisco"
+   "sourceUrl": "https://sf.funcheap.com/2026/12/05/",
+   "startTime": "9:30 AM",
+   "title": "Free Legion of Honor Museum Day for Bay Area Residents",
+   "venue": "Legion of Honor, San Francisco"
+  },
+  {
+   "bucket": "today",
+   "category": "Museum",
+   "city": "San Francisco",
+   "date": "2026-12-05",
+   "day": "today",
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Free general admission for Bay Area residents every Saturday; timed tickets required.",
+   "price": "Free",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/05/",
+   "startTime": "9:30 AM",
+   "title": "Free de Young Museum Day for Bay Area Residents",
+   "venue": "de Young Museum, San Francisco"
   },
   {
    "bucket": "today",
    "category": "Festival",
    "city": "San Francisco",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "8:00 PM",
-   "note": "36th annual holiday stroll with snowfall and tap dancing trees, 5-8pm.",
+   "dayLabel": "周六",
+   "endTime": "1:00 PM",
+   "note": "Neighborhood holiday pop-up with botanicals; Sat 9 AM-1 PM.",
    "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
-   "startTime": "5:00 PM",
-   "title": "Free 2026 Hayes Valley Holiday Stroll w/ Snowfall + Tap Dancing Trees",
-   "venue": "Hayes Valley, San Francisco"
+   "sourceUrl": "https://sf.funcheap.com/2026/12/05/",
+   "startTime": "9:00 AM",
+   "title": "A Yuletide Gathering: Bayfolk Botanicals Holiday Pop-Up",
+   "venue": "Vino Rosso Parklet, San Francisco"
   },
   {
    "bucket": "today",
-   "category": "Festival",
+   "category": "Workshop",
    "city": "San Francisco",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "10:00 PM",
-   "note": "Opening night of the free holiday projection arts festival, running Dec 4-13.",
-   "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
-   "startTime": "6:00 PM",
-   "title": "“Let's Glow SF” 2026: Holiday Projection Arts Fest (Opening Night)",
-   "venue": "Harry Bridges Plaza, San Francisco"
-  },
-  {
-   "bucket": "today",
-   "category": "Art",
-   "city": "San Francisco",
-   "date": "2026-12-04",
-   "day": "today",
-   "dayLabel": "周五",
-   "endTime": "9:00 PM",
-   "note": "Monthly first-Friday art crawl through North Beach galleries and shops.",
-   "price": "Free",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/04/",
-   "startTime": "5:00 PM",
-   "title": "North Beach First Fridays Art Crawl",
-   "venue": "North Beach, San Francisco"
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Make botanical holiday cards and presses at the Conservatory of Flowers.",
+   "price": "$65",
+   "sourceUrl": "https://townwild.com/golden-gate-park",
+   "startTime": "10:30 AM",
+   "title": "Grow + Make: Botanical Holiday Cards & Presses",
+   "venue": "Conservatory of Flowers, 100 John F Kennedy Dr, San Francisco"
   }
  ],
  "events": [
@@ -192,43 +192,37 @@
  ],
  "weather": {
   "current": {
-   "temp": 53,
-   "feelsLike": 50,
-   "high": 57,
-   "low": 46,
-   "description": "Overcast",
-   "precipChance": 11,
-   "humidity": 82,
-   "wind": "6 mph",
+   "temp": 45,
+   "feelsLike": 40,
+   "high": 58,
+   "low": 44,
+   "description": "Clear",
+   "precipChance": 1,
+   "humidity": 75,
+   "wind": "4 mph",
    "uvIndex": 3,
-   "airQualityIndex": 37,
+   "airQualityIndex": 41,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-04",
-   "high": 57,
-   "low": 46,
-   "precipChance": 11,
-   "summary": "Overcast. Highs around 57 and lows around 46."
+   "date": "2026-12-05",
+   "high": 58,
+   "low": 44,
+   "precipChance": 1,
+   "summary": "Overcast. Highs around 58 and lows around 44."
   },
   "daily": [
    {
-    "date": "2026-12-04",
-    "high": 57,
-    "low": 46,
-    "precipChance": 11
-   },
-   {
     "date": "2026-12-05",
-    "high": 59,
-    "low": 46,
+    "high": 58,
+    "low": 44,
     "precipChance": 1
    },
    {
     "date": "2026-12-06",
-    "high": 58,
-    "low": 50,
-    "precipChance": 11
+    "high": 56,
+    "low": 48,
+    "precipChance": 13
    },
    {
     "date": "2026-12-07",
@@ -238,46 +232,52 @@
    },
    {
     "date": "2026-12-08",
-    "high": 62,
-    "low": 51,
+    "high": 61,
+    "low": 50,
     "precipChance": 0
    },
    {
     "date": "2026-12-09",
     "high": 62,
     "low": 52,
-    "precipChance": 1
+    "precipChance": 0
    },
    {
     "date": "2026-12-10",
-    "high": 61,
+    "high": 62,
     "low": 53,
-    "precipChance": 26
+    "precipChance": 17
+   },
+   {
+    "date": "2026-12-11",
+    "high": 57,
+    "low": 51,
+    "precipChance": 15
    }
   ],
   "weekend": [
    {
     "date": "2026-12-05",
     "day": "sat",
-    "high": 59,
-    "low": 46,
+    "high": 58,
+    "low": 44,
     "precipChance": 1,
-    "summary": "Overcast. Highs around 59 and lows around 46.",
+    "summary": "Overcast. Highs around 58 and lows around 44.",
     "wind": "7 mph",
     "hourly": []
    },
    {
     "date": "2026-12-06",
     "day": "sun",
-    "high": 58,
-    "low": 50,
-    "precipChance": 11,
-    "summary": "Overcast. Highs around 58 and lows around 50.",
-    "wind": "9 mph",
+    "high": 56,
+    "low": 48,
+    "precipChance": 13,
+    "summary": "Overcast. Highs around 56 and lows around 48.",
+    "wind": "8 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-04T17:53:18.703589Z",
+  "fetchedAt": "2026-12-05T11:52:34.439534Z",
   "location": "San Francisco, CA"
  }
 }
