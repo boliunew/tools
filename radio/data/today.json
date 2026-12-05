@@ -1,78 +1,78 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-04T19:10:42Z",
- "date": "2026-12-04",
+ "generated": "2026-12-05T18:49:01Z",
+ "date": "2026-12-05",
  "engine": "edge",
- "total": 430.7,
- "short": 241.8,
+ "total": 473.9,
+ "short": 280.0,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612041109",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612051047",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月4日 星期五",
-   "dur": 12.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612041109",
+   "sub": "12月5日 星期六",
+   "dur": 10.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "周五了，坚持一下就周末了！今天是12月4日，星期五。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "周末还出门，辛苦了。12月5日，星期六，通勤电台准时上线。不想听的直接按下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 59°/46°F",
-   "dur": 26.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612041109",
+   "sub": "Upland 阴天 59°/43°F",
+   "dur": 32.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏53度，11摄氏度。傍晚5点下班大约华氏53度，12摄氏度。白天最高59度，约15摄氏度；最低46度。基本不会下雨。白天空气质量良好，指数最高47。今天日落时间是傍晚4点40分。"
+     "t": "Upland今天阴天。早上7点出门大约华氏43度，6摄氏度，体感38度。傍晚5点下班大约华氏52度，11摄氏度，体感46度。白天最高59度，约15摄氏度；最低43度。基本不会下雨。白天空气质量中等，指数最高51。今天日落时间是傍晚4点40分。提醒一下：早晚比较冷，多穿一件。"
     }
    ]
   },
   {
    "id": "market",
    "title": "📊 大盘",
-   "sub": "谨慎",
-   "dur": 29.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612041109",
+   "sub": "防守",
+   "dur": 34.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月3日收盘。标普500 ETF 上涨0.0%，纳指100 ETF 上涨0.9%。恐慌指数VIX 18.5，正常水平。标普成分股里，65%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
+     "t": "先看大盘，数据截至美股12月4日收盘。标普500 ETF 下跌1.5%，纳指100 ETF 下跌2.6%。恐慌指数VIX 21.7，偏高，市场有点紧张。标普成分股里，65%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "29 个候选",
-   "dur": 64.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612041109",
+   "sub": "17 个候选",
+   "dur": 63.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天29个候选，评分最高的是Okta，代码 O K T A。不想听细节可以按下一首。"
+     "t": "股票池今天17个候选，评分最高的是Mettler Toledo，代码 M T D。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了498只股票，其中回踩金坑12个，RSI2 超跌反弹9个，血筹码6个，强势新高1个，挤压突破1个。评分最高的三个是："
+     "t": "细节：一共扫描了498只股票，其中回踩金坑11个，RSI2 超跌反弹3个，血筹码2个，强势新高1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Okta，代码 O K T A，强势新高信号，收盘价232.17美元，止损参考198.90。"
+     "t": "第1，Mettler Toledo，代码 M T D，回踩金坑信号，收盘价1711.17美元，止损参考1666.52。"
     },
     {
      "lang": "zh",
-     "t": "第2，CrowdStrike，代码 C R W D，挤压突破信号，收盘价271.62美元，止损参考246.71。"
+     "t": "第2，Revvity，代码 R V T Y，回踩金坑信号，收盘价157.53美元，止损参考150.83。"
     },
     {
      "lang": "zh",
-     "t": "第3，Walmart，代码 W M T，RSI2 超跌反弹信号，收盘价126.04美元，止损参考119.02。"
+     "t": "第3，McKesson，代码 M C K，回踩金坑信号，收盘价1073.80美元，止损参考1036.14。"
     },
     {
      "lang": "zh",
@@ -83,22 +83,26 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "今明两天清静",
-   "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612041109",
+   "sub": "1 件大事",
+   "dur": 14.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "今明两天没有重要经济数据，也没有千亿市值以上的公司发财报。"
+     "t": "12月8日，有1家大公司发财报。"
+    },
+    {
+     "lang": "zh",
+     "t": "BHP，代码 B H P，发财报。期权定价波动正负5.9%。标签：样本不足。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "BBC · Al Jazeera · NPR",
-   "dur": 66.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612041109",
+   "sub": "Al Jazeera · BBC · NPR",
+   "dur": 89.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +110,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，商业，难度B2。大意是：为什么人们看到的社交媒体评论截然不同。"
+     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：巴黎圣日耳曼队以十人阵容击败图卢兹队，取得法甲联赛十连胜。"
     },
     {
      "lang": "en",
-     "t": "Why people see totally different social media comments"
+     "t": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game"
     },
     {
      "lang": "en",
-     "t": "Why do Facebook and Instagram show different comments to different people and does it matter?"
+     "t": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自Al Jazeera，国际，难度B2。"
+     "t": "第2条，来自BBC，国际，难度B2。大意是：据官方媒体报道，中国高速公路隧道火灾造成26人死亡。"
     },
     {
      "lang": "en",
-     "t": "US Muslim groups report bomb threat against mosques in North Carolina"
+     "t": "Highway tunnel fire in China kills 26, state media reports"
     },
     {
      "lang": "en",
-     "t": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities."
+     "t": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。"
+     "t": "第3条，来自NPR，综合，难度B2。大意是：联邦法院允许肯尼迪中心主楼关闭进行翻修。"
     },
     {
      "lang": "en",
-     "t": "Supreme Court rules against parent challenging state vaccine laws on religious grounds"
+     "t": "Federal court allows Kennedy Center's main building to close for renovations"
     },
     {
      "lang": "en",
-     "t": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines."
+     "t": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\""
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "desert · de nada",
-   "dur": 30.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612041109",
+   "sub": "throw · el invierno",
+   "dur": 30.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +159,15 @@
     },
     {
      "lang": "en",
-     "t": "desert"
+     "t": "throw"
     },
     {
      "lang": "zh",
-     "t": "意思是：沙漠。拼写是："
+     "t": "意思是：扔。拼写是："
     },
     {
      "lang": "en",
-     "t": "d, e, s, e, r, t"
+     "t": "t, h, r, o, w"
     },
     {
      "lang": "zh",
@@ -171,7 +175,7 @@
     },
     {
      "lang": "en",
-     "t": "desert"
+     "t": "throw"
     },
     {
      "lang": "zh",
@@ -179,15 +183,15 @@
     },
     {
      "lang": "es",
-     "t": "de nada"
+     "t": "el invierno"
     },
     {
      "lang": "zh",
-     "t": "意思是：不客气。跟着读一遍。"
+     "t": "意思是：冬天。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "de nada"
+     "t": "el invierno"
     }
    ]
   },
@@ -195,8 +199,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "口头禅",
-   "dur": 13.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612041109",
+   "dur": 11.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
@@ -204,15 +208,15 @@
     },
     {
      "lang": "en",
-     "t": "That makes sense"
+     "t": "Just kidding"
     },
     {
      "lang": "zh",
-     "t": "意思是：有道理；明白了"
+     "t": "意思是：开玩笑的"
     },
     {
      "lang": "en",
-     "t": "That makes sense"
+     "t": "Just kidding"
     }
    ],
    "opt": true
@@ -220,61 +224,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "对讲机用语",
-   "dur": 52.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612041109",
+   "sub": "报柜号/拼字母",
+   "dur": 82.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：对讲机用语。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：报柜号/拼字母。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "收到。"
+     "t": "F 和 S"
     },
     {
      "lang": "en",
-     "t": "Copy that."
+     "t": "F as in Foxtrot, S as in Sierra."
     },
     {
      "lang": "en",
-     "t": "Copy that."
+     "t": "F as in Foxtrot, S as in Sierra."
     },
     {
      "lang": "zh",
-     "t": "收到/明白。"
+     "t": "A、E、I"
     },
     {
      "lang": "en",
-     "t": "10-4."
+     "t": "A as in Alpha, E as in Echo, I as in India."
     },
     {
      "lang": "en",
-     "t": "10-4."
+     "t": "A as in Alpha, E as in Echo, I as in India."
     },
     {
      "lang": "zh",
-     "t": "请讲。"
+     "t": "K、X、Y"
     },
     {
      "lang": "en",
-     "t": "Go ahead."
+     "t": "K as in Kilo, X as in X-ray, Y as in Yankee."
     },
     {
      "lang": "en",
-     "t": "Go ahead."
+     "t": "K as in Kilo, X as in X-ray, Y as in Yankee."
     },
     {
      "lang": "zh",
-     "t": "稍等。"
+     "t": "O、P、R"
     },
     {
      "lang": "en",
-     "t": "Stand by."
+     "t": "O as in Oscar, P as in Papa, R as in Romeo."
     },
     {
      "lang": "en",
-     "t": "Stand by."
+     "t": "O as in Oscar, P as in Papa, R as in Romeo."
     },
     {
      "lang": "zh",
@@ -286,13 +290,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "中东：左手与鞋底",
-   "dur": 17.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612041109",
+   "sub": "韩国：别用红笔写人名",
+   "dur": 16.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：中东：左手与鞋底。身体部位也有礼仪含义。做法：吃饭、握手、递东西用右手；坐着翘腿时别让鞋底对着别人；用鞋子打人或扔鞋是很严重的侮辱。"
+     "t": "今日一招：韩国：别用红笔写人名。用红色写活人的名字，传统上联想到死亡。做法：签名、写贺卡、写名字用黑色或蓝色笔；给韩国同事写便条也避开红笔。"
     }
    ],
    "opt": true
@@ -300,13 +304,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1881 · 1906 · 1945",
-   "dur": 19.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612041109",
+   "sub": "1949 · 1979 · 2024",
+   "dur": 22.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1881年，洛杉矶时报创刊。1906年，中国同盟会策动江西萍乡、湖南浏阳与醴陵同时起事，萍浏醴起义爆发。1945年，美国参议院批准美国加入联合国。"
+     "t": "历史上的今天。1949年，新华广播电台更名成现在的中央人民广播电台。1979年，联合国《月球协定》签字。2024年，法国总理米歇尔·巴尼耶在不信任动议被通过后辞职，成为第五共和国在任时间最短的总理。"
     }
    ],
    "opt": true
@@ -314,21 +318,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "念奴娇·赤壁怀古",
-   "dur": 86.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612041109",
+   "sub": "定风波·莫听穿林打叶声",
+   "dur": 61.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：念奴娇·赤壁怀古。写于1082年，他45岁，在黄州（今湖北黄冈）赤壁矶。"
+     "t": "读一首苏轼：定风波·莫听穿林打叶声。写于1082年，他45岁，在黄州沙湖道中。"
     },
     {
      "lang": "zh",
-     "t": "大江东去，浪淘尽，千古风流人物。故垒西边，人道是，三国周郎赤壁。乱石穿空，惊涛拍岸，卷起千堆雪。江山如画，一时多少豪杰。遥想公瑾当年，小乔初嫁了，雄姿英发。羽扇纶巾，谈笑间，樯橹灰飞烟灭。故国神游，多情应笑我，早生华发。人生如梦，一尊还酹江月。"
+     "t": "莫听穿林打叶声，何妨吟啸且徐行。竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。料峭春风吹酒醒，微冷，山头斜照却相迎。回首向来萧瑟处，归去，也无风雨也无晴。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：长江滚滚向东流去，波浪冲刷尽了千百年来的英雄人物。旧营垒的西边，人们说那就是三国时周瑜大破曹军的赤壁。乱石直插天空，惊涛拍打江岸，卷起千万堆雪白的浪花。江山美得像一幅画，那个时代涌现了多少豪杰！遥想当年的周瑜，小乔刚刚嫁给他，他英姿勃发。手摇羽扇、头戴纶巾，谈笑之间，曹军的战船就在火中化为灰烬。我神游当年的战场，该笑我太多情了吧，这么早就生出了白发。人生就像一场梦，还是举起一杯酒，洒给江上的明月吧。"
+     "t": "白话意思是：不要去理会那穿过树林、打在叶子上的雨声，不妨一边吟诗长啸，一边慢慢走。拄着竹杖、穿着草鞋，比骑马还轻快，怕什么？披一身蓑衣在风雨里，我这一生都可以这样过。微寒的春风把我的酒意吹醒，有点冷，山头西斜的太阳却正迎着我。回头看看刚才风雨萧瑟的地方，回去吧，对我来说，既没有风雨，也没有晴天。"
     }
    ],
    "opt": true
@@ -337,12 +341,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612041109",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612051047",
    "text": [
     {
      "lang": "zh",
-     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
