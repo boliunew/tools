@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T21:57:28Z",
+ "generated": "2026-12-05T22:51:59Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "OpenAI 与 Anthropic 发现加密弱点 引NSA警告",
-     "d": "OpenAI 与 Anthropic 在测试未发布的AI模型时发现现有加密系统数学弱点，促使美国国家安全局于本周三发布警告称可能对网络安全构成重大威胁。八大科技公司呼吁尽快升级安全系统，NSA强调暂无立即广泛威胁。此事凸显AI加速发现关键系统漏洞的风险，促使业界加速向后量子密码迁移。",
+     "t": "OpenAI 与 Anthropic 发现加密弱点 引发 NSA 警告",
+     "d": "OpenAI 与 Anthropic 在测试未发布的 AI 模型时发现现有加密数学弱点，促使美国国家安全局警告称可能对在线安全构成“显著威胁”。此事凸显 AI 对密码学安全的潜在冲击，推动企业加速向后量子加密转型。",
      "src": [
       {
        "n": "BBC",
@@ -20,23 +20,23 @@
      "full": true
     },
     {
-     "t": "英国国王会晤科技巨头 通过十项AI发展原则",
-     "d": "包括英伟达、谷歌、微软在内的多家大型科技公司在与查尔斯三世国王会面后同意遵循《杜弗里斯府原则》十条AI发展指导方针，强调环境保护、以人为本以及AI服务于人类。该框架旨在推动AI安全、负责任使用，反映出政府与业界在规范AI风险方面的合作意愿。",
+     "t": "Nvidia 股价暴跌 拉低美股 市场担忧 AI 前景",
+     "d": "受多方因素影响，包括传闻 OpenAI 未达收入目标、Nvidia CEO 被参议院质询以及财报递交延迟，Nvidia 股价一度跌近 9%，带动 Nasdaq 与标普指数同步下跌。此跌幅反映投资者对 AI 投资回报和行业增长可持续性的焦虑，可能影响相关芯片与云计算公司的估值。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "NSA称AI实验室发现加密潜在威胁",
-     "d": "美国国家安全局指出，AI实验室已发现可能危及整个互联网安全的加密数学基础漏洞，提示加密体系面临新型技术挑战。此信息突显了AI在密码学领域的双刃剑作用，可能推动更快速的安全技术升级。",
+     "t": "英国国王主持 AI 十项原则会议 大型科技公司承诺遵守",
+     "d": "包括 Nvidia、Google、Microsoft 在内的多家科技巨头在与查尔斯三世会晤后同意了“Dumfries House Principles”，强调环境保护、以人为本等十项 AI 开发准则。此举旨在塑造更负责任的 AI 生态，可能对行业监管和企业合规产生影响。",
      "src": [
       {
-       "n": "NPR",
-       "u": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
@@ -120,8 +120,8 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "巴基斯坦雷科迪克矿区袭击 8人死亡",
-     "d": "巴基斯坦布洛奇斯坦地区的雷科迪克铜矿遭到分离主义组织BLF袭击，导致3名外国人（1澳大利亚、2南非）及5名巴基斯坦人死亡，另有多人被劫持。此事件加剧该地区的安全不稳定性，并可能影响矿业投资与区域供应链。",
+     "t": "巴基斯坦矿区袭击 8 人死亡 其中含 3 名外国人",
+     "d": "巴基斯坦 Balochistan 地区的 Reko Diq 矿业项目遭到 Balochistan Liberation Front 袭击，导致 3 名外国人（1 澳、2 南非）和 5 名巴基斯坦人死亡，另有多人被劫持并受伤。此事件突显该地区资源争夺与分裂主义冲突的激化，对矿业投资安全形成警示。",
      "src": [
       {
        "n": "BBC",
@@ -129,46 +129,62 @@
       },
       {
        "n": "德国之声",
-       "u": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+       "u": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
       }
      ],
      "full": true
     },
     {
-     "t": "福建高速隧道卡车起火 26人死亡",
-     "d": "福建省吉坑隧道内一辆载有塑料制品的半挂卡车起火，导致至少26人死亡，其中多数为卡车后方巴士乘客，司机在消防前逃离车辆。事故凸显高速公路安全管理和应急响应的重要性。",
+     "t": "美军首次以 firing squad 执行 2009 年福特胡德枪击案凶手",
+     "d": "前军医 Nidal Hasan 于 2026 年 12 月 7 日在德克萨斯州福特胡德基地被美军 firing squad 执行，这是自 1961 年以来美军首次处决。此事件标志美国军方对长期争议的极端案件进行最终法律裁决。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "n": "CBC",
-       "u": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "英国 MI6 长官警告 AI 可能带来灾难性风险",
-     "d": "在多哈安全论坛上，情报局长指出 AI 可能催生大规模网络中断和自主武器，呼吁国际合作制定防范措施。",
+     "t": "MI6 首席警告 AI 可能加速武器研发 呼吁全球立即行动",
+     "d": "英国情报局局长 Blaise Metreweli 在多哈论坛上警告称，AI 正被用于加速化学、生物及自主武器的研发，并加剧网络安全威胁，呼吁各国政府、企业和公众立即遵循网络安全指南。此警示凸显 AI 在军事与安全领域的双刃剑属性，可能促使政策制定加速。",
      "src": [
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
       },
       {
        "n": "ABC News",
        "u": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880"
       }
-     ]
+     ],
+     "full": true
+    },
+    {
+     "t": "沙特联盟对胡塞武装发动决定性军事行动",
+     "d": "因胡塞武装近期对沙特领土的导弹和港口袭击，沙特领导的联军宣布对胡塞武装进行“决定性军事回应”，并警告将攻击利雅得标志性建筑及阿美石油总部。局势升级可能进一步影响中东地区安全与全球能源供应。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983"
+      }
+     ],
+     "full": true
     }
    ]
   }
  ],
  "pick": {
-  "t": "OpenAI 与 Anthropic 揭示加密系统弱点",
-  "d": "AI 直接触及全球信息安全基石，若漏洞广泛存在，将迫使企业与政府加速升级加密防护，对科技市场与监管都产生深远影响。"
+  "t": "OpenAI 与 Anthropic 发现加密弱点并警告美国",
+  "d": "该发现直接触及互联网安全核心，若加密体系被 AI 攻破，将迫使行业快速升级防御技术，对科技企业与国家安全皆有深远影响。"
  },
  "week": []
 }
