@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T21:57:28Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "OpenAI 与 Anthropic 发现加密弱点 引NSA警告",
+     "d": "OpenAI 与 Anthropic 在测试未发布的AI模型时发现现有加密系统数学弱点，促使美国国家安全局于本周三发布警告称可能对网络安全构成重大威胁。八大科技公司呼吁尽快升级安全系统，NSA强调暂无立即广泛威胁。此事凸显AI加速发现关键系统漏洞的风险，促使业界加速向后量子密码迁移。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英国国王会晤科技巨头 通过十项AI发展原则",
+     "d": "包括英伟达、谷歌、微软在内的多家大型科技公司在与查尔斯三世国王会面后同意遵循《杜弗里斯府原则》十条AI发展指导方针，强调环境保护、以人为本以及AI服务于人类。该框架旨在推动AI安全、负责任使用，反映出政府与业界在规范AI风险方面的合作意愿。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "NSA称AI实验室发现加密潜在威胁",
+     "d": "美国国家安全局指出，AI实验室已发现可能危及整个互联网安全的加密数学基础漏洞，提示加密体系面临新型技术挑战。此信息突显了AI在密码学领域的双刃剑作用，可能推动更快速的安全技术升级。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/4 周五 收盘：标普500 ETF（SPY）-1.50%，纳指100 ETF（QQQ）-2.64%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 21.7；65% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：FTNT +8.3%、AKAM +7.3%、ULTA +5.9%；跌幅最大：COHR -9.5%、ORCL -9.4%、MPWR -8.1%",
+     "d": "扫描范围约 512 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/8 周二的重要财报：BHP（时间未定）、SNPS（盘后）、AZO（盘前）、SUNB（盘前）、CASY（盘后）",
+     "d": "按市值挑出最大的几家，共 6 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：ISM 采购经理指数（12/4 周五）",
+     "d": "ISM Non-Manufacturing Business Activity 实际 59.4（预期 —，前值 53.8）；ISM Non-Manufacturing Employment 实际 48.9（预期 51.4，前值 51.4）。50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格…",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/10 周四 10:30：EIA 原油库存（重要性：低）",
+     "d": "库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/10 周四 14:00：美联储利率决议（重要性：高）",
+     "d": "关注利率决定、点阵图和鲍威尔发布会措辞。鹰派 → 美元、收益率上行，科技股承压；鸽派 → 成长股、黄金、比特币受益。决议当天波动往往在发布会期间。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "巴基斯坦雷科迪克矿区袭击 8人死亡",
+     "d": "巴基斯坦布洛奇斯坦地区的雷科迪克铜矿遭到分离主义组织BLF袭击，导致3名外国人（1澳大利亚、2南非）及5名巴基斯坦人死亡，另有多人被劫持。此事件加剧该地区的安全不稳定性，并可能影响矿业投资与区域供应链。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "福建高速隧道卡车起火 26人死亡",
+     "d": "福建省吉坑隧道内一辆载有塑料制品的半挂卡车起火，导致至少26人死亡，其中多数为卡车后方巴士乘客，司机在消防前逃离车辆。事故凸显高速公路安全管理和应急响应的重要性。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英国 MI6 长官警告 AI 可能带来灾难性风险",
+     "d": "在多哈安全论坛上，情报局长指出 AI 可能催生大规模网络中断和自主武器，呼吁国际合作制定防范措施。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "OpenAI 与 Anthropic 揭示加密系统弱点",
+  "d": "AI 直接触及全球信息安全基石，若漏洞广泛存在，将迫使企业与政府加速升级加密防护，对科技市场与监管都产生深远影响。"
+ },
+ "week": []
+}
