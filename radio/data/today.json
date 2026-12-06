@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-05T18:49:01Z",
- "date": "2026-12-05",
+ "generated": "2026-12-06T18:46:58Z",
+ "date": "2026-12-06",
  "engine": "edge",
- "total": 473.9,
- "short": 280.0,
+ "total": 470.2,
+ "short": 274.5,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612051047",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612061045",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月5日 星期六",
-   "dur": 10.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612051047",
+   "sub": "12月6日 星期日",
+   "dur": 11.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。12月5日，星期六，通勤电台准时上线。不想听的直接按下一首。"
+     "t": "周末还出门，辛苦了。今天是12月6日，星期日。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 59°/43°F",
-   "dur": 32.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612051047",
+   "sub": "Upland 多云 62°/42°F",
+   "dur": 32.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏43度，6摄氏度，体感38度。傍晚5点下班大约华氏52度，11摄氏度，体感46度。白天最高59度，约15摄氏度；最低43度。基本不会下雨。白天空气质量中等，指数最高51。今天日落时间是傍晚4点40分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天多云。早上7点出门大约华氏42度，5摄氏度，体感37度。傍晚5点下班大约华氏54度，12摄氏度，体感49度。白天最高62度，约17摄氏度；最低42度。基本不会下雨。白天空气质量良好，指数最高49。今天日落时间是傍晚4点40分。提醒一下：早晚比较冷，多穿一件。"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 34.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612051047",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +52,7 @@
    "title": "📈 股票池",
    "sub": "17 个候选",
    "dur": 63.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612051047",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
@@ -85,7 +85,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "1 件大事",
    "dur": 14.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612051047",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
@@ -101,8 +101,8 @@
    "id": "news",
    "title": "📰 英文新闻",
    "sub": "Al Jazeera · BBC · NPR",
-   "dur": 89.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612051047",
+   "dur": 80.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
@@ -110,48 +110,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：巴黎圣日耳曼队以十人阵容击败图卢兹队，取得法甲联赛十连胜。"
+     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：“他们知道这是种族歧视”：荷兰的“黑彼得”传统即将走向消亡。"
     },
     {
      "lang": "en",
-     "t": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game"
+     "t": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out"
     },
     {
      "lang": "en",
-     "t": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points."
+     "t": "The racist depiction of St Nicholas's aide has long been a Dutch staple."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，国际，难度B2。大意是：据官方媒体报道，中国高速公路隧道火灾造成26人死亡。"
+     "t": "第2条，来自BBC，科学，难度B2。大意是：认识一下这些山羊，它们将为苏格兰本土羊绒的软性发布添彩。"
     },
     {
      "lang": "en",
-     "t": "Highway tunnel fire in China kills 26, state media reports"
+     "t": "Meet the goats soft-launching Scottish-grown cashmere"
     },
     {
      "lang": "en",
-     "t": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+     "t": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。大意是：联邦法院允许肯尼迪中心主楼关闭进行翻修。"
+     "t": "第3条，来自NPR，综合，难度B2。大意是：继机场更名后，特朗普又将加利福尼亚州的两处地标建筑更名为约翰·韦恩。"
     },
     {
      "lang": "en",
-     "t": "Federal court allows Kennedy Center's main building to close for renovations"
+     "t": "Trump renames 2 California landmarks in honor of John Wayne after airport name change"
     },
     {
      "lang": "en",
-     "t": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\""
+     "t": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\""
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "throw · el invierno",
-   "dur": 30.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612051047",
+   "sub": "opposite · porque",
+   "dur": 32.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
@@ -159,15 +159,15 @@
     },
     {
      "lang": "en",
-     "t": "throw"
+     "t": "opposite"
     },
     {
      "lang": "zh",
-     "t": "意思是：扔。拼写是："
+     "t": "意思是：在…对面。拼写是："
     },
     {
      "lang": "en",
-     "t": "t, h, r, o, w"
+     "t": "o, p, p, o, s, i, t, e"
     },
     {
      "lang": "zh",
@@ -175,7 +175,7 @@
     },
     {
      "lang": "en",
-     "t": "throw"
+     "t": "opposite"
     },
     {
      "lang": "zh",
@@ -183,40 +183,44 @@
     },
     {
      "lang": "es",
-     "t": "el invierno"
+     "t": "porque"
     },
     {
      "lang": "zh",
-     "t": "意思是：冬天。跟着读一遍。"
+     "t": "意思是：因为。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el invierno"
+     "t": "porque"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "口头禅",
-   "dur": 11.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612051047",
+   "sub": "易错",
+   "dur": 19.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一句口头禅。"
+     "t": "每日一句，今天说一个常见错误。不要说："
     },
     {
      "lang": "en",
-     "t": "Just kidding"
+     "t": "according to my experience"
     },
     {
      "lang": "zh",
-     "t": "意思是：开玩笑的"
+     "t": "应该说："
     },
     {
      "lang": "en",
-     "t": "Just kidding"
+     "t": "in my experience"
+    },
+    {
+     "lang": "zh",
+     "t": "根据我的经验。固定说法是 in my experience"
     }
    ],
    "opt": true
@@ -224,61 +228,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "报柜号/拼字母",
-   "dur": 82.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612051047",
+   "sub": "进出闸口",
+   "dur": 69.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：报柜号/拼字母。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：进出闸口。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "F 和 S"
+     "t": "我来提货。"
     },
     {
      "lang": "en",
-     "t": "F as in Foxtrot, S as in Sierra."
+     "t": "I'm here to pick up a load."
     },
     {
      "lang": "en",
-     "t": "F as in Foxtrot, S as in Sierra."
+     "t": "I'm here to pick up a load."
     },
     {
      "lang": "zh",
-     "t": "A、E、I"
+     "t": "这是订舱号。"
     },
     {
      "lang": "en",
-     "t": "A as in Alpha, E as in Echo, I as in India."
+     "t": "Here's the booking number."
     },
     {
      "lang": "en",
-     "t": "A as in Alpha, E as in Echo, I as in India."
+     "t": "Here's the booking number."
     },
     {
      "lang": "zh",
-     "t": "K、X、Y"
+     "t": "封条号是 482219。"
     },
     {
      "lang": "en",
-     "t": "K as in Kilo, X as in X-ray, Y as in Yankee."
+     "t": "The seal number is four eight two two one nine."
     },
     {
      "lang": "en",
-     "t": "K as in Kilo, X as in X-ray, Y as in Yankee."
+     "t": "The seal number is four eight two two one nine."
     },
     {
      "lang": "zh",
-     "t": "O、P、R"
+     "t": "能再核对一下封条号吗？"
     },
     {
      "lang": "en",
-     "t": "O as in Oscar, P as in Papa, R as in Romeo."
+     "t": "Can you check the seal number again?"
     },
     {
      "lang": "en",
-     "t": "O as in Oscar, P as in Papa, R as in Romeo."
+     "t": "Can you check the seal number again?"
     },
     {
      "lang": "zh",
@@ -290,13 +294,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "韩国：别用红笔写人名",
-   "dur": 16.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612051047",
+   "sub": "长截图：一次截下整个页面",
+   "dur": 19.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：韩国：别用红笔写人名。用红色写活人的名字，传统上联想到死亡。做法：签名、写贺卡、写名字用黑色或蓝色笔；给韩国同事写便条也避开红笔。"
+     "t": "今日一招：长截图：一次截下整个页面。聊天记录、长文章一张图保存。做法：正常截屏（电源键 + 音量下）；截图后底部工具栏点「滚动截屏」（向下的箭头）；一直点，直到截到想要的位置。"
     }
    ],
    "opt": true
@@ -304,13 +308,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1949 · 1979 · 2024",
-   "dur": 22.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612051047",
+   "sub": "1897 · 1938 · 2024",
+   "dur": 19.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1949年，新华广播电台更名成现在的中央人民广播电台。1979年，联合国《月球协定》签字。2024年，法国总理米歇尔·巴尼耶在不信任动议被通过后辞职，成为第五共和国在任时间最短的总理。"
+     "t": "历史上的今天。1897年，伦敦成为世界上首个发行出租车执照的城市。1938年，周恩来同蒋介石举行会谈，讨论国共合作破裂。2024年，叙利亚救国政府成功占领荷姆斯市。"
     }
    ],
    "opt": true
@@ -318,21 +322,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "定风波·莫听穿林打叶声",
-   "dur": 61.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612051047",
+   "sub": "江城子·乙卯正月二十日夜记梦",
+   "dur": 67.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：定风波·莫听穿林打叶声。写于1082年，他45岁，在黄州沙湖道中。"
+     "t": "读一首苏轼：江城子·乙卯正月二十日夜记梦。写于1075年，他38岁，在密州。"
     },
     {
      "lang": "zh",
-     "t": "莫听穿林打叶声，何妨吟啸且徐行。竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。料峭春风吹酒醒，微冷，山头斜照却相迎。回首向来萧瑟处，归去，也无风雨也无晴。"
+     "t": "十年生死两茫茫，不思量，自难忘。千里孤坟，无处话凄凉。纵使相逢应不识，尘满面，鬓如霜。夜来幽梦忽还乡，小轩窗，正梳妆。相顾无言，惟有泪千行。料得年年肠断处，明月夜，短松冈。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：不要去理会那穿过树林、打在叶子上的雨声，不妨一边吟诗长啸，一边慢慢走。拄着竹杖、穿着草鞋，比骑马还轻快，怕什么？披一身蓑衣在风雨里，我这一生都可以这样过。微寒的春风把我的酒意吹醒，有点冷，山头西斜的太阳却正迎着我。回头看看刚才风雨萧瑟的地方，回去吧，对我来说，既没有风雨，也没有晴天。"
+     "t": "白话意思是：你我生死相隔已经十年，彼此什么也不知道。不去刻意想念，却始终难以忘怀。你的孤坟远在千里之外，我无处向你诉说心中的凄凉。即使我们相见，你恐怕也认不出我了：我满面风尘，两鬓白如霜。夜里在梦中忽然回到了家乡，看见你在小屋窗前，正在梳妆。我们相对无言，只有泪水千行。料想那年年让我肝肠寸断的地方，就是明月照耀下、长着矮松的那座山冈。"
     }
    ],
    "opt": true
@@ -341,12 +345,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 6.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612051047",
+   "dur": 5.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612061045",
    "text": [
     {
      "lang": "zh",
-     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
+     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
     }
    ]
   }
