@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T21:59:20Z",
+ "generated": "2026-12-06T22:57:40Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "OpenAI、Anthropic发现加密弱点引NSA警告",
-     "d": "OpenAI与Anthropic在测试未发布的AI模型时发现了加密系统的数学弱点，促使美国国家安全局警告称这可能对在线安全构成重大威胁。八大科技公司呼吁尽快升级安全系统，NSA强调暂无广泛即时威胁，双方计划在2027年上半年转向后量子密码学。",
+     "t": "OpenAI 与 Anthropic 发现加密弱点促美NSA警告",
+     "d": "OpenAI 与 Anthropic 在测试未发布的 AI 模型时分别发现了加密系统的数学弱点，导致美国国家安全局警告此类漏洞可能对在线安全构成显著威胁。两家公司正加速向2027年上半年迁移至抗量子密码，并已收紧模型访问。此事凸显 AI 可能加速发现关键系统漏洞，推动业界加速采用后量子加密。",
      "src": [
       {
        "n": "BBC",
@@ -20,8 +20,8 @@
      "full": true
     },
     {
-     "t": "Anthropic投资人警告AI失控致灭绝",
-     "d": "Anthropic早期投资者、Skype联合创始人Jaan Tallinn称若不对AI进行监管，未来几年可能出现“灭绝”危机，并呼吁暂停AI模型训练，以防止其自我迭代加速。此警告凸显监管机构在应对快速演进的AI技术方面的紧迫性。",
+     "t": "Anthropic 投资者警告 AI 失控或致灭绝",
+     "d": "Anthropic 投资者、Skype 联合创始人 Jaan Tallinn 认为若不给 AI 设限，未来几年可能导致人类灭绝，并呼吁暂停 AI 模型训练。强调 AI 能力呈指数增长，需要政府及时监管。此言论加剧对 AI 风险的关注，可能推动全球监管力度升级。",
      "src": [
       {
        "n": "BBC",
@@ -31,8 +31,8 @@
      "full": true
     },
     {
-     "t": "黄仁勋受美议员质询 涉与特朗普关系",
-     "d": "在美国议员对其个人事务的审问中，英伟达CEO黄仁勋透露与前总统特朗普保持频繁通讯，并提及对特朗普的正面评价；此事恰逢美国国会换届，暗示大型科技公司将在新民主党主导的立法环境下面临更严格审查。",
+     "t": "英伟达 CEO 黄仁勋受美议员审问 暗示与特朗普关系密切",
+     "d": "在美议员对其个人丑闻的质询中，英伟达创始人黄仁勋被问及向特朗普项目提供数百万现金礼物，并透露与总统保持频繁电话及短信联系。此事正值美国国会民主党上台，科技公司面临更严监管审视。",
      "src": [
       {
        "n": "BBC",
@@ -130,27 +130,26 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "以色列紧急政府成立 取代内塔尼亚胡",
-     "d": "以色列反对派领袖Gadi Eisenkot宣布在12月6日截止日前组建紧急政府，获得46名议员支持，标志着内塔尼亚胡的总理任期即将结束。此举可能重塑以色列国内政治格局及其对地区安全政策的取向。",
+     "t": "以色列紧急组阁 埃森科特宣布新政府",
+     "d": "在连串安全危机后，反对党领袖埃森科特组建紧急政府，可能影响中东局势及地区政策走向。",
      "src": [
       {
        "n": "半岛电视台",
-       "u": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss"
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
       },
       {
        "n": "NPR",
        "u": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
       }
-     ],
-     "full": true
+     ]
     },
     {
-     "t": "也门胡塞武装击中利雅得高楼",
-     "d": "伊朗支持的胡塞武装使用无人机对沙特首都利雅得的Faisaliah塔发动攻击，造成建筑受损但无人伤亡，此事件是该组织针对沙特在也门军事行动的报复，显示地区冲突的升级风险。",
+     "t": "胡塞武装无人机击中利雅得 Al Faisaliah 塔",
+     "d": "也门胡塞武装用无人机击中沙特首都利雅得的 Al Faisaliah 塔，造成建筑外墙受损但无人伤亡。该塔是该国标志性摩天大楼，此次攻击是近期对沙特首都的第二次高层建筑袭击，显示地区安全形势持续恶化。",
      "src": [
       {
-       "n": "NPR",
-       "u": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086"
       },
       {
        "n": "半岛电视台",
@@ -160,39 +159,26 @@
      "full": true
     },
     {
-     "t": "以军空袭击毙哈马斯武装部负责人",
-     "d": "以色列军方宣布在加沙空袭中杀死哈马斯武装部首领，可能加剧冲突升级并影响油价。",
+     "t": "参议院民主党领袖舒默宣布 2028 不再竞选连任",
+     "d": "美国民主党参议院多数党领袖查克·舒默透露将于2028年不再寻求连任，并将在余下两年内为民主党夺取白宫铺路。舒默的退出将触发纽约州议席和党内领袖的竞争，恰逢民主党即将掌握国会两院。",
      "src": [
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/wireStory/ebola-relief-supply-workers-killed-congo-armed-attack-138704388"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss"
       }
-     ]
-    },
-    {
-     "t": "英国MI6局长警告 AI 潜在灾难性风险",
-     "d": "情报机构负责人呼吁全球合作监管AI，并指责俄罗斯利用AI加剧欧洲信息战。",
-     "src": [
-      {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats"
-      }
-     ]
+     ],
+     "full": true
     }
    ]
   }
  ],
  "pick": {
-  "t": "OpenAI 与 Anthropic 报告加密系统漏洞",
-  "d": "该事件直接暴露了生成式AI在信息安全领域的潜在威胁，可能促使监管机构加速制定AI安全标准，对科技股和网络安全市场产生深远影响。"
+  "t": "OpenAI 与 Anthropic 暗示美国加密系统存在漏洞",
+  "d": "该披露直接关系到全球网络安全与监管框架，AI 技术已开始影响国家关键基础设施，值得今日重点关注。"
  },
  "week": []
 }
