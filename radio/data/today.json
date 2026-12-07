@@ -1,36 +1,49 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-06T18:46:58Z",
- "date": "2026-12-06",
+ "generated": "2026-12-07T23:52:19Z",
+ "date": "2026-12-07",
  "engine": "edge",
- "total": 470.2,
- "short": 274.5,
+ "total": 497.5,
+ "short": 277.1,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612061045",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612071551",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月6日 星期日",
-   "dur": 11.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612061045",
+   "sub": "12月7日 星期一",
+   "dur": 11.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。今天是12月6日，星期日。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "新的一周开始了，加油！这里是你的通勤电台。今天是12月7日，星期一，方向盘上的下一首可以随时跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 多云 62°/42°F",
-   "dur": 32.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612061045",
+   "sub": "Upland 晴 65°/46°F",
+   "dur": 28.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天多云。早上7点出门大约华氏42度，5摄氏度，体感37度。傍晚5点下班大约华氏54度，12摄氏度，体感49度。白天最高62度，约17摄氏度；最低42度。基本不会下雨。白天空气质量良好，指数最高49。今天日落时间是傍晚4点40分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天晴。早上7点出门大约华氏48度，9摄氏度，体感42度。傍晚5点下班大约华氏55度，13摄氏度，体感48度。白天最高65度，约18摄氏度；最低46度。基本不会下雨。白天空气质量良好，指数最高34。今天日落时间是傍晚4点41分。"
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "title": "🔭 天象",
+   "sub": "Upland",
+   "dur": 8.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612071551",
+   "text": [
+    {
+     "lang": "zh",
+     "t": "天象提醒。明天，新月。前后几晚没有月光，最适合看星星和银河。"
     }
    ]
   },
@@ -39,7 +52,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 34.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612061045",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +65,7 @@
    "title": "📈 股票池",
    "sub": "17 个候选",
    "dur": 63.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612061045",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
@@ -84,16 +97,16 @@
    "id": "calendar",
    "title": "🗓️ 财报与数据",
    "sub": "1 件大事",
-   "dur": 14.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612061045",
+   "dur": 13.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "12月8日，有1家大公司发财报。"
+     "t": "明天，有1家大公司发财报。"
     },
     {
      "lang": "zh",
-     "t": "BHP，代码 B H P，发财报。期权定价波动正负5.9%。标签：样本不足。"
+     "t": "BHP，代码 B H P，发财报。期权定价波动正负5.6%。标签：样本不足。"
     }
    ]
   },
@@ -101,8 +114,8 @@
    "id": "news",
    "title": "📰 英文新闻",
    "sub": "Al Jazeera · BBC · NPR",
-   "dur": 80.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612061045",
+   "dur": 80.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
@@ -110,48 +123,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：“他们知道这是种族歧视”：荷兰的“黑彼得”传统即将走向消亡。"
+     "t": "第1条，来自Al Jazeera，国际，难度B1。大意是：无喘息之机：加沙难民营再次被雨水淹没，巴勒斯坦家庭苦苦挣扎。"
     },
     {
      "lang": "en",
-     "t": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out"
+     "t": "No respite: Palestinian families struggle as rain floods Gaza camps again"
     },
     {
      "lang": "en",
-     "t": "The racist depiction of St Nicholas's aide has long been a Dutch staple."
+     "t": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，科学，难度B2。大意是：认识一下这些山羊，它们将为苏格兰本土羊绒的软性发布添彩。"
+     "t": "第2条，来自BBC，商业，难度B2。大意是：今年12月省钱的三种方法。"
     },
     {
      "lang": "en",
-     "t": "Meet the goats soft-launching Scottish-grown cashmere"
+     "t": "Three ways to spend less this December"
     },
     {
      "lang": "en",
-     "t": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
+     "t": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。大意是：继机场更名后，特朗普又将加利福尼亚州的两处地标建筑更名为约翰·韦恩。"
+     "t": "第3条，来自NPR，综合，难度B2。大意是：托马斯·贝盖（Thomas Begay）是二战时期幸存的最后一位纳瓦霍语密码兵，如今已去世。"
     },
     {
      "lang": "en",
-     "t": "Trump renames 2 California landmarks in honor of John Wayne after airport name change"
+     "t": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died"
     },
     {
      "lang": "en",
-     "t": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\""
+     "t": "Begay was among some 400 Navajo men recruited by the U.S."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "opposite · porque",
-   "dur": 32.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612061045",
+   "sub": "update · no",
+   "dur": 30.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
@@ -159,15 +172,15 @@
     },
     {
      "lang": "en",
-     "t": "opposite"
+     "t": "update"
     },
     {
      "lang": "zh",
-     "t": "意思是：在…对面。拼写是："
+     "t": "意思是：更新。拼写是："
     },
     {
      "lang": "en",
-     "t": "o, p, p, o, s, i, t, e"
+     "t": "u, p, d, a, t, e"
     },
     {
      "lang": "zh",
@@ -175,7 +188,7 @@
     },
     {
      "lang": "en",
-     "t": "opposite"
+     "t": "update"
     },
     {
      "lang": "zh",
@@ -183,44 +196,48 @@
     },
     {
      "lang": "es",
-     "t": "porque"
+     "t": "no"
     },
     {
      "lang": "zh",
-     "t": "意思是：因为。跟着读一遍。"
+     "t": "意思是：不，不是。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "porque"
+     "t": "no"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "易错",
-   "dur": 19.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612061045",
+   "sub": "习语",
+   "dur": 21.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天说一个常见错误。不要说："
+     "t": "每日一句，今天是一个地道习语。"
     },
     {
      "lang": "en",
-     "t": "according to my experience"
+     "t": "hit the books"
     },
     {
      "lang": "zh",
-     "t": "应该说："
+     "t": "意思是：埋头苦读。用功读书。"
+    },
+    {
+     "lang": "zh",
+     "t": "例句："
     },
     {
      "lang": "en",
-     "t": "in my experience"
+     "t": "I have a test tomorrow, so I need to hit the books."
     },
     {
      "lang": "zh",
-     "t": "根据我的经验。固定说法是 in my experience"
+     "t": "明天有考试，我得埋头苦读了。"
     }
    ],
    "opt": true
@@ -228,61 +245,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "进出闸口",
-   "dur": 69.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612061045",
+   "sub": "报告柜子损坏",
+   "dur": 67.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：进出闸口。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：报告柜子损坏。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "我来提货。"
+     "t": "左侧板有个凹痕。"
     },
     {
      "lang": "en",
-     "t": "I'm here to pick up a load."
+     "t": "There's a dent on the left side panel."
     },
     {
      "lang": "en",
-     "t": "I'm here to pick up a load."
+     "t": "There's a dent on the left side panel."
     },
     {
      "lang": "zh",
-     "t": "这是订舱号。"
+     "t": "顶板有个洞。"
     },
     {
      "lang": "en",
-     "t": "Here's the booking number."
+     "t": "There's a hole in the roof."
     },
     {
      "lang": "en",
-     "t": "Here's the booking number."
+     "t": "There's a hole in the roof."
     },
     {
      "lang": "zh",
-     "t": "封条号是 482219。"
+     "t": "里面地板坏了。"
     },
     {
      "lang": "en",
-     "t": "The seal number is four eight two two one nine."
+     "t": "The floor is damaged inside."
     },
     {
      "lang": "en",
-     "t": "The seal number is four eight two two one nine."
+     "t": "The floor is damaged inside."
     },
     {
      "lang": "zh",
-     "t": "能再核对一下封条号吗？"
+     "t": "底部附近锈得很厉害。"
     },
     {
      "lang": "en",
-     "t": "Can you check the seal number again?"
+     "t": "There's heavy rust near the bottom."
     },
     {
      "lang": "en",
-     "t": "Can you check the seal number again?"
+     "t": "There's heavy rust near the bottom."
     },
     {
      "lang": "zh",
@@ -294,13 +311,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "长截图：一次截下整个页面",
-   "dur": 19.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612061045",
+   "sub": "通知延后：现在没空，待会儿提醒",
+   "dur": 21.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：长截图：一次截下整个页面。聊天记录、长文章一张图保存。做法：正常截屏（电源键 + 音量下）；截图后底部工具栏点「滚动截屏」（向下的箭头）；一直点，直到截到想要的位置。"
+     "t": "今日一招：通知延后：现在没空，待会儿提醒。开车、干活时先放一边。做法：在设置里搜「延后」或「Snooze」，打开「显示延后按钮」；通知展开后，点小闹钟图标；选 15 分钟、30 分钟、1 小时或 2 小时后再提醒。"
     }
    ],
    "opt": true
@@ -308,13 +325,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1897 · 1938 · 2024",
-   "dur": 19.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612061045",
+   "sub": "1941 · 1949 · 1972",
+   "dur": 38.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1897年，伦敦成为世界上首个发行出租车执照的城市。1938年，周恩来同蒋介石举行会谈，讨论国共合作破裂。2024年，叙利亚救国政府成功占领荷姆斯市。"
+     "t": "历史上的今天。1941年，第二次世界大战：大日本帝国海军针对美国太平洋舰队总部所在地夏威夷领地珍珠港发动突袭作战，太平洋战争爆发。1949年，随着在第二次国共内战中逐渐战败，中华民国政府宣布各机关从中国大陆迁往台湾地区。1972年，美国阿波罗17号宇宙飞船发射，为阿波罗计划中最后一次登月任务。本日在飞向月球的过程中，其宇航员拍下蓝色弹珠地球照片。"
     }
    ],
    "opt": true
@@ -322,21 +339,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "江城子·乙卯正月二十日夜记梦",
-   "dur": 67.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612061045",
+   "sub": "江城子·密州出猎",
+   "dur": 71.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：江城子·乙卯正月二十日夜记梦。写于1075年，他38岁，在密州。"
+     "t": "读一首苏轼：江城子·密州出猎。写于1075年，他38岁，在密州。"
     },
     {
      "lang": "zh",
-     "t": "十年生死两茫茫，不思量，自难忘。千里孤坟，无处话凄凉。纵使相逢应不识，尘满面，鬓如霜。夜来幽梦忽还乡，小轩窗，正梳妆。相顾无言，惟有泪千行。料得年年肠断处，明月夜，短松冈。"
+     "t": "老夫聊发少年狂，左牵黄，右擎苍，锦帽貂裘，千骑卷平冈。为报倾城随太守，亲射虎，看孙郎。酒酣胸胆尚开张，鬓微霜，又何妨！持节云中，何日遣冯唐？会挽雕弓如满月，西北望，射天狼。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：你我生死相隔已经十年，彼此什么也不知道。不去刻意想念，却始终难以忘怀。你的孤坟远在千里之外，我无处向你诉说心中的凄凉。即使我们相见，你恐怕也认不出我了：我满面风尘，两鬓白如霜。夜里在梦中忽然回到了家乡，看见你在小屋窗前，正在梳妆。我们相对无言，只有泪水千行。料想那年年让我肝肠寸断的地方，就是明月照耀下、长着矮松的那座山冈。"
+     "t": "白话意思是：我这老头子姑且也发一回少年人的狂气：左手牵着黄狗，右臂托着苍鹰，戴着锦帽、穿着貂皮衣，带着上千骑兵席卷平坦的山冈。为了报答全城百姓跟随太守出猎的盛情，我要像当年的孙权一样，亲自射杀猛虎给大家看。酒喝到正畅快，胸怀胆气更加开阔，两鬓有点白了，又有什么关系！朝廷什么时候能像汉文帝派冯唐持节去云中那样，重新起用我？我一定会把雕弓拉得像满月一样，向着西北方向，射落那天狼星。"
     }
    ],
    "opt": true
@@ -345,12 +362,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612061045",
+   "dur": 5.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612071551",
    "text": [
     {
      "lang": "zh",
-     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
+     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
     }
    ]
   }
