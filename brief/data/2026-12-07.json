@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-08T03:41:06Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "OpenAI CEO称美政府欲加强与AI公司在密码学领域合作",
+     "d": "OpenAI首席执行官Sam Altman在播客中透露，美国政府希望在加密技术方面对AI公司进行更紧密的监督，并可能要求安全许可，因两家公司未公开的AI模型发现了数据保护系统的弱点。此举凸显AI在国家安全和密码学领域的潜在风险，可能推动监管政策收紧。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "加州议员提议宪法修正案限制AI起草立法",
+     "d": "加州议员Maggy Krell计划于12月7日提出宪法修正案，禁止AI取代人类在立法过程中的决策，仅允许其作为研究工具。此举旨在确保立法核心仍由人类主导，反映了对AI在政府决策中角色的担忧。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英商务大臣警告限制AI发展将失去技术竞争力",
+     "d": "英国商务大臣Jonathan Reynolds在接受采访时表示，若通过立法减缓AI研发速度，英国将失去获取前沿技术的机会，且此类法律难以单独国家实施。此言强调在美中竞争背景下，监管需平衡安全与创新。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/4 周五 收盘：标普500 ETF（SPY）-1.50%，纳指100 ETF（QQQ）-2.64%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 21.7；65% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：FTNT +8.3%、AKAM +7.3%、ULTA +5.9%；跌幅最大：COHR -9.5%、ORCL -9.4%、MPWR -8.1%",
+     "d": "扫描范围约 512 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/8 周二的重要财报：BHP（时间未定）、SNPS（盘后）、AZO（盘前）、SUNB（盘前）、CASY（盘后）",
+     "d": "按市值挑出最大的几家，共 6 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：ISM 采购经理指数（12/4 周五）",
+     "d": "ISM Non-Manufacturing Business Activity 实际 59.4（预期 —，前值 53.8）；ISM Non-Manufacturing Employment 实际 48.9（预期 51.4，前值 51.4）。50 以上表示扩张。制造业 ISM 影响工业、材料股；服务业 ISM 中的价格…",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/10 周四 10:30：EIA 原油库存（重要性：低）",
+     "d": "库存意外下降 → 油价上涨，利好能源股；意外累积则相反。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/10 周四 14:00：美联储利率决议（重要性：高）",
+     "d": "关注利率决定、点阵图和鲍威尔发布会措辞。鹰派 → 美元、收益率上行，科技股承压；鸽派 → 成长股、黄金、比特币受益。决议当天波动往往在发布会期间。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/11 周五 08:30：CPI 通胀数据（重要性：高）",
+     "d": "高于预期 → 降息预期后移、长债收益率上行，通常利空成长科技、小盘股和地产，利好美元；低于预期则相反，科技和小盘往往领涨。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "纽约地铁暴力袭击致华裔厨师梁杰才死亡",
+     "d": "2023年11月25日，华裔厨师梁杰才在纽约地铁被三名青少年袭击致死，17岁嫌疑人被指控谋杀，另一名13岁和15岁嫌疑人面临未遂谋杀等指控。此案引发公众对公共安全与青少年犯罪的关注。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/world/new-york-subway-chinese-chef-killing-teen-murder-charges-6618976"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "以色列新总理候选人面临议会信任投票挑战",
+     "d": "以色列雅沙尔党领袖Gadi Eisenkot已向总统表示愿组建政府并取代长期执政的本杰明·内塔尼亚胡，但其提案仍需在议会获得信任投票通过。此事关以色列政治格局的可能转变。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "NASA罗马太空望远镜首次发布宇宙图像",
+     "d": "罗马望远镜公布首批观测图，展示银河中心及遥远星系细节，标志着该旗舰任务在探测系外行星和宇宙演化方面的重要里程碑。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "12/10 周四：美联储利率决议",
+  "d": "关注利率决定、点阵图和鲍威尔发布会措辞。鹰派 → 美元、收益率上行，科技股承压；鸽派 → 成长股、黄金、比特币受益。决议当天波动往往在发布会期间。 这是近几天最可能让整个市场大幅波动的事件，公布前后留意仓位。"
+ },
+ "week": [
+  {
+   "t": "12/10 周四 美联储利率决议",
+   "d": "关注利率决定、点阵图和鲍威尔发布会措辞。鹰派 → 美元、收益率上行，科技股承压；鸽派 → 成长股、黄金、比特币受益。决议当天波动往往在发布会期间。"
+  },
+  {
+   "t": "12/11 周五 CPI 通胀数据",
+   "d": "高于预期 → 降息预期后移、长债收益率上行，通常利空成长科技、小盘股和地产，利好美元；低于预期则相反，科技和小盘往往领涨。"
+  },
+  {
+   "t": "12/8 周二 财报：BHP、SNPS、AZO、SUNB",
+   "d": "当天共 6 家公司发布财报，这里列市值最大的几家。"
+  },
+  {
+   "t": "12/9 周三 财报：AVGO、ADBE",
+   "d": "当天共 2 家公司发布财报，这里列市值最大的几家。"
+  },
+  {
+   "t": "12/10 周四 财报：COST、CIEN",
+   "d": "当天共 2 家公司发布财报，这里列市值最大的几家。"
+  }
+ ]
+}
