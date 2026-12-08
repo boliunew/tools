@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-07T23:52:19Z",
- "date": "2026-12-07",
+ "generated": "2026-12-08T21:58:35Z",
+ "date": "2026-12-08",
  "engine": "edge",
- "total": 497.5,
- "short": 277.1,
+ "total": 468.4,
+ "short": 282.6,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612071551",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612081357",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月7日 星期一",
-   "dur": 11.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612071551",
+   "sub": "12月8日 星期二",
+   "dur": 9.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "新的一周开始了，加油！这里是你的通勤电台。今天是12月7日，星期一，方向盘上的下一首可以随时跳段。"
+     "t": "今天是12月8日，星期二。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 65°/46°F",
+   "sub": "Upland 晴 68°/46°F",
    "dur": 28.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612071551",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏48度，9摄氏度，体感42度。傍晚5点下班大约华氏55度，13摄氏度，体感48度。白天最高65度，约18摄氏度；最低46度。基本不会下雨。白天空气质量良好，指数最高34。今天日落时间是傍晚4点41分。"
+     "t": "Upland今天晴。早上7点出门大约华氏46度，8摄氏度，体感38度。傍晚5点下班大约华氏59度，15摄氏度，体感52度。白天最高68度，约20摄氏度；最低46度。基本不会下雨。白天空气质量良好，指数最高35。今天日落时间是傍晚4点41分。"
     }
    ]
   },
@@ -39,11 +39,11 @@
    "title": "🔭 天象",
    "sub": "Upland",
    "dur": 8.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612071551",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "天象提醒。明天，新月。前后几晚没有月光，最适合看星星和银河。"
+     "t": "天象提醒。今天，新月。前后几晚没有月光，最适合看星星和银河。"
     }
    ]
   },
@@ -51,41 +51,41 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "防守",
-   "dur": 34.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612071551",
+   "dur": 34.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月4日收盘。标普500 ETF 下跌1.5%，纳指100 ETF 下跌2.6%。恐慌指数VIX 21.7，偏高，市场有点紧张。标普成分股里，65%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
+     "t": "先看大盘，数据截至美股12月7日收盘。标普500 ETF 下跌0.9%，纳指100 ETF 下跌1.6%。恐慌指数VIX 23.3，偏高，市场有点紧张。标普成分股里，62%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "17 个候选",
-   "dur": 63.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612071551",
+   "sub": "16 个候选",
+   "dur": 60.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天17个候选，评分最高的是Mettler Toledo，代码 M T D。不想听细节可以按下一首。"
+     "t": "股票池今天16个候选，评分最高的是Mettler Toledo，代码 M T D。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了498只股票，其中回踩金坑11个，RSI2 超跌反弹3个，血筹码2个，强势新高1个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中回踩金坑6个，RSI2 超跌反弹6个，血筹码4个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Mettler Toledo，代码 M T D，回踩金坑信号，收盘价1711.17美元，止损参考1666.52。"
+     "t": "第1，Mettler Toledo，代码 M T D，回踩金坑信号，收盘价1703.96美元，止损参考1661.75。"
     },
     {
      "lang": "zh",
-     "t": "第2，Revvity，代码 R V T Y，回踩金坑信号，收盘价157.53美元，止损参考150.83。"
+     "t": "第2，Hasbro，代码 H A S，回踩金坑信号，收盘价114.04美元，止损参考110.12。"
     },
     {
      "lang": "zh",
-     "t": "第3，McKesson，代码 M C K，回踩金坑信号，收盘价1073.80美元，止损参考1036.14。"
+     "t": "第3，Revvity，代码 R V T Y，回踩金坑信号，收盘价157.26美元，止损参考151.34。"
     },
     {
      "lang": "zh",
@@ -96,26 +96,34 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "1 件大事",
-   "dur": 13.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612071551",
+   "sub": "2 件大事",
+   "dur": 27.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612081357",
    "text": [
+    {
+     "lang": "zh",
+     "t": "今天，有1家大公司发财报。"
+    },
+    {
+     "lang": "zh",
+     "t": "BHP，代码 B H P，发财报。期权定价波动正负5.2%。标签：样本不足。"
+    },
     {
      "lang": "zh",
      "t": "明天，有1家大公司发财报。"
     },
     {
      "lang": "zh",
-     "t": "BHP，代码 B H P，发财报。期权定价波动正负5.6%。标签：样本不足。"
+     "t": "Broadcom，代码 A V G O，盘后发财报。期权定价波动正负10.8%。标签：大波动。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · BBC · NPR",
-   "dur": 80.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612071551",
+   "sub": "BBC · NPR · Al Jazeera",
+   "dur": 77.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
@@ -123,48 +131,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B1。大意是：无喘息之机：加沙难民营再次被雨水淹没，巴勒斯坦家庭苦苦挣扎。"
+     "t": "第1条，来自BBC，科学，难度B2。大意是：对无人机工厂扩建计划的“严重关切”。"
     },
     {
      "lang": "en",
-     "t": "No respite: Palestinian families struggle as rain floods Gaza camps again"
+     "t": "'Serious concerns' over drone factory expansion plans"
     },
     {
      "lang": "en",
-     "t": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded."
+     "t": "Some Semley residents say they fear for their safety over plans to expand a military drone factory."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，商业，难度B2。大意是：今年12月省钱的三种方法。"
+     "t": "第2条，来自NPR，综合，难度B2。大意是：一家公司大规模生产核能的计划内幕。"
     },
     {
      "lang": "en",
-     "t": "Three ways to spend less this December"
+     "t": "Inside one company's plans to mass-produce nuclear power"
     },
     {
      "lang": "en",
-     "t": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
+     "t": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。大意是：托马斯·贝盖（Thomas Begay）是二战时期幸存的最后一位纳瓦霍语密码兵，如今已去世。"
+     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：加利福尼亚州判处“公园大火”纵火犯34年至终身监禁。"
     },
     {
      "lang": "en",
-     "t": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died"
+     "t": "California sentences Park Fire arsonist to 34 years to life in prison"
     },
     {
      "lang": "en",
-     "t": "Begay was among some 400 Navajo men recruited by the U.S."
+     "t": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "update · no",
-   "dur": 30.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612071551",
+   "sub": "enjoy · el mapa",
+   "dur": 30.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
@@ -172,15 +180,15 @@
     },
     {
      "lang": "en",
-     "t": "update"
+     "t": "enjoy"
     },
     {
      "lang": "zh",
-     "t": "意思是：更新。拼写是："
+     "t": "意思是：享受，喜爱。拼写是："
     },
     {
      "lang": "en",
-     "t": "u, p, d, a, t, e"
+     "t": "e, n, j, o, y"
     },
     {
      "lang": "zh",
@@ -188,7 +196,7 @@
     },
     {
      "lang": "en",
-     "t": "update"
+     "t": "enjoy"
     },
     {
      "lang": "zh",
@@ -196,48 +204,40 @@
     },
     {
      "lang": "es",
-     "t": "no"
+     "t": "el mapa"
     },
     {
      "lang": "zh",
-     "t": "意思是：不，不是。跟着读一遍。"
+     "t": "意思是：地图。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "no"
+     "t": "el mapa"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "习语",
-   "dur": 21.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612071551",
+   "sub": "口头禅",
+   "dur": 11.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一个地道习语。"
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "hit the books"
+     "t": "I feel you"
     },
     {
      "lang": "zh",
-     "t": "意思是：埋头苦读。用功读书。"
-    },
-    {
-     "lang": "zh",
-     "t": "例句："
+     "t": "意思是：我懂你"
     },
     {
      "lang": "en",
-     "t": "I have a test tomorrow, so I need to hit the books."
-    },
-    {
-     "lang": "zh",
-     "t": "明天有考试，我得埋头苦读了。"
+     "t": "I feel you"
     }
    ],
    "opt": true
@@ -245,61 +245,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "报告柜子损坏",
-   "dur": 67.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612071551",
+   "sub": "指挥倒车与安全",
+   "dur": 58.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：报告柜子损坏。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：指挥倒车与安全。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "左侧板有个凹痕。"
+     "t": "慢慢倒。"
     },
     {
      "lang": "en",
-     "t": "There's a dent on the left side panel."
+     "t": "Back it up slow."
     },
     {
      "lang": "en",
-     "t": "There's a dent on the left side panel."
+     "t": "Back it up slow."
     },
     {
      "lang": "zh",
-     "t": "顶板有个洞。"
+     "t": "继续，继续。"
     },
     {
      "lang": "en",
-     "t": "There's a hole in the roof."
+     "t": "Keep coming."
     },
     {
      "lang": "en",
-     "t": "There's a hole in the roof."
+     "t": "Keep coming."
     },
     {
      "lang": "zh",
-     "t": "里面地板坏了。"
+     "t": "就停那儿！"
     },
     {
      "lang": "en",
-     "t": "The floor is damaged inside."
+     "t": "Stop right there!"
     },
     {
      "lang": "en",
-     "t": "The floor is damaged inside."
+     "t": "Stop right there!"
     },
     {
      "lang": "zh",
-     "t": "底部附近锈得很厉害。"
+     "t": "方向盘往右打。"
     },
     {
      "lang": "en",
-     "t": "There's heavy rust near the bottom."
+     "t": "Turn your wheel to the right."
     },
     {
      "lang": "en",
-     "t": "There's heavy rust near the bottom."
+     "t": "Turn your wheel to the right."
     },
     {
      "lang": "zh",
@@ -311,13 +311,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "通知延后：现在没空，待会儿提醒",
-   "dur": 21.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612071551",
+   "sub": "Samsung Kids：给孩子玩不乱点",
+   "dur": 19.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：通知延后：现在没空，待会儿提醒。开车、干活时先放一边。做法：在设置里搜「延后」或「Snooze」，打开「显示延后按钮」；通知展开后，点小闹钟图标；选 15 分钟、30 分钟、1 小时或 2 小时后再提醒。"
+     "t": "今日一招：Samsung Kids：给孩子玩不乱点。只能用你允许的 App 和时间。做法：下拉快捷开关，加上「Kids」按钮；第一次打开先下载，并设好家长 PIN；在家长控制里选允许的 App，设每天能玩多久。"
     }
    ],
    "opt": true
@@ -325,13 +325,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1941 · 1949 · 1972",
-   "dur": 38.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612071551",
+   "sub": "1880 · 2005 · 2015",
+   "dur": 37.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1941年，第二次世界大战：大日本帝国海军针对美国太平洋舰队总部所在地夏威夷领地珍珠港发动突袭作战，太平洋战争爆发。1949年，随着在第二次国共内战中逐渐战败，中华民国政府宣布各机关从中国大陆迁往台湾地区。1972年，美国阿波罗17号宇宙飞船发射，为阿波罗计划中最后一次登月任务。本日在飞向月球的过程中，其宇航员拍下蓝色弹珠地球照片。"
+     "t": "历史上的今天。1880年，在万名波尔人的集会上，保罗·克鲁格宣布恢复南非共和国政府及人民议会的决议已正式落实。2005年，日本女子偶像团体AKB48于东京进行出道公演，之后获得吉尼斯世界纪录认证为世界上最多成员的流行音乐团体。2015年，以赫苏斯·托雷亚尔瓦为首的民主行动党在2015年委内瑞拉议会选举中，击败执政长达17年的委内瑞拉统一社会主义党。"
     }
    ],
    "opt": true
@@ -339,21 +339,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "江城子·密州出猎",
-   "dur": 71.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612071551",
+   "sub": "临江仙·夜归临皋",
+   "dur": 59.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：江城子·密州出猎。写于1075年，他38岁，在密州。"
+     "t": "读一首苏轼：临江仙·夜归临皋。写于1082年，他45岁，在黄州临皋亭。"
     },
     {
      "lang": "zh",
-     "t": "老夫聊发少年狂，左牵黄，右擎苍，锦帽貂裘，千骑卷平冈。为报倾城随太守，亲射虎，看孙郎。酒酣胸胆尚开张，鬓微霜，又何妨！持节云中，何日遣冯唐？会挽雕弓如满月，西北望，射天狼。"
+     "t": "夜饮东坡醒复醉，归来仿佛三更。家童鼻息已雷鸣。敲门都不应，倚杖听江声。长恨此身非我有，何时忘却营营。夜阑风静縠纹平。小舟从此逝，江海寄余生。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：我这老头子姑且也发一回少年人的狂气：左手牵着黄狗，右臂托着苍鹰，戴着锦帽、穿着貂皮衣，带着上千骑兵席卷平坦的山冈。为了报答全城百姓跟随太守出猎的盛情，我要像当年的孙权一样，亲自射杀猛虎给大家看。酒喝到正畅快，胸怀胆气更加开阔，两鬓有点白了，又有什么关系！朝廷什么时候能像汉文帝派冯唐持节去云中那样，重新起用我？我一定会把雕弓拉得像满月一样，向着西北方向，射落那天狼星。"
+     "t": "白话意思是：夜里在东坡饮酒，醒了又醉，回到家时大约已是三更。家童早已睡熟，鼾声如雷。我怎么敲门都没人应，只好拄着拐杖，站在门外听江水的声音。我常常遗憾这身子不由自己做主，什么时候才能忘掉这些奔波钻营？夜深了，风停了，江面上的细波也平了。真想就此乘一叶小舟离去，在江海之间度过余生。"
     }
    ],
    "opt": true
@@ -362,12 +362,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612071551",
+   "dur": 6.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612081357",
    "text": [
     {
      "lang": "zh",
-     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
+     "t": "今天的通勤电台就到这里。开车注意安全，我们下次见！"
     }
    ]
   }
