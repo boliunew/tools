@@ -83,12 +83,6 @@
 "sector": "Utilities",
 "sp500": true
 },
-"AES": {
-"added": "1998-10-02",
-"name": "AES Corporation",
-"sector": "Utilities",
-"sp500": true
-},
 "AFL": {
 "added": "1999-05-28",
 "name": "Aflac",
@@ -2339,6 +2333,12 @@
 "sector": "Financials",
 "sp500": true
 },
+"RKT": {
+"added": "2026-12-04",
+"name": "Rocket Companies",
+"sector": "Financials",
+"sp500": true
+},
 "RL": {
 "added": "2007-02-02",
 "name": "Ralph Lauren Corporation",
@@ -2439,6 +2439,12 @@
 "added": "2024-03-18",
 "name": "Supermicro",
 "sector": "Information Technology",
+"sp500": true
+},
+"SN": {
+"added": "2026-12-02",
+"name": "SharkNinja",
+"sector": "Consumer Discretionary",
 "sp500": true
 },
 "SNA": {
@@ -2571,12 +2577,6 @@
 "added": "2020-06-22",
 "name": "Teledyne Technologies",
 "sector": "Information Technology",
-"sp500": true
-},
-"TECH": {
-"added": "2021-08-30",
-"name": "Bio-Techne",
-"sector": "Health Care",
 "sp500": true
 },
 "TEL": {
