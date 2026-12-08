@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated": "2026-12-08T03:41:06Z",
+ "generated": "2026-12-08T05:27:50Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "OpenAI CEO称美政府欲加强与AI公司在密码学领域合作",
-     "d": "OpenAI首席执行官Sam Altman在播客中透露，美国政府希望在加密技术方面对AI公司进行更紧密的监督，并可能要求安全许可，因两家公司未公开的AI模型发现了数据保护系统的弱点。此举凸显AI在国家安全和密码学领域的潜在风险，可能推动监管政策收紧。",
+     "t": "美政府欲深化与AI公司在密码学合作",
+     "d": "OpenAI CEO萨姆·奥特曼在播客中称，美国政府希望对AI公司进行密码学工作监督，要求与业界建立“更紧密”的合作，并可能要求安全许可。此举源于OpenAI和Anthropic未公开的模型发现了数据保护系统的弱点，促使NSA警告并推动加速向后量子密码学转型。此事凸显AI在国家安全和加密技术领域的潜在风险，可能导致监管加强。",
      "src": [
       {
        "n": "BBC",
@@ -20,8 +20,8 @@
      "full": true
     },
     {
-     "t": "加州议员提议宪法修正案限制AI起草立法",
-     "d": "加州议员Maggy Krell计划于12月7日提出宪法修正案，禁止AI取代人类在立法过程中的决策，仅允许其作为研究工具。此举旨在确保立法核心仍由人类主导，反映了对AI在政府决策中角色的担忧。",
+     "t": "加州议员提议宪法修正案限制AI立法作用",
+     "d": "加州议员玛吉·克雷尔计划于12月7日提出宪法修正案，禁止人工智能在立法过程中取代人类决策，只允许其作为研究工具使用。该提案旨在维护立法过程的人类主导权，面对越来越多立法者利用AI草拟法律的趋势。此举可能在美国州层面开启对AI在公共政策制定中角色的法律限制讨论。",
      "src": [
       {
        "n": "NPR",
@@ -31,8 +31,8 @@
      "full": true
     },
     {
-     "t": "英商务大臣警告限制AI发展将失去技术竞争力",
-     "d": "英国商务大臣Jonathan Reynolds在接受采访时表示，若通过立法减缓AI研发速度，英国将失去获取前沿技术的机会，且此类法律难以单独国家实施。此言强调在美中竞争背景下，监管需平衡安全与创新。",
+     "t": "英商务大臣警告减缓AI发展立法的负面影响",
+     "d": "英国商务大臣乔纳森·雷诺兹在接受采访时表示，制定限制AI发展的法律会让英国失去前沿技术，并在美中竞争中处于不利。此言论在多位官员呼吁加强AI安全测试的背景下发表，强调监管应聚焦于环境与控制而非单纯放慢技术进程。此观点凸显英国在AI政策制定上对创新与安全的平衡取向。",
      "src": [
       {
        "n": "BBC",
@@ -130,38 +130,37 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "纽约地铁暴力袭击致华裔厨师梁杰才死亡",
-     "d": "2023年11月25日，华裔厨师梁杰才在纽约地铁被三名青少年袭击致死，17岁嫌疑人被指控谋杀，另一名13岁和15岁嫌疑人面临未遂谋杀等指控。此案引发公众对公共安全与青少年犯罪的关注。",
+     "t": "澳洲警方逮捕涉嫌为中国情报机构收集情报的男子",
+     "d": "澳洲联邦警察在悉尼逮捕一名40岁男子，指控其为中国国家安全部收集包括香港活动人士、宗教领袖和政府高官在内的公开信息，涉意图外部干预和支持外国情报机构，最高刑期分别为20年及15年。此案显示西方国家对华情报渗透的警惕升级，可能影响中澳关系和国内安全政策。",
      "src": [
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/australias-federal-police-arrest-man-accuse-compiling-spy-138741889"
       },
       {
-       "n": "CNA",
-       "u": "https://www.channelnewsasia.com/world/new-york-subway-chinese-chef-killing-teen-murder-charges-6618976"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "以色列新总理候选人面临议会信任投票挑战",
-     "d": "以色列雅沙尔党领袖Gadi Eisenkot已向总统表示愿组建政府并取代长期执政的本杰明·内塔尼亚胡，但其提案仍需在议会获得信任投票通过。此事关以色列政治格局的可能转变。",
+     "t": "英国将于2027年5月26日实施16岁以下社交媒体禁令",
+     "d": "英国政府确定在2027年5月全面禁止16岁以下儿童使用社交平台，旨在保护未成年人健康，并可能影响全球平台业务布局。",
      "src": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
-      },
       {
        "n": "法国24",
-       "u": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot"
+       "u": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
       }
-     ],
-     "full": true
+     ]
     },
     {
-     "t": "NASA罗马太空望远镜首次发布宇宙图像",
-     "d": "罗马望远镜公布首批观测图，展示银河中心及遥远星系细节，标志着该旗舰任务在探测系外行星和宇宙演化方面的重要里程碑。",
+     "t": "NASA罗曼太空望远镜发布首批宇宙图像",
+     "d": "首次公开的观测图展示了银河中心以及遥远星系细节，标志着该旗舰观测站进入科学运营阶段，预示未来将在行星与暗能量研究上取得突破。",
      "src": [
       {
        "n": "法国24",
@@ -172,6 +171,21 @@
        "u": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
       }
      ]
+    },
+    {
+     "t": "特朗普威胁若政府关门将削减对乌克兰援助",
+     "d": "美国总统特朗普在Truth Social上警告称，如国会导致政府停摆，他将撤回在欧洲、亚洲的美军部署并停止对乌克兰等外国援助。国防部已草拟备忘录准备执行此措施，涉及重新部署部队以应对预算不足。此声明加剧了美国国内对政府关门及其对全球安全影响的政治紧张局势。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war"
+      }
+     ],
+     "full": true
     }
    ]
   }
