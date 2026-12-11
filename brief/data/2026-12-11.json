@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T08:14:57Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "英伟达将黄仁勋年薪降至1美元并警示潜在罚款",
+     "d": "英伟达因创始人黄仁勋涉外情丑闻，已将其基本薪酬从150万美元削减至1美元，并取消2028年前的奖金与新股奖励；公司同时警告可能因违反美国对华出口限制而面临巨额罚款。此举凸显AI芯片行业的合规风险，对公司治理与市场信心产生影响。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "新加坡樟宜机场泄露170万乘客数据",
+     "d": "樟宜机场的云端支持系统被黑客入侵，导致约170万乘客的航班预订及护照信息被盗，虽未涉及信用卡或关键系统。此事件突显航空业对网络安全的脆弱性，可能引发全球旅客对数据保护的担忧。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "ChatGPT识别用户中风并建议急救",
+     "d": "在一次技术支持对话中，ChatGPT注意到用户语言混乱，提示其可能患有短暂性缺血性发作并立即就医，用户随后确认为小中风并获救。此案例展示生成式AI在非医疗场景下的潜在健康监测价值，提醒业界关注AI在医疗辅助中的机会与局限。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/10 周四 收盘：标普500 ETF（SPY）-2.93%，纳指100 ETF（QQQ）-3.23%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 26.2；43% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：SKYD +7.4%、CPRT +4.5%、AZO +2.6%；跌幅最大：CIEN -11.6%、URI -10.2%、AMAT -8.9%",
+     "d": "扫描范围约 513 只股票（标普 500 为主）。工业、信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/14 周一的重要财报：ORCL（盘后）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：CPI 通胀数据（12/11 周五）",
+     "d": "Core CPI 实际 0.2%（预期 0.2%，前值 0.3%）；Core CPI 实际 2.9%（预期 2.9%，前值 2.6%）。高于预期 → 降息预期后移、长债收益率上行，通常利空成长科技、小盘股和地产，利好美元；低于预期则相反，科技和小盘往往领涨。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/16 周三 08:30：PPI 生产者物价（重要性：中）",
+     "d": "上游通胀的先行信号，大幅超预期会放大市场对 CPI 的担忧。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "普京在年度记者会称俄拥有远超北约的战场核武器",
+     "d": "俄罗斯总统普京在年度新闻发布会上炫耀俄方战场核武库规模远大于北约，引发全球核安全与地缘政治紧张。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+      }
+     ]
+    },
+    {
+     "t": "英伟达CEO黄峥承诺防止芯片走私中国",
+     "d": "在美国国会听证会上，黄峥承诺重塑供应链，阻止先进AI芯片非法流向中国，表明美国对高端芯片出口的监管力度加大。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "北朝鲜向海域发射弹道导弹",
+     "d": "北韩在近期首次对华访问后，向海域发射多枚弹道导弹，加剧东亚地区安全紧张并影响地区防御部署。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says"
+      },
+      {
+       "n": "南华早报",
+       "u": "https://www.scmp.com/opinion/asia-opinion/article/3377188/kim-leaning-towards-deng-xiaoping-style-reforms-north-korea"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "英伟达CEO黄峥承诺防止芯片走私中国",
+  "d": "该承诺直接关联美中科技竞争与供应链安全，可能重塑AI芯片的全球市场格局，对科技股估值与政策监管产生深远影响。"
+ },
+ "week": []
+}
