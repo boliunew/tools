@@ -1,6 +1,6 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-10T23:56:10.880558Z",
+ "eventsUpdatedAt": "2026-12-11T05:53:59.667782Z",
  "ranges": {
   "today": "2026-12-10",
   "sat": "2026-12-12",
@@ -192,16 +192,16 @@
  ],
  "weather": {
   "current": {
-   "temp": 78,
-   "feelsLike": 77,
+   "temp": 57,
+   "feelsLike": 57,
    "high": 76,
    "low": 53,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 39,
-   "wind": "7 mph",
+   "humidity": 49,
+   "wind": "3 mph",
    "uvIndex": null,
-   "airQualityIndex": 67,
+   "airQualityIndex": 69,
    "airQualityDescription": "Moderate"
   },
   "today": {
@@ -209,7 +209,7 @@
    "high": 76,
    "low": 53,
    "precipChance": 0,
-   "summary": "Sunny. Highs around 76 and lows around 53."
+   "summary": "Clear. Highs around 76 and lows around 53."
   },
   "daily": [
    {
@@ -277,7 +277,7 @@
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-10T23:53:40.035481Z",
+  "fetchedAt": "2026-12-11T05:53:04.073176Z",
   "location": "Los Angeles, CA"
  }
 }

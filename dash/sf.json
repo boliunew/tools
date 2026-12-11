@@ -1,6 +1,6 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-10T23:56:10.878912Z",
+ "eventsUpdatedAt": "2026-12-11T05:53:59.663021Z",
  "ranges": {
   "today": "2026-12-10",
   "sat": "2026-12-12",
@@ -196,27 +196,27 @@
    "feelsLike": 52,
    "high": 60,
    "low": 48,
-   "description": "",
-   "precipChance": 0,
-   "humidity": 69,
+   "description": "Chance Rain Showers then Partly Cloudy",
+   "precipChance": 30,
+   "humidity": 83,
    "wind": "",
    "uvIndex": null,
-   "airQualityIndex": 93,
+   "airQualityIndex": 85,
    "airQualityDescription": "Moderate"
   },
   "today": {
    "date": "2026-12-10",
    "high": 60,
    "low": 48,
-   "precipChance": 0,
-   "summary": "Mostly Sunny. Highs around 60 and lows around 48."
+   "precipChance": 30,
+   "summary": "Chance Rain Showers then Partly Cloudy. Highs around 60 and lows around 48."
   },
   "daily": [
    {
     "date": "2026-12-10",
     "high": 60,
     "low": 48,
-    "precipChance": 0
+    "precipChance": 30
    },
    {
     "date": "2026-12-11",
@@ -277,7 +277,7 @@
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-10T23:53:25.478219Z",
+  "fetchedAt": "2026-12-11T05:52:50.568574Z",
   "location": "San Francisco, CA"
  }
 }

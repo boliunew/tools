@@ -1,6 +1,6 @@
 {
  "location": "Upland, CA（内陆帝国）",
- "eventsUpdatedAt": "2026-12-10T22:01:46.489Z",
+ "eventsUpdatedAt": "2026-12-11T04:01:09.994Z",
  "ranges": {
   "sat": "2026-12-12",
   "sun": "2026-12-13",
@@ -10,15 +10,31 @@
   {
    "bucket": "today",
    "category": "Community",
+   "city": "La Verne",
+   "date": "2026-12-10",
+   "day": "today",
+   "dayLabel": "周四",
+   "endTime": "11:00 AM",
+   "id": 2533,
+   "note": "Hot chocolate, cider, seasonal treats and prizes for festive sweaters.",
+   "price": null,
+   "sourceUrl": "https://www.lavernedaily.org/sleigh/",
+   "startTime": "10:00 AM",
+   "title": "Hillcrest Holiday Sweater Party",
+   "venue": "Hillcrest, 2705 Mountain View Drive"
+  },
+  {
+   "bucket": "today",
+   "category": "Community",
    "city": "Upland",
    "date": "2026-12-10",
    "day": "today",
    "dayLabel": "周四",
    "endTime": "7:00 PM",
-   "id": 2518,
-   "note": "Holiday networking mixer for local businesses and community members; free RSVP via the Chamber.",
+   "id": 2534,
+   "note": "Upland Chamber multi-chamber holiday networking mixer with free RSVP.",
    "price": "Free",
-   "sourceUrl": "https://adaptedcreativity.com/events/?area=upland&view=upcoming&month=2026-12",
+   "sourceUrl": "https://www.uplandchamber.org/event/ccsi-holiday-mixer/",
    "startTime": "5:00 PM",
    "title": "CCSI Holiday Mixer",
    "venue": "123 E. 9th St."
@@ -31,10 +47,10 @@
    "day": "today",
    "dayLabel": "周四",
    "endTime": "7:30 PM",
-   "id": 2519,
+   "id": 2535,
    "note": "Gentle yoga, tea and light bites, plus a hands-on facial serum workshop.",
    "price": null,
-   "sourceUrl": "https://adaptedcreativity.com/events/?area=upland&view=upcoming&month=2026-12",
+   "sourceUrl": "https://adaptedcreativity.com/events/wintering-well-womens-gathering/",
    "startTime": "5:30 PM",
    "title": "Wintering Well Women's Gathering",
    "venue": "Rustic & Modern Collective"
@@ -47,13 +63,13 @@
    "day": "today",
    "dayLabel": "周四",
    "endTime": "9:00 PM",
-   "id": 2520,
-   "note": "Guided watercolor holiday card-making workshop for ages 21 and older.",
+   "id": 2536,
+   "note": "Guided watercolor holiday-card workshop for ages 21+, materials and refreshments included.",
    "price": "$55 ($45 members)",
-   "sourceUrl": "https://www.lavernedaily.org/sleigh/",
+   "sourceUrl": "https://clmoa.org/events/art-night-out-deck-the-cards/",
    "startTime": "6:00 PM",
    "title": "Art Night Out: Deck the Cards",
-   "venue": "Claremont Lewis Museum of Art"
+   "venue": "Claremont Lewis Museum of Art, 200 W. First St."
   },
   {
    "bucket": "today",
@@ -169,19 +185,35 @@
   },
   {
    "bucket": "weekend",
+   "category": "Cars & Music",
+   "city": "Pomona",
+   "date": "2026-12-12",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": "3:00 PM",
+   "id": 2539,
+   "note": "Hot rod car show, drag racing, vendors and live bands, rain or shine.",
+   "price": "$35 (kids 12 & under free)",
+   "sourceUrl": "https://mooneyes.com/mui-xmas2026/",
+   "startTime": "8:00 AM",
+   "title": "MOONEYES Christmas Party Show & Drag 2026",
+   "venue": "Pomona Fairplex / In-N-Out Burger Drag Strip"
+  },
+  {
+   "bucket": "weekend",
    "category": "Family",
    "city": "Upland",
    "date": "2026-12-12",
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "2:00 PM",
-   "id": 2523,
-   "note": "Downtown festivities from 9 a.m. with the parade stepping off at 10 a.m., plus food vendors, a holiday boutique and Santa.",
-   "price": null,
+   "id": 2537,
+   "note": "Parade steps off at 10 AM; food vendors, holiday boutique and Santa through the day.",
+   "price": "Free",
    "sourceUrl": "https://adaptedcreativity.com/events/?area=upland&view=upcoming&month=2026-12",
    "startTime": "9:00 AM",
    "title": "49th Annual Hometown Holiday Parade",
-   "venue": "Historic Downtown Upland"
+   "venue": "Historic Downtown Upland, 2nd Avenue"
   },
   {
    "bucket": "weekend",
@@ -191,13 +223,13 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "1:00 PM",
-   "id": 2524,
-   "note": "Snow play, crafts, cocoa and Santa for children ages 1-11; dress for snow.",
-   "price": "$20 (cash only on event day)",
+   "id": 2538,
+   "note": "Snow runs and play areas, crafts, cocoa and Santa for children ages 1-11.",
+   "price": "$20 per child",
    "sourceUrl": "https://www.lavernedaily.org/sleigh/",
    "startTime": "9:00 AM",
    "title": "La Verne Winter Wonderland",
-   "venue": "Heritage Park"
+   "venue": "Heritage Park, 5001 Via de Mansion"
   },
   {
    "bucket": "weekend",
@@ -207,13 +239,13 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "3:00 PM",
-   "id": 2525,
-   "note": "Winter celebration with snow, sledding, crafts and photos with Santa.",
-   "price": null,
-   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
+   "id": 2540,
+   "note": "Real snow play and sledding, holiday crafts, trackless train and photos with Santa.",
+   "price": "Free; $10 wristband for snow play",
+   "sourceUrl": "https://www.cityofrc.us/events/snow-much-fun-day",
    "startTime": "11:00 AM",
    "title": "Snow Much Fun Day",
-   "venue": "Red Hill Community Park"
+   "venue": "Red Hill Community Park, 7484 Vineyard Ave."
   },
   {
    "bucket": "weekend",
@@ -248,18 +280,18 @@
   },
   {
    "bucket": "weekend",
-   "category": "Family",
+   "category": "Parade",
    "city": "Pomona",
    "date": "2026-12-12",
    "day": "sat",
    "dayLabel": "周六",
-   "endTime": null,
-   "id": 2526,
-   "note": "Free evening parade with floats and live entertainment; ArtWalk follows until 10 p.m.",
+   "endTime": "10:00 PM",
+   "id": 2541,
+   "note": "Holiday parade steps off at 6 PM, followed by the monthly ArtWalk until 10 PM.",
    "price": "Free",
    "sourceUrl": "https://www.downtownpomona.org/holidayparade",
    "startTime": "6:00 PM",
-   "title": "Downtown Pomona Holiday Parade",
+   "title": "Downtown Pomona Holiday Parade & ArtWalk",
    "venue": "Downtown Pomona (2nd St. & Gibbs St.)"
   },
   {
@@ -286,13 +318,13 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": null,
-   "id": 2528,
-   "note": "The Grammy-winning vocal group behind \"I Swear\" performs live.",
-   "price": "$62-$89",
-   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
+   "id": 2542,
+   "note": "Grammy-winning R&B group performs hits plus festive holiday favorites.",
+   "price": null,
+   "sourceUrl": "https://www.lewisfamilyplayhouse.com/events/all-4-one",
    "startTime": "7:30 PM",
-   "title": "All-4-One",
-   "venue": "Lewis Family Playhouse"
+   "title": "All-4-One in Concert",
+   "venue": "Lewis Family Playhouse, 12505 Cultural Center Dr."
   },
   {
    "bucket": "weekend",
@@ -302,12 +334,12 @@
    "day": "sun",
    "dayLabel": "周日",
    "endTime": "1:00 PM",
-   "id": 2529,
-   "note": "Sunday farmers and artisans market in the Village.",
-   "price": null,
+   "id": 2543,
+   "note": "Sunday market with local produce, flowers and handmade artisan goods.",
+   "price": "Free",
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
    "startTime": "8:00 AM",
-   "title": "Claremont Farmers and Artisans Market",
+   "title": "Claremont Farmers & Artisans Market",
    "venue": "Harvard Avenue, Claremont Village"
   },
   {
@@ -365,13 +397,29 @@
    "day": "sun",
    "dayLabel": "周日",
    "endTime": "4:00 PM",
-   "id": 2530,
-   "note": "Paint a holiday scene downtown; ticket covers supplies, wine and snacks, with a Dec. 11 reservation deadline.",
+   "id": 2544,
+   "note": "Paint a holiday scene; ticket covers supplies, wine and snacks.",
    "price": null,
    "sourceUrl": "https://adaptedcreativity.com/events/?area=upland&view=upcoming&month=2026-12",
    "startTime": "2:00 PM",
    "title": "Holiday Paint & Sip",
    "venue": "Rustic & Modern Collective"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Music",
+   "city": "Claremont",
+   "date": "2026-12-13",
+   "day": "sun",
+   "dayLabel": "周日",
+   "endTime": null,
+   "id": 2545,
+   "note": "Free afternoon concert including Tchaikovsky's Nutcracker Suite.",
+   "price": "Free",
+   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
+   "startTime": "2:00 PM",
+   "title": "Claremont Concert Orchestra",
+   "venue": "Garrison Theater, E. 10th St."
   },
   {
    "bucket": "weekend",
@@ -388,22 +436,6 @@
    "startTime": "2:00 PM",
    "title": "Jazz at College Center: Zzaj",
    "venue": "College Center, 665 E. Foothill Blvd."
-  },
-  {
-   "bucket": "weekend",
-   "category": "Music",
-   "city": "Claremont",
-   "date": "2026-12-13",
-   "day": "sun",
-   "dayLabel": "周日",
-   "endTime": "4:00 PM",
-   "id": 2532,
-   "note": "Free concert featuring Tchaikovsky's Nutcracker Suite and Second Symphony.",
-   "price": "Free",
-   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
-   "startTime": "2:00 PM",
-   "title": "Claremont Concert Orchestra",
-   "venue": "Garrison Theater"
   },
   {
    "bucket": "weekend",
@@ -440,16 +472,16 @@
  ],
  "weather": {
   "current": {
-   "temp": 77,
-   "feelsLike": 75,
+   "temp": 59,
+   "feelsLike": 59,
    "high": 76,
    "low": 47,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 17,
-   "wind": "0 mph",
+   "humidity": 36,
+   "wind": "7 mph",
    "uvIndex": null,
-   "airQualityIndex": 53,
+   "airQualityIndex": 54,
    "airQualityDescription": "Moderate"
   },
   "today": {
@@ -457,7 +489,7 @@
    "high": 76,
    "low": 47,
    "precipChance": 0,
-   "summary": "Sunny. Highs around 76 and lows around 47."
+   "summary": "Clear. Highs around 76 and lows around 47."
   },
   "daily": [
    {
@@ -468,20 +500,20 @@
    },
    {
     "date": "2026-12-11",
-    "high": 68,
-    "low": 48,
+    "high": 69,
+    "low": 49,
     "precipChance": 0
    },
    {
     "date": "2026-12-12",
-    "high": 63,
-    "low": 41,
+    "high": 64,
+    "low": 42,
     "precipChance": 0
    },
    {
     "date": "2026-12-13",
-    "high": 65,
-    "low": 45,
+    "high": 66,
+    "low": 46,
     "precipChance": 0
    },
    {
@@ -499,7 +531,7 @@
    {
     "date": "2026-12-16",
     "high": 73,
-    "low": 50,
+    "low": 51,
     "precipChance": 0
    }
   ],
@@ -507,25 +539,25 @@
    {
     "date": "2026-12-12",
     "day": "sat",
-    "high": 63,
-    "low": 41,
+    "high": 64,
+    "low": 42,
     "precipChance": 0,
-    "summary": "Sunny. Highs around 63 and lows around 41.",
+    "summary": "Sunny. Highs around 64 and lows around 42.",
     "wind": "0 mph",
     "hourly": []
    },
    {
     "date": "2026-12-13",
     "day": "sun",
-    "high": 65,
-    "low": 45,
+    "high": 66,
+    "low": 46,
     "precipChance": 0,
-    "summary": "Sunny. Highs around 65 and lows around 45.",
+    "summary": "Sunny. Highs around 66 and lows around 46.",
     "wind": "5 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-10T23:56:04.873508Z",
+  "fetchedAt": "2026-12-11T05:53:18.925444Z",
   "location": "Upland, CA"
  }
 }
