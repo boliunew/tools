@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-06T23:56:41.520534Z",
+ "eventsUpdatedAt": "2026-12-10T23:56:10.881180Z",
  "ranges": {
-  "today": "2026-12-06",
+  "today": "2026-12-10",
   "sat": "2026-12-12",
   "sun": "2026-12-13"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Market",
-   "city": "New York",
-   "date": "2026-12-06",
+   "title": "Your Arms Too Short to Box With God 50th Anniversary Concert",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Sunday farmers market in Park Slope, 9 AM.",
-   "price": "Free",
-   "sourceUrl": "https://caldiscovery.com/new-york-ny/src-129816.html",
-   "startTime": "9:00 AM",
-   "title": "Park Slope Farmers Market",
-   "venue": "Park Slope, Brooklyn, New York"
-  },
-  {
-   "bucket": "today",
-   "category": "Festival",
+   "dayLabel": "周四",
+   "startTime": "6:00 PM",
+   "endTime": "8:30 PM",
+   "venue": "New York Public Library for the Performing Arts, Bruno Walter Auditorium, New York",
    "city": "New York",
-   "date": "2026-12-06",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": "4:00 PM",
-   "note": "Vintage subway cars run uptown from 2 Av; departures 10 AM, noon, 2 PM and 4 PM, included with regular subway fare.",
-   "price": "Subway fare",
-   "sourceUrl": "https://newyorkbyinvitation.com/stories/things-to-do-nyc-weekend-dec-4-6-2026/",
-   "startTime": "10:00 AM",
-   "title": "Holiday Nostalgia Ride",
-   "venue": "Second Avenue and Houston Street (uptown F platform), Manhattan"
-  },
-  {
-   "bucket": "today",
-   "category": "Holiday",
-   "city": "New York",
-   "date": "2026-12-06",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": "5:00 PM",
-   "note": "Free public celebration with an 18-foot balloon menorah, marching band, face painting, latkes and jelly donuts.",
-   "price": "Free",
-   "sourceUrl": "https://www.thestreet.com/travel/nyc-is-full-of-light-shows-this-holiday-season",
-   "startTime": "3:00 PM",
-   "title": "Seaport Chanukah Menorah Lighting & Celebration",
-   "venue": "Seaport, Lower Manhattan, New York"
-  },
-  {
-   "bucket": "today",
    "category": "Music",
-   "city": "New York",
-   "date": "2026-12-06",
+   "price": "Free (sold out)",
+   "note": "Concert reading of the gospel musical with York Theatre; tickets sold out.",
+   "sourceUrl": "https://www.eventbrite.com/e/your-arms-too-short-to-box-with-god-50th-anniversary-concert-tickets-2004265218221"
+  },
+  {
+   "bucket": "today",
+   "title": "CATHEDRALS: Adventide Edition",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "The Wainwrights return to The Town Hall for a holiday concert.",
-   "price": "Tickets",
-   "sourceUrl": "https://timefeed.ai/en/calendars/cmtiuje40006su0pq6bb374e8",
+   "dayLabel": "周四",
    "startTime": "7:00 PM",
-   "title": "Manhattan for the Holidays: Wainwrights Return!",
-   "venue": "The Town Hall, 123 W 43rd St, New York"
+   "endTime": null,
+   "venue": "St Patrick's Cathedral, New York",
+   "city": "New York",
+   "category": "Music",
+   "price": "General admission free; VIP $263",
+   "note": "Advent music, prayer and reflection with Matt Maher and Sarah Kroger; doors 6:15 PM.",
+   "sourceUrl": "https://www.itickets.com/events/487856"
   },
   {
    "bucket": "today",
-   "category": "Music",
-   "city": "New York",
-   "date": "2026-12-06",
+   "title": "The 8 Nights of Hanukkah with Yo La Tengo",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周四",
+   "startTime": "7:30 PM",
    "endTime": null,
-   "note": "Sun Kil Moon live at Sony Hall; doors 6:30 PM, show 8 PM.",
+   "venue": "Bowery Ballroom, 6 Delancey St, New York",
+   "city": "New York",
+   "category": "Music",
    "price": "Tickets",
-   "sourceUrl": "https://setnikapp.github.io/shows/2026-12-06-sony-hall-sun-kil-moon/",
+   "note": "Yo La Tengo's annual Hanukkah run at Bowery Ballroom.",
+   "sourceUrl": "https://setnikapp.github.io/shows/2026-12-10-bowery-ballroom-the-8-nights-of-hanukkah-with-yo-la-teng/"
+  },
+  {
+   "bucket": "today",
+   "title": "The Mountain Goats",
+   "date": "2026-12-10",
+   "day": "today",
+   "dayLabel": "周四",
    "startTime": "8:00 PM",
-   "title": "Sun Kil Moon at Sony Hall",
-   "venue": "Sony Hall, 235 W 46th St, New York"
+   "endTime": null,
+   "venue": "Stern Auditorium at Carnegie Hall, New York",
+   "city": "New York",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "The Mountain Goats live at Carnegie Hall.",
+   "sourceUrl": "https://setnikapp.github.io/shows/2026-12-10-stern-auditorium-at-carnegie-hal-the-mountain-goats/"
+  },
+  {
+   "bucket": "today",
+   "title": "LCD Soundsystem",
+   "date": "2026-12-10",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "Knockdown Center, 52-19 Flushing Ave, Queens",
+   "city": "New York",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "LCD Soundsystem live at Knockdown Center.",
+   "sourceUrl": "https://setnikapp.github.io/shows/2026-12-10-knockdown-center-lcd-soundsystem/"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 50,
-   "feelsLike": 46,
-   "high": 52,
-   "low": 49,
+   "temp": 48,
+   "feelsLike": 43,
+   "high": 51,
+   "low": 43,
    "description": "Cloudy",
-   "precipChance": 10,
-   "humidity": 87,
-   "wind": "10 mph",
-   "uvIndex": 0,
-   "airQualityIndex": 31,
-   "airQualityDescription": "Good"
+   "precipChance": 5,
+   "humidity": 81,
+   "wind": "11 mph",
+   "uvIndex": null,
+   "airQualityIndex": 122,
+   "airQualityDescription": "Unhealthy for sensitive groups"
   },
   "today": {
-   "date": "2026-12-06",
-   "high": 52,
-   "low": 49,
-   "precipChance": 10,
-   "summary": "Cloudy. Highs around 52 and lows around 49."
+   "date": "2026-12-10",
+   "high": 51,
+   "low": 43,
+   "precipChance": 5,
+   "summary": "Cloudy. Highs around 51 and lows around 43."
   },
   "daily": [
    {
-    "date": "2026-12-06",
-    "high": 52,
-    "low": 49,
-    "precipChance": 10
+    "date": "2026-12-10",
+    "high": null,
+    "low": 43,
+    "precipChance": 5
    },
    {
-    "date": "2026-12-07",
-    "high": 65,
+    "date": "2026-12-11",
+    "high": 51,
     "low": 40,
-    "precipChance": 20
+    "precipChance": 14
    },
    {
-    "date": "2026-12-08",
-    "high": 53,
+    "date": "2026-12-12",
+    "high": 49,
     "low": 39,
     "precipChance": 0
    },
    {
-    "date": "2026-12-09",
-    "high": 56,
-    "low": 41,
-    "precipChance": 10
-   },
-   {
-    "date": "2026-12-10",
-    "high": 51,
-    "low": 43,
-    "precipChance": 50
-   },
-   {
-    "date": "2026-12-11",
-    "high": 50,
-    "low": 41,
-    "precipChance": 40
-   },
-   {
-    "date": "2026-12-12",
-    "high": 52,
-    "low": 41,
+    "date": "2026-12-13",
+    "high": 54,
+    "low": 49,
     "precipChance": 0
+   },
+   {
+    "date": "2026-12-14",
+    "high": 65,
+    "low": 55,
+    "precipChance": 96
+   },
+   {
+    "date": "2026-12-15",
+    "high": 61,
+    "low": 42,
+    "precipChance": 59
+   },
+   {
+    "date": "2026-12-16",
+    "high": 49,
+    "low": 39,
+    "precipChance": 15
    }
   ],
   "weekend": [
    {
     "date": "2026-12-12",
     "day": "sat",
-    "high": 52,
-    "low": 41,
+    "high": 49,
+    "low": 39,
     "precipChance": 0,
-    "summary": "Sunny. Highs around 52 and lows around 41.",
-    "wind": "19 mph",
+    "summary": "Sunny. Highs around 49 and lows around 39.",
+    "wind": "8 mph",
     "hourly": []
    },
    {
     "date": "2026-12-13",
     "day": "sun",
-    "high": 59,
-    "low": 50,
-    "precipChance": 10,
-    "summary": "Mostly sunny. Highs around 59 and lows around 50.",
-    "wind": "8 mph",
+    "high": 54,
+    "low": 49,
+    "precipChance": 0,
+    "summary": "Sunny. Highs around 54 and lows around 49.",
+    "wind": "2 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-06T23:52:52.279494Z",
+  "fetchedAt": "2026-12-10T23:53:45.778997Z",
   "location": "New York, NY"
  }
 }

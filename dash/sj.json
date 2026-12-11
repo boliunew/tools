@@ -1,86 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-06T23:56:41.514591Z",
+ "eventsUpdatedAt": "2026-12-10T23:56:10.879880Z",
  "ranges": {
-  "today": "2026-12-06",
+  "today": "2026-12-10",
   "sat": "2026-12-12",
   "sun": "2026-12-13"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Family",
-   "city": "San Jose",
-   "date": "2026-12-06",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": "3:30 PM",
-   "note": "Hanukkah family celebration with dreidel games, a choir at 11 AM, a noon menorah lighting and storytimes in English, Hebrew and Russian; included with museum admission.",
-   "price": null,
-   "sourceUrl": "https://southbaytoday.org/event/2026-12-06-menorahs-and-miracles",
-   "startTime": "10:00 AM",
-   "title": "Menorahs & Miracles (Hanukkah celebration)",
-   "venue": "Children's Discovery Museum of San Jose, 180 Woz Way, San Jose, CA 95110"
-  },
-  {
-   "bucket": "today",
-   "category": "Exhibition",
-   "city": "San Jose",
-   "date": "2026-12-06",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": "4:00 PM",
-   "note": "History Park exhibition on South Bay music history; Sun 10 AM-4 PM.",
-   "price": "Free",
-   "sourceUrl": "https://caldiscovery.com/san-jose-ca/sunday.html?paper",
-   "startTime": "10:00 AM",
-   "title": "South Bay Flashback: Riffs, Rhythms & Revolution",
-   "venue": "Pasetta House in History Park, 1650 Senter Road, San Jose"
-  },
-  {
-   "bucket": "today",
-   "category": "Festival",
-   "city": "San Jose",
-   "date": "2026-12-06",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": "10:00 PM",
-   "note": "Free downtown holiday park with decorated trees, animated displays, a 65-foot tree and free Santa photos nightly; Dec 6 is a pet-friendly day.",
-   "price": "Free",
-   "sourceUrl": "https://www.vta.org/downtown-holidays",
-   "startTime": "12:00 PM",
    "title": "Christmas in the Park",
-   "venue": "Plaza de San José (Plaza de César Chávez), Market St between San Fernando and San Carlos St, San Jose"
+   "date": "2026-12-10",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "12:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "Plaza de San Jose",
+   "city": "San Jose",
+   "category": "节日",
+   "price": "免费",
+   "note": "市中心圣诞灯饰与装饰圣诞树，11月27日至1月3日每日开放",
+   "sourceUrl": "https://www.sanjose.org/downtown-holiday"
   },
   {
    "bucket": "today",
-   "category": "Music",
-   "city": "San Jose",
-   "date": "2026-12-06",
+   "title": "Winter Wonderland San Jose",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Symphony San Jose performs Wagner's Siegfried Idyll, Respighi's Trittico Botticelliano and Mozart's Symphony No. 39; also billed as Mozart's Death Anniversary Concert.",
-   "price": "Tickets",
-   "sourceUrl": "https://classicaldatebook.com/event/symphony-san-jose-merry-mozart-ZXZ0Xzc3Njc2MjFjYTZlYmU5YTBlODBl",
-   "startTime": "2:30 PM",
-   "title": "Symphony San Jose: Merry Mozart",
-   "venue": "California Theatre, 345 South First Street, San Jose, CA 95113"
+   "dayLabel": "周四",
+   "startTime": "5:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "Paseo de San Antonio and Circle of Palms",
+   "city": "San Jose",
+   "category": "节日",
+   "price": "免费入场，游乐设施另收费",
+   "note": "12月7日至10日均为下午5点至晚上10点，有摩天轮、旋转木马和节日市集",
+   "sourceUrl": "https://festiveoutings.com/events/winter-wonderland-san-jose"
   },
   {
    "bucket": "today",
-   "category": "Music",
-   "city": "San Jose",
-   "date": "2026-12-06",
+   "title": "El Vez",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Rush Fifty Something Tour at SAP Center; rescheduled from Oct 17, 2026.",
-   "price": "Tickets",
-   "sourceUrl": "https://madeinsanjose.com/events/rush-fifty-something-tour-2026-12-06",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": "",
+   "venue": "The Ritz",
+   "city": "San Jose",
+   "category": "音乐",
+   "price": "见链接",
+   "note": "El Vez圣诞主题现场演出",
+   "sourceUrl": "https://www.ticketmaster.com/el-vez-tickets/artist/751852"
+  },
+  {
+   "bucket": "today",
+   "title": "Clue - Live On Stage",
+   "date": "2026-12-10",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": "",
+   "venue": "San Jose Stage",
+   "city": "San Jose",
+   "category": "戏剧",
+   "price": "$106.19起（该平台标价）",
+   "note": "舞台剧《Clue》现场演出",
+   "sourceUrl": "https://www.findtick.com/tickets/8355729/clue-live-on-stage-tickets-thu-dec-10-2026-san-jose-stage"
+  },
+  {
+   "bucket": "today",
+   "title": "Nataly Aukar",
+   "date": "2026-12-10",
+   "day": "today",
+   "dayLabel": "周四",
    "startTime": "7:30 PM",
-   "title": "Rush - Fifty Something Tour",
-   "venue": "SAP Center, 525 W Santa Clara St, San Jose, CA 95113"
+   "endTime": "",
+   "venue": "San Jose Improv",
+   "city": "San Jose",
+   "category": "脱口秀",
+   "price": "见链接",
+   "note": "Nataly Aukar单口喜剧演出",
+   "sourceUrl": "https://www.ticketmaster.com/san-jose-improv-tickets-san-jose/venue/340400"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 56,
-   "feelsLike": 52,
-   "high": 58,
-   "low": 39,
+   "temp": 55,
+   "feelsLike": 55,
+   "high": 65,
+   "low": 41,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 69,
-   "wind": "5 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 54,
+   "humidity": 67,
+   "wind": "8 mph",
+   "uvIndex": null,
+   "airQualityIndex": 73,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-06",
-   "high": 58,
-   "low": 39,
+   "date": "2026-12-10",
+   "high": 65,
+   "low": 41,
    "precipChance": 0,
-   "summary": "Overcast. Highs around 58 and lows around 39."
+   "summary": "Sunny. Highs around 65 and lows around 41."
   },
   "daily": [
    {
-    "date": "2026-12-06",
-    "high": 58,
-    "low": 39,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-07",
-    "high": 57,
-    "low": 38,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-08",
-    "high": 61,
-    "low": 38,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-09",
-    "high": 63,
-    "low": 49,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-10",
-    "high": 64,
-    "low": 50,
-    "precipChance": 3
+    "high": 65,
+    "low": 41,
+    "precipChance": 0
    },
    {
     "date": "2026-12-11",
-    "high": 57,
-    "low": 48,
-    "precipChance": 3
+    "high": 58,
+    "low": 32,
+    "precipChance": 0
    },
    {
     "date": "2026-12-12",
-    "high": 56,
-    "low": 44,
+    "high": 57,
+    "low": 29,
     "precipChance": 0
+   },
+   {
+    "date": "2026-12-13",
+    "high": 59,
+    "low": 34,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-14",
+    "high": 63,
+    "low": 37,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-15",
+    "high": 64,
+    "low": 38,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-16",
+    "high": 64,
+    "low": 41,
+    "precipChance": 20
    }
   ],
   "weekend": [
    {
     "date": "2026-12-12",
     "day": "sat",
-    "high": 56,
-    "low": 44,
+    "high": 57,
+    "low": 29,
     "precipChance": 0,
-    "summary": "Partly cloudy. Highs around 56 and lows around 44.",
-    "wind": "9 mph",
+    "summary": "Areas Of Frost then Sunny. Highs around 57 and lows around 29.",
+    "wind": "3 mph",
     "hourly": []
    },
    {
     "date": "2026-12-13",
     "day": "sun",
-    "high": 56,
-    "low": 41,
+    "high": 59,
+    "low": 34,
     "precipChance": 0,
-    "summary": "Partly cloudy. Highs around 56 and lows around 41.",
-    "wind": "6 mph",
+    "summary": "Widespread Frost then Sunny. Highs around 59 and lows around 34.",
+    "wind": "3 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-06T23:52:48.440137Z",
+  "fetchedAt": "2026-12-10T23:53:32.440261Z",
   "location": "San Jose, CA"
  }
 }

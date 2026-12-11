@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-06T23:56:41.517730Z",
+ "eventsUpdatedAt": "2026-12-10T23:56:10.880558Z",
  "ranges": {
-  "today": "2026-12-06",
+  "today": "2026-12-10",
   "sat": "2026-12-12",
   "sun": "2026-12-13"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Market",
-   "city": "Los Angeles",
-   "date": "2026-12-06",
+   "title": "The Game Awards 2026",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": "3:00 PM",
-   "note": "Monthly flea market at Pasadena City College, 8 AM-3 PM.",
-   "price": "Free",
-   "sourceUrl": "https://whosly.app/events/los-angeles",
-   "startTime": "8:00 AM",
-   "title": "PCC Flea Market",
-   "venue": "Pasadena City College, Pasadena"
+   "dayLabel": "周四",
+   "startTime": "4:30 PM",
+   "endTime": "",
+   "venue": "Peacock Theater",
+   "city": "Los Angeles",
+   "category": "游戏颁奖",
+   "price": "",
+   "note": "Opening Act 4:30 PM PT 开始，主秀随后进行；现场在 Peacock Theater，也可线上观看。",
+   "sourceUrl": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch"
   },
   {
    "bucket": "today",
-   "category": "Market",
-   "city": "Los Angeles",
-   "date": "2026-12-06",
+   "title": "Jazz at CAAM: Goapele",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": "5:00 PM",
-   "note": "Holiday market with 30 local vendors, a food court and free face painting for kids.",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": "8:00 PM",
+   "venue": "California African American Museum",
+   "city": "Los Angeles",
+   "category": "音乐/讲座",
    "price": "Free",
-   "sourceUrl": "https://angelusnews.com/events/los-feliz-holiday-market",
-   "startTime": "9:00 AM",
-   "title": "Los Feliz Holiday Market",
-   "venue": "Our Mother of Good Counsel Church, 2060 N. Vermont Ave., Los Feliz"
+   "note": "免费活动，地点为 600 State Drive。",
+   "sourceUrl": "https://expositionpark.ca.gov/venue/california-african-american-museum/"
   },
   {
    "bucket": "today",
-   "category": "Festival",
-   "city": "Los Angeles",
-   "date": "2026-12-06",
+   "title": "Utah Jazz at Los Angeles Lakers",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Annual Christmas parade in Highland Park; 2026 start time not posted yet (2025 stepped off at 1 PM).",
-   "price": "Free",
-   "sourceUrl": "https://whosly.app/events/los-angeles",
-   "startTime": null,
-   "title": "Northeast LA Christmas Parade",
-   "venue": "N Figueroa St from Avenue 60 to Avenue 50, Highland Park, Los Angeles"
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "Crypto.com Arena",
+   "city": "Los Angeles",
+   "category": "体育",
+   "price": "From $40",
+   "note": "NBA 常规赛，湖人主场迎战爵士；价格为来源页显示的最低价。",
+   "sourceUrl": "https://www.rateyourseats.com/tickets/events/utah-jazz-at-los-angeles-lakers-tickets-december-10-2026-7942482"
   },
   {
    "bucket": "today",
-   "category": "Festival",
-   "city": "Los Angeles",
-   "date": "2026-12-06",
+   "title": "Elf the Musical",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": "3:00 PM",
-   "note": "Holiday parade up Pacific Ave, then along 6th St to Palos Verdes St.",
-   "price": "Free",
-   "sourceUrl": "https://whosly.app/events/los-angeles",
-   "startTime": "1:00 PM",
-   "title": "San Pedro Spirit of the Holidays Parade",
-   "venue": "13th St & Pacific Ave, Downtown San Pedro, Los Angeles"
+   "dayLabel": "周四",
+   "startTime": "7:30 PM",
+   "endTime": "",
+   "venue": "Hollywood Pantages Theatre",
+   "city": "Los Angeles",
+   "category": "音乐剧",
+   "price": "",
+   "note": "圣诞题材音乐剧巡演，晚场 7:30 PM；当天另有 1:00 PM 午场。",
+   "sourceUrl": "https://www.visitwesthollywood.com/events/elf-the-musical-12-10-2026/"
   },
   {
    "bucket": "today",
-   "category": "Music",
-   "city": "Los Angeles",
-   "date": "2026-12-06",
+   "title": "Gipsy Kings featuring Nicolas Reyes",
+   "date": "2026-12-10",
    "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Special holiday concert featuring excerpts from The Nutcracker, Handel's Messiah and more.",
-   "price": "$15-$100",
-   "sourceUrl": "https://www.sfcv.org/events/delirium-musicum/celebrate-holiday-season-delirium-musicum",
-   "startTime": "3:00 PM",
-   "title": "Delirium Musicum: Holiday Concert",
-   "venue": "L.A. Dance Project studio, 2247 E Washington Blvd, Los Angeles"
+   "dayLabel": "周四",
+   "startTime": "8:00 PM",
+   "endTime": "",
+   "venue": "Luckman Fine Arts Complex",
+   "city": "Los Angeles",
+   "category": "音乐会",
+   "price": "Starting at $65",
+   "note": "Cal State LA 的 The Luckman 演出，rumba/flamenco 风格。",
+   "sourceUrl": "https://theluckman.org/events/gipsy-kings-nicolas-reyes/"
   }
  ],
  "events": [
@@ -192,66 +192,66 @@
  ],
  "weather": {
   "current": {
-   "temp": 68,
-   "feelsLike": 61,
-   "high": 69,
-   "low": 46,
+   "temp": 78,
+   "feelsLike": 77,
+   "high": 76,
+   "low": 53,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 22,
-   "wind": "5 mph",
-   "uvIndex": 4,
-   "airQualityIndex": 64,
+   "humidity": 39,
+   "wind": "7 mph",
+   "uvIndex": null,
+   "airQualityIndex": 67,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-06",
-   "high": 69,
-   "low": 46,
+   "date": "2026-12-10",
+   "high": 76,
+   "low": 53,
    "precipChance": 0,
-   "summary": "Overcast. Highs around 69 and lows around 46."
+   "summary": "Sunny. Highs around 76 and lows around 53."
   },
   "daily": [
    {
-    "date": "2026-12-06",
-    "high": 69,
-    "low": 46,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-07",
-    "high": 71,
-    "low": 48,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-08",
-    "high": 71,
-    "low": 48,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-09",
-    "high": 74,
-    "low": 59,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-10",
     "high": 76,
-    "low": 61,
+    "low": 53,
     "precipChance": 0
    },
    {
     "date": "2026-12-11",
-    "high": 70,
-    "low": 61,
+    "high": 72,
+    "low": 50,
     "precipChance": 0
    },
    {
     "date": "2026-12-12",
     "high": 68,
-    "low": 58,
+    "low": 46,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-13",
+    "high": 66,
+    "low": 46,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-14",
+    "high": 71,
+    "low": 50,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-15",
+    "high": 74,
+    "low": 52,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-16",
+    "high": 74,
+    "low": 51,
     "precipChance": 1
    }
   ],
@@ -260,24 +260,24 @@
     "date": "2026-12-12",
     "day": "sat",
     "high": 68,
-    "low": 58,
-    "precipChance": 1,
-    "summary": "Partly cloudy. Highs around 68 and lows around 58.",
-    "wind": "10 mph",
+    "low": 46,
+    "precipChance": 0,
+    "summary": "Sunny. Highs around 68 and lows around 46.",
+    "wind": "5 mph",
     "hourly": []
    },
    {
     "date": "2026-12-13",
     "day": "sun",
-    "high": 64,
-    "low": 53,
-    "precipChance": 1,
-    "summary": "Clear skies. Highs around 64 and lows around 53.",
-    "wind": "7 mph",
+    "high": 66,
+    "low": 46,
+    "precipChance": 0,
+    "summary": "Sunny. Highs around 66 and lows around 46.",
+    "wind": "5 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-06T23:52:50.319362Z",
+  "fetchedAt": "2026-12-10T23:53:40.035481Z",
   "location": "Los Angeles, CA"
  }
 }
