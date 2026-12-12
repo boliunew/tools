@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-11T03:34:36Z",
- "date": "2026-12-10",
+ "generated": "2026-12-12T03:26:27Z",
+ "date": "2026-12-11",
  "engine": "edge",
- "total": 482.9,
- "short": 298.4,
+ "total": 489.5,
+ "short": 297.3,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612101933",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612111925",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月10日 星期四",
-   "dur": 9.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612101933",
+   "sub": "12月11日 星期五",
+   "dur": 11.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "今天是12月10日，星期四。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "周五了，坚持一下就周末了！这里是你的通勤电台。今天是12月11日，星期五，方向盘上的下一首可以随时跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 76°/46°F",
-   "dur": 29.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612101933",
+   "sub": "Upland 晴 67°/48°F",
+   "dur": 27.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏47度，8摄氏度，体感38度。傍晚5点下班大约华氏69度，21摄氏度，体感64度。白天最高76度，约25摄氏度；最低46度。基本不会下雨。白天空气质量中等，指数最高53。今天日落时间是傍晚4点41分。"
+     "t": "Upland今天晴。早上7点出门大约华氏48度，9摄氏度，体感41度。傍晚5点下班大约华氏61度，16摄氏度。白天最高67度，约20摄氏度；最低48度。基本不会下雨。白天空气质量中等，指数最高54。今天日落时间是傍晚4点41分。"
     }
    ]
   },
@@ -39,11 +39,11 @@
    "title": "🔭 天象",
    "sub": "Upland",
    "dur": 16.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612101933",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "天象提醒。3天后，双子座流星雨。12/13 夜里到次日凌晨 · 月光不碍事，月亮 23%· 理想每小时 120–150 颗 · 一年里最稳最多的一场。"
+     "t": "天象提醒。2天后，双子座流星雨。12/13 夜里到次日凌晨 · 月光不碍事，月亮 23%· 理想每小时 120–150 颗 · 一年里最稳最多的一场。"
     }
    ]
   },
@@ -51,41 +51,41 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "防守",
-   "dur": 34.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612101933",
+   "dur": 34.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月9日收盘。标普500 ETF 上涨0.1%，纳指100 ETF 上涨0.6%。恐慌指数VIX 20.7，偏高，市场有点紧张。标普成分股里，59%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
+     "t": "先看大盘，数据截至美股12月10日收盘。标普500 ETF 下跌2.9%，纳指100 ETF 下跌3.2%。恐慌指数VIX 26.2，偏高，市场有点紧张。标普成分股里，43%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "32 个候选",
-   "dur": 62.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612101933",
+   "sub": "19 个候选",
+   "dur": 65.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天32个候选，评分最高的是Masco，代码 M A S。不想听细节可以按下一首。"
+     "t": "股票池今天19个候选，评分最高的是Moderna，代码 M R N A。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了499只股票，其中回踩金坑12个，RSI2 超跌反弹12个，血筹码4个，强势新高2个，挤压突破2个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中RSI2 超跌反弹12个，回踩金坑4个，血筹码2个，强势新高1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Masco，代码 M A S，回踩金坑信号，收盘价85.36美元，止损参考82.75。"
+     "t": "第1，Moderna，代码 M R N A，RSI2 超跌反弹信号，收盘价238.70美元，止损参考194.12。"
     },
     {
      "lang": "zh",
-     "t": "第2，Allegion，代码 A L L E，回踩金坑信号，收盘价188.63美元，止损参考184.50。"
+     "t": "第2，Mettler Toledo，代码 M T D，RSI2 超跌反弹信号，收盘价1665.34美元，止损参考1558.89。"
     },
     {
      "lang": "zh",
-     "t": "第3，Viatris，代码 V T R S，回踩金坑信号，收盘价20.19美元，止损参考19.65。"
+     "t": "第3，Amgen，代码 A M G N，RSI2 超跌反弹信号，收盘价471.67美元，止损参考441.77。"
     },
     {
      "lang": "zh",
@@ -96,30 +96,30 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "3 件大事",
-   "dur": 24.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612101933",
+   "sub": "2 件大事",
+   "dur": 22.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "今天，重要数据有：美东14:00公布美联储利率决议。另外，有1家大公司发财报。"
+     "t": "今天，重要数据有：美东08:30公布CPI 通胀数据。"
     },
     {
      "lang": "zh",
-     "t": "Costco Wholesale，代码 C O S T，盘后发财报。期权定价波动正负2.7%。"
+     "t": "12月14日，有1家大公司发财报。"
     },
     {
      "lang": "zh",
-     "t": "明天，重要数据有：美东08:30公布CPI 通胀数据。"
+     "t": "Oracle，代码 O R C L，盘后发财报。期权定价波动正负15.0%。标签：大波动、利好出尽型。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "NPR · BBC · Al Jazeera",
-   "dur": 84.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612101933",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 83.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
@@ -127,48 +127,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自NPR，综合，难度B1。大意是：来自内罗毕市场的问候，这里是西方人不再需要的衣服开始第二段生命的地方。"
+     "t": "第1条，来自BBC，科技，难度B2。大意是：Acorn Computers联合创始人克里斯·柯里（Chris Curry）去世，享年80岁。"
     },
     {
      "lang": "en",
-     "t": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life"
+     "t": "Acorn Computers co-founder Chris Curry dies aged 80"
     },
     {
      "lang": "en",
-     "t": "Ever wondered where the clothes you drop in a charity bin end up?"
+     "t": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，国际，难度B2。大意是：社区领袖表示，纽约市市长马姆达尼就地铁袭击事件的应对措施道歉。"
+     "t": "第2条，来自Al Jazeera，国际，难度B1。大意是：曼城主帅马雷斯卡在重逢前“无法谈论”切尔西离队一事。"
     },
     {
      "lang": "en",
-     "t": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say"
+     "t": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion"
     },
     {
      "lang": "en",
-     "t": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
+     "t": "Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his 'worst 48 hours' at the Blues."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：瑞典学者被法国驱逐，被英国拒绝：“这太荒谬了”。"
+     "t": "第3条，来自NPR，综合，难度B2。大意是：《美国派》的创作歌手唐·麦克林去世，享年81岁。"
     },
     {
      "lang": "en",
-     "t": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’"
+     "t": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81"
     },
     {
      "lang": "en",
-     "t": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom."
+     "t": "McLean's career spanned five decades and included 20 solo albums."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "physics · la tortuga",
-   "dur": 31.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612101933",
+   "sub": "menu · la bicicleta",
+   "dur": 29.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
@@ -176,15 +176,15 @@
     },
     {
      "lang": "en",
-     "t": "physics"
+     "t": "menu"
     },
     {
      "lang": "zh",
-     "t": "意思是：物理。拼写是："
+     "t": "意思是：菜单。拼写是："
     },
     {
      "lang": "en",
-     "t": "p, h, y, s, i, c, s"
+     "t": "m, e, n, u"
     },
     {
      "lang": "zh",
@@ -192,7 +192,7 @@
     },
     {
      "lang": "en",
-     "t": "physics"
+     "t": "menu"
     },
     {
      "lang": "zh",
@@ -200,15 +200,15 @@
     },
     {
      "lang": "es",
-     "t": "la tortuga"
+     "t": "la bicicleta"
     },
     {
      "lang": "zh",
-     "t": "意思是：乌龟。跟着读一遍。"
+     "t": "意思是：自行车。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "la tortuga"
+     "t": "la bicicleta"
     }
    ]
   },
@@ -216,8 +216,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "习语",
-   "dur": 24.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612101933",
+   "dur": 22.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
@@ -225,11 +225,11 @@
     },
     {
      "lang": "en",
-     "t": "It takes two to tango"
+     "t": "skin in the game"
     },
     {
      "lang": "zh",
-     "t": "意思是：一个巴掌拍不响。出了问题双方都有责任。"
+     "t": "意思是：利益攸关。自己也投了钱、担着风险。"
     },
     {
      "lang": "zh",
@@ -237,11 +237,11 @@
     },
     {
      "lang": "en",
-     "t": "Don't blame only him. It takes two to tango."
+     "t": "I trust advisors who have skin in the game."
     },
     {
      "lang": "zh",
-     "t": "别只怪他，一个巴掌拍不响。"
+     "t": "我更信那些自己也下了注的顾问。"
     }
    ],
    "opt": true
@@ -249,61 +249,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "仓库收发货",
-   "dur": 64.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612101933",
+   "sub": "和主管沟通",
+   "dur": 65.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：仓库收发货。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：和主管沟通。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "你预约几点？"
+     "t": "你有空吗？"
     },
     {
      "lang": "en",
-     "t": "What time is your appointment?"
+     "t": "Do you have a minute?"
     },
     {
      "lang": "en",
-     "t": "What time is your appointment?"
+     "t": "Do you have a minute?"
     },
     {
      "lang": "zh",
-     "t": "能看下提单吗？"
+     "t": "下周五我能请假吗？"
     },
     {
      "lang": "en",
-     "t": "Can I see the bill of lading?"
+     "t": "Can I take next Friday off?"
     },
     {
      "lang": "en",
-     "t": "Can I see the bill of lading?"
+     "t": "Can I take next Friday off?"
     },
     {
      "lang": "zh",
-     "t": "请倒进 6 号门。"
+     "t": "我今天需要早走一小时。"
     },
     {
      "lang": "en",
-     "t": "Back into door six, please."
+     "t": "I need to leave an hour early today."
     },
     {
      "lang": "en",
-     "t": "Back into door six, please."
+     "t": "I need to leave an hour early today."
     },
     {
      "lang": "zh",
-     "t": "你有几托？"
+     "t": "这周有加班吗？"
     },
     {
      "lang": "en",
-     "t": "How many pallets do you have?"
+     "t": "Is there any overtime this week?"
     },
     {
      "lang": "en",
-     "t": "How many pallets do you have?"
+     "t": "Is there any overtime this week?"
     },
     {
      "lang": "zh",
@@ -315,13 +315,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "开 USPS 邮件预告，防信被偷",
-   "dur": 22.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612101933",
+   "sub": "返现卡按消费类别选",
+   "dur": 25.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：开 USPS 邮件预告，防信被偷。每天先知道会来哪些信。做法：在 informeddelivery.usps.com 免费注册；每天会收到邮件，显示今天要送来的信封正面照片；该到的信没到（银行卡、支票、税表），马上查。"
+     "t": "今日一招：返现卡按消费类别选。日常花销多拿 2–5% 回来。做法：先看自己钱都花在哪：超市、加油、外卖、网购；选一张全场 2% 的卡打底，再加一张在最大开销类别上返现高的卡；有季度轮换类别的卡，记得每季度在 App 里点「激活」。"
     }
    ],
    "opt": true
@@ -329,13 +329,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1901 · 1949 · 1984",
-   "dur": 25.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612101933",
+   "sub": "1886 · 1927 · 2022",
+   "dur": 27.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1901年，根据瑞典化学家阿尔弗雷德·诺贝尔遗嘱，在其逝世五周年纪念日设立第一届诺贝尔奖。1949年，蒋中正与蒋经国从四川成都搭机飞往台湾，至此中华民国政府迁台。1984年，联合国大会通过《禁止酷刑公约》。"
+     "t": "历史上的今天。1886年，阿森纳足球俱乐部的前身戴尔广场队在英国伦敦道格斯岛进行第一场比赛。1927年，中国共产党发动国民革命军左派成员和工人组织在广州市发起暴动，其后以失败告终。2022年，将军澳－蓝田隧道及将军澳跨湾连接路正式通车。"
     }
    ],
    "opt": true
@@ -343,21 +343,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "浣溪沙·游蕲水清泉寺",
-   "dur": 47.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612101933",
+   "sub": "西江月·世事一场大梦",
+   "dur": 52.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：浣溪沙·游蕲水清泉寺。写于1082年，他45岁，在蕲水（今湖北浠水）清泉寺。"
+     "t": "读一首苏轼：西江月·世事一场大梦。写于1080年，他43岁，在黄州。"
     },
     {
      "lang": "zh",
-     "t": "山下兰芽短浸溪，松间沙路净无泥，萧萧暮雨子规啼。谁道人生无再少？门前流水尚能西！休将白发唱黄鸡。"
+     "t": "世事一场大梦，人生几度秋凉？夜来风叶已鸣廊，看取眉头鬓上。酒贱常愁客少，月明多被云妨。中秋谁与共孤光，把盏凄然北望。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：山脚下兰草的嫩芽短短的，浸泡在溪水里；松林间的沙路洁净，没有一点泥泞；傍晚细雨萧萧，杜鹃在啼叫。谁说人生不能再回到少年？门前的溪水还能向西流呢！不要在白发之年，像白居易那样唱着“黄鸡催晓”感叹衰老。"
+     "t": "白话意思是：世上的事就像一场大梦，人生能经历几回秋天的凉意？夜里风吹落叶，在回廊上沙沙作响；看看我的眉头和鬓角，已经添了愁容和白发。酒虽便宜，却常愁没有客人同饮；月亮虽明，却总被云遮住。这中秋之夜，谁和我一起欣赏这孤零零的月光？我只能端着酒杯，凄凉地向北远望。"
     }
    ],
    "opt": true
@@ -367,7 +367,7 @@
    "title": "👋 结束",
    "sub": "开车注意安全",
    "dur": 5.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612101933",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612111925",
    "text": [
     {
      "lang": "zh",
