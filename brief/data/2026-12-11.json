@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-11T08:14:57Z",
+ "generated": "2026-12-12T07:08:38Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,34 +9,34 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "英伟达将黄仁勋年薪降至1美元并警示潜在罚款",
-     "d": "英伟达因创始人黄仁勋涉外情丑闻，已将其基本薪酬从150万美元削减至1美元，并取消2028年前的奖金与新股奖励；公司同时警告可能因违反美国对华出口限制而面临巨额罚款。此举凸显AI芯片行业的合规风险，对公司治理与市场信心产生影响。",
+     "t": "黄仁勋承认安全失误 并道歉",
+     "d": "Nvidia CEO 黄仁勋在美议会质询时承认与疑似中国间谍的情人保持关系，导致其手机电脑在对方面前暴露，并对自己的安全清晰度不确定表示歉意。此事加剧了对美国关键AI芯片可能流向中国的担忧，涉及国家安全与出口管制。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "新加坡樟宜机场泄露170万乘客数据",
-     "d": "樟宜机场的云端支持系统被黑客入侵，导致约170万乘客的航班预订及护照信息被盗，虽未涉及信用卡或关键系统。此事件突显航空业对网络安全的脆弱性，可能引发全球旅客对数据保护的担忧。",
+     "t": "黄仁勋承诺改革芯片海外销售模式",
+     "d": "在美国情报委员会听证会上，黄仁勋承诺Nvidia将改为向海外提供完整AI系统并保留所有权，以监控芯片使用，回应芯片走私中国的指控。此举旨在防止技术外流，缓解美国对国家安全的担忧。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "ChatGPT识别用户中风并建议急救",
-     "d": "在一次技术支持对话中，ChatGPT注意到用户语言混乱，提示其可能患有短暂性缺血性发作并立即就医，用户随后确认为小中风并获救。此案例展示生成式AI在非医疗场景下的潜在健康监测价值，提醒业界关注AI在医疗辅助中的机会与局限。",
+     "t": "国会指Nvidia安全危机为情报灾难",
+     "d": "国会情报委员会在闭门听证中批评Nvidia安全做法，指其高端AI芯片可能被非法转移至中国，核心原因涉及黄仁勋与被指为中国间谍的前Megaspeed高管的关系。此事凸显美国在关键技术出口管制上的监管漏洞。",
      "src": [
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
       }
      ],
      "full": true
@@ -48,8 +48,8 @@
    "title": "📈 美股市场",
    "items": [
     {
-     "t": "12/10 周四 收盘：标普500 ETF（SPY）-2.93%，纳指100 ETF（QQQ）-3.23%",
-     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 26.2；43% 的股票站在 50 日均线上方。",
+     "t": "12/11 周五 收盘：标普500 ETF（SPY）+0.25%，纳指100 ETF（QQQ）+1.26%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.2；42% 的股票站在 50 日均线上方。",
      "src": [
       {
        "n": "今日股票池",
@@ -58,8 +58,8 @@
      ]
     },
     {
-     "t": "涨幅最大：SKYD +7.4%、CPRT +4.5%、AZO +2.6%；跌幅最大：CIEN -11.6%、URI -10.2%、AMAT -8.9%",
-     "d": "扫描范围约 513 只股票（标普 500 为主）。工业、信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "t": "涨幅最大：UAL +10.8%、AVGO +8.7%、COHR +7.0%；跌幅最大：DELL -8.8%、PFG -8.6%、APA -8.3%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
      "src": [
       {
        "n": "今日股票池",
@@ -94,6 +94,16 @@
      ]
     },
     {
+     "t": "12/16 周三 07:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
      "t": "12/16 周三 08:30：PPI 生产者物价（重要性：中）",
      "d": "上游通胀的先行信号，大幅超预期会放大市场对 CPI 的担忧。",
      "src": [
@@ -110,53 +120,55 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "普京在年度记者会称俄拥有远超北约的战场核武器",
-     "d": "俄罗斯总统普京在年度新闻发布会上炫耀俄方战场核武库规模远大于北约，引发全球核安全与地缘政治紧张。",
+     "t": "密尔沃基清真寺枪击被定为针对穆斯林的袭击",
+     "d": "警方称枪手针对穆斯林社区，突显美国宗教少数群体安全风险，可能影响社会紧张局势。",
      "src": [
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
       },
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
       }
      ]
     },
     {
-     "t": "英伟达CEO黄峥承诺防止芯片走私中国",
-     "d": "在美国国会听证会上，黄峥承诺重塑供应链，阻止先进AI芯片非法流向中国，表明美国对高端芯片出口的监管力度加大。",
+     "t": "Ryanair约50万乘客数据泄露",
+     "d": "爱尔兰低成本航空Ryanair确认通过第三方支付供应商Apexx的系统泄露约50万名客户的个人信息，虽未泄露支付数据，但已通知受影响用户并暂停Apexx的支付处理。此事件体现了航空业面对的日益严峻的网络安全挑战。",
      "src": [
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
       },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "乌克兰巴士遭俄袭击致20死",
+     "d": "俄军在扎波罗热袭击一辆客运巴士，导致约20人死亡、11人受伤，乌克兰总统泽连斯基称之为“疯狂、残忍”。此类针对平民的攻击加剧了国际对俄军事行动的谴责，并推动美方推动节日期间停火谈判。",
+     "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "t": "北朝鲜向海域发射弹道导弹",
-     "d": "北韩在近期首次对华访问后，向海域发射多枚弹道导弹，加剧东亚地区安全紧张并影响地区防御部署。",
-     "src": [
-      {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says"
+       "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
       },
       {
-       "n": "南华早报",
-       "u": "https://www.scmp.com/opinion/asia-opinion/article/3377188/kim-leaning-towards-deng-xiaoping-style-reforms-north-korea"
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
       }
-     ]
+     ],
+     "full": true
     }
    ]
   }
  ],
  "pick": {
-  "t": "英伟达CEO黄峥承诺防止芯片走私中国",
-  "d": "该承诺直接关联美中科技竞争与供应链安全，可能重塑AI芯片的全球市场格局，对科技股估值与政策监管产生深远影响。"
+  "t": "Nvidia将重塑芯片销售模式 应对走私问题",
+  "d": "此举直接关系到美国高端芯片的出口管制与国家安全，对全球AI供应链和市场竞争格局产生深远影响。"
  },
  "week": []
 }
