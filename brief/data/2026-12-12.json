@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T08:28:20Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Nvidia CEO将在美议会后调整芯片销售模式",
+     "d": "Nvidia首席执行官黄仁勋在美国情报委员会听证会上承诺，因芯片走私至中国的安全担忧，公司将改为向海外供应完整AI系统并保留所有权，以追踪使用情况。此举旨在防止技术泄露，涉及美国国家安全和公司合规风险。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Time 2026年度人物：Anthropic CEO Dario Amodei",
+     "d": "Time杂志将人工智能公司Anthropic创始人兼CEO Dario Amodei评为2026年度人物，称其是“AI动荡时刻的作者”。该认可凸显AI技术快速进步及其对网络安全、就业和环境等广泛关注。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "议员称Nvidia芯片泄露为情报灾难",
+     "d": "美国情报委员会在对Nvidia CEO黄仁勋进行的第三次闭门听证后称，此事件是“情报灾难”，并对其与被指为中国间谍的前同事的关系及公司对出口管制的合规提出质疑。此事加剧了对高端AI芯片出口安全的监管压力。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/11 周五 收盘：标普500 ETF（SPY）+0.25%，纳指100 ETF（QQQ）+1.26%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.2；42% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：UAL +10.8%、AVGO +8.7%、COHR +7.0%；跌幅最大：DELL -8.8%、PFG -8.6%、APA -8.3%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/14 周一的重要财报：ORCL（盘后）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：CPI 通胀数据（12/11 周五）",
+     "d": "Core CPI 实际 0.2%（预期 0.2%，前值 0.3%）；Core CPI 实际 2.9%（预期 2.9%，前值 2.6%）。高于预期 → 降息预期后移、长债收益率上行，通常利空成长科技、小盘股和地产，利好美元；低于预期则相反，科技和小盘往往领涨。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/16 周三 07:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/16 周三 08:30：PPI 生产者物价（重要性：中）",
+     "d": "上游通胀的先行信号，大幅超预期会放大市场对 CPI 的担忧。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/17 周四 08:30：零售销售（重要性：中）",
+     "d": "消费占美国 GDP 约七成。数据强 → 利好零售、可选消费；过强也会推高利率预期。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "美参议院通过临时拨款法避免政府关门",
+     "d": "在年底前通过短期预算，防止美国政府停摆，维持市场运作，缓解政治不确定性。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "乌克兰巴士袭击致20人死亡，泽连斯基呼吁停火",
+     "d": "俄罗斯在扎波罗热市袭击一辆客运巴士，造成至少20人死亡、11人受伤，泽连斯基称其为“疯狂、野蛮”。随后乌克兰表示支持美国总统特朗普提出的圣诞和新年期间的临时停火方案。此事件加剧地区冲突紧张，并影响国际对停火呼声的关注。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "中国将在G20峰会推动多极化与自身主导地位",
+     "d": "即将于迈阿密召开的G20峰会期间，中国国家主席习近平将倡导多极世界秩序，并争取在全球治理中提升发展中国家话语权，同时保持中国的主导地位。此举反映出中国在经济与政治层面双重提升影响力的战略意图。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-asia-5133-rdf"
+      },
+      {
+       "n": "南华早报",
+       "u": "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "Nvidia CEO称将重塑芯片销售模式因走私担忧",
+  "d": "该事件直接关联美国高端芯片供应链与国家安全，可能重塑全球半导体市场格局，值得投资者重点关注。"
+ },
+ "week": []
+}
