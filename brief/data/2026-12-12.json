@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-12T08:28:20Z",
+ "generated": "2026-12-13T05:40:42Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,34 +9,34 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "Nvidia CEO将在美议会后调整芯片销售模式",
-     "d": "Nvidia首席执行官黄仁勋在美国情报委员会听证会上承诺，因芯片走私至中国的安全担忧，公司将改为向海外供应完整AI系统并保留所有权，以追踪使用情况。此举旨在防止技术泄露，涉及美国国家安全和公司合规风险。",
-     "src": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "Time 2026年度人物：Anthropic CEO Dario Amodei",
-     "d": "Time杂志将人工智能公司Anthropic创始人兼CEO Dario Amodei评为2026年度人物，称其是“AI动荡时刻的作者”。该认可凸显AI技术快速进步及其对网络安全、就业和环境等广泛关注。",
-     "src": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "议员称Nvidia芯片泄露为情报灾难",
-     "d": "美国情报委员会在对Nvidia CEO黄仁勋进行的第三次闭门听证后称，此事件是“情报灾难”，并对其与被指为中国间谍的前同事的关系及公司对出口管制的合规提出质疑。此事加剧了对高端AI芯片出口安全的监管压力。",
+     "t": "黑客攻击州政府服务，AI曝露系统漏洞",
+     "d": "黑客利用AI发现的数字弱点，针对美国州政府的失业保险、工资系统等公共服务进行攻击。此事凸显关键公共基础设施在AI时代面临更大网络安全风险。",
      "src": [
       {
        "n": "NPR",
-       "u": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+       "u": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英伟达CEO黄仁勋未确认安全许可引关注",
+     "d": "英伟达创始人黄仁勋在美国国会听证会上承认对自身安全许可不清楚，且曾在情人面前使用手机电脑，暗示可能泄露关键芯片技术。此事加剧对高科技企业国安审查与供应链安全的担忧。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "“伦理黑客”曝光多国护照系统漏洞",
+     "d": "安全研究员Eaton Zveare获取了约83万份护照图像，涉及斯里兰卡、加纳等国的移民系统，并披露了包括签证批准按钮在内的漏洞。此事件显示即使不依赖AI，传统技术亦能暴露关键政府系统的脆弱性。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
@@ -130,55 +130,70 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "美参议院通过临时拨款法避免政府关门",
-     "d": "在年底前通过短期预算，防止美国政府停摆，维持市场运作，缓解政治不确定性。",
+     "t": "塞尔维亚炸药厂爆炸致至少11死亡",
+     "d": "2026年12月12日凌晨，塞尔维亚Baric的Prva Iskra炸药厂发生多次强烈爆炸，造成至少11人死亡、1700余人受伤，激发对可能的破坏或恐怖行为的调查。该事故对欧洲防务供应链及地区安全形势产生冲击。",
      "src": [
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
       },
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
       }
-     ]
+     ],
+     "full": true
     },
     {
-     "t": "乌克兰巴士袭击致20人死亡，泽连斯基呼吁停火",
-     "d": "俄罗斯在扎波罗热市袭击一辆客运巴士，造成至少20人死亡、11人受伤，泽连斯基称其为“疯狂、野蛮”。随后乌克兰表示支持美国总统特朗普提出的圣诞和新年期间的临时停火方案。此事件加剧地区冲突紧张，并影响国际对停火呼声的关注。",
+     "t": "加泰罗尼亚分离主义领袖普伊格德蒙归国",
+     "d": "流亡近十年的加泰罗尼亚前总统普伊格德蒙于本周在布鲁塞尔飞返巴塞罗那，因西班牙法院撤销逮捕令，引发支持者欢呼。其回归可能重新点燃地区独立情绪，影响西班牙国内政治格局。",
      "src": [
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
       },
       {
        "n": "半岛电视台",
-       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "中国将在G20峰会推动多极化与自身主导地位",
-     "d": "即将于迈阿密召开的G20峰会期间，中国国家主席习近平将倡导多极世界秩序，并争取在全球治理中提升发展中国家话语权，同时保持中国的主导地位。此举反映出中国在经济与政治层面双重提升影响力的战略意图。",
+     "t": "印加两国高层会晤 修复加印关系",
+     "d": "在加拿大总理卡尼和印度总理莫迪的推动下，两国在2026年重启经贸谈判，计划2025年底前达成经济伙伴协议，目标2030年双边贸易翻倍至700亿美元。此举对加拿大多元化贸易及印度能源与技术合作具有重要意义。",
      "src": [
       {
-       "n": "德国之声",
-       "u": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-asia-5133-rdf"
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "n": "南华早报",
-       "u": "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20"
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
       }
      ],
      "full": true
+    },
+    {
+     "t": "比利时政府因预算争议崩溃",
+     "d": "比利时首相德·韦弗辞职，执政联盟在预算谈判破裂后倒台，可能冲击欧元区财政稳定。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
     }
    ]
   }
  ],
  "pick": {
-  "t": "Nvidia CEO称将重塑芯片销售模式因走私担忧",
-  "d": "该事件直接关联美国高端芯片供应链与国家安全，可能重塑全球半导体市场格局，值得投资者重点关注。"
+  "t": "加拿大与印度重启贸易谈判",
+  "d": "两国在高层互访中突破多年僵局，削减关税的协议将影响全球供应链和新兴市场资金流向，对科技与原材料行业尤为关键。"
  },
  "week": []
 }
