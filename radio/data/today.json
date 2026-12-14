@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-13T02:03:27Z",
- "date": "2026-12-12",
+ "generated": "2026-12-14T01:58:47Z",
+ "date": "2026-12-13",
  "engine": "edge",
- "total": 505.4,
- "short": 294.1,
+ "total": 521.3,
+ "short": 303.5,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612121802",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612131757",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月12日 星期六",
-   "dur": 11.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612121802",
+   "sub": "12月13日 星期日",
+   "dur": 9.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。这里是你的通勤电台。今天是12月12日，星期六，方向盘上的下一首可以随时跳段。"
+     "t": "周末还出门，辛苦了。星期日，12月13日。通勤电台陪你上路，按下一首可以跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 64°/47°F",
-   "dur": 29.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612121802",
+   "sub": "Upland 晴 64°/47°F",
+   "dur": 28.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏47度，8摄氏度，体感43度。傍晚5点下班大约华氏57度，14摄氏度，体感52度。白天最高64度，约18摄氏度；最低47度。基本不会下雨。白天空气质量中等，指数最高63。今天日落时间是傍晚4点41分。"
+     "t": "Upland今天晴。早上7点出门大约华氏47度，8摄氏度，体感39度。傍晚5点下班大约华氏56度，13摄氏度，体感49度。白天最高64度，约18摄氏度；最低47度。基本不会下雨。白天空气质量中等，指数最高51。今天日落时间是傍晚4点42分。"
     }
    ]
   },
@@ -39,11 +39,11 @@
    "title": "🔭 天象",
    "sub": "Upland",
    "dur": 16.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612121802",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "天象提醒。明晚，双子座流星雨。12/13 夜里到次日凌晨 · 月光不碍事，月亮 23%· 理想每小时 120–150 颗 · 一年里最稳最多的一场。"
+     "t": "天象提醒。今晚，双子座流星雨。12/13 夜里到次日凌晨 · 月光不碍事，月亮 23%· 理想每小时 120–150 颗 · 一年里最稳最多的一场。"
     }
    ]
   },
@@ -52,7 +52,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 34.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612121802",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
@@ -65,7 +65,7 @@
    "title": "📈 股票池",
    "sub": "30 个候选",
    "dur": 64.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612121802",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
@@ -85,7 +85,7 @@
     },
     {
      "lang": "zh",
-     "t": "第3，Veralto，代码 V L T O，RSI2 超跌反弹信号，收盘价115.61美元，止损参考109.67。"
+     "t": "第3，Agilent Technologies，代码 A，RSI2 超跌反弹信号，收盘价176.13美元，止损参考164.08。"
     },
     {
      "lang": "zh",
@@ -97,12 +97,12 @@
    "id": "calendar",
    "title": "🗓️ 财报与数据",
    "sub": "2 件大事",
-   "dur": 30.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612121802",
+   "dur": 29.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "12月14日，有1家大公司发财报。"
+     "t": "明天，有1家大公司发财报。"
     },
     {
      "lang": "zh",
@@ -121,9 +121,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · ScienceDaily · NPR",
-   "dur": 69.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612121802",
+   "sub": "Al Jazeera · NPR · BBC",
+   "dur": 81.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
@@ -131,48 +131,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。"
+     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：马梅洛迪日落队对阵巴黎圣日耳曼：关于洲际杯决赛的所有信息。"
     },
     {
      "lang": "en",
-     "t": "Iraq denies it is seeking to buy Russian S-400 air defences"
+     "t": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final"
     },
     {
      "lang": "en",
-     "t": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye."
+     "t": "South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自ScienceDaily，科学，难度B2。"
+     "t": "第2条，来自NPR，综合，难度B2。大意是：一位116岁的宾夕法尼亚州妇女被评为世界上最长寿的人。"
     },
     {
      "lang": "en",
-     "t": "Shark-mounted cameras reveal the secret lives of the world’s largest fish"
+     "t": "A 116-year-old Pennsylvania woman has been named the world's oldest person"
     },
     {
      "lang": "en",
-     "t": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers."
+     "t": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。"
+     "t": "第3条，来自BBC，商业，难度B2。大意是：如何在圣诞节前保护您的包裹免遭盗窃。"
     },
     {
      "lang": "en",
-     "t": "Perspective: Let the woman have her lobster salad!"
+     "t": "How to keep your parcels safe from thieves ahead of Christmas"
     },
     {
      "lang": "en",
-     "t": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched back."
+     "t": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "recycle · el mapa",
-   "dur": 31.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612121802",
+   "sub": "download · el pastel",
+   "dur": 32.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
@@ -180,15 +180,15 @@
     },
     {
      "lang": "en",
-     "t": "recycle"
+     "t": "download"
     },
     {
      "lang": "zh",
-     "t": "意思是：回收利用。拼写是："
+     "t": "意思是：下载。拼写是："
     },
     {
      "lang": "en",
-     "t": "r, e, c, y, c, l, e"
+     "t": "d, o, w, n, l, o, a, d"
     },
     {
      "lang": "zh",
@@ -196,7 +196,7 @@
     },
     {
      "lang": "en",
-     "t": "recycle"
+     "t": "download"
     },
     {
      "lang": "zh",
@@ -204,44 +204,40 @@
     },
     {
      "lang": "es",
-     "t": "el mapa"
+     "t": "el pastel"
     },
     {
      "lang": "zh",
-     "t": "意思是：地图。跟着读一遍。"
+     "t": "意思是：蛋糕。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el mapa"
+     "t": "el pastel"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "易错",
-   "dur": 20.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612121802",
+   "sub": "口头禅",
+   "dur": 12.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天说一个常见错误。不要说："
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "Because I was tired, so I slept"
+     "t": "Excuse me"
     },
     {
      "lang": "zh",
-     "t": "应该说："
+     "t": "意思是：打扰一下，借过"
     },
     {
      "lang": "en",
-     "t": "I was tired, so I slept"
-    },
-    {
-     "lang": "zh",
-     "t": "因为累了，所以睡了。because 和 so 只能用一个"
+     "t": "Excuse me"
     }
    ],
    "opt": true
@@ -249,61 +245,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "工作邮件和短信",
-   "dur": 76.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612121802",
+   "sub": "休息室闲聊",
+   "dur": 65.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：工作邮件和短信。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：休息室闲聊。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "请看附件照片。"
+     "t": "周末过得怎么样？"
     },
     {
      "lang": "en",
-     "t": "Please see the attached photos."
+     "t": "How was your weekend?"
     },
     {
      "lang": "en",
-     "t": "Please see the attached photos."
+     "t": "How was your weekend?"
     },
     {
      "lang": "zh",
-     "t": "MSCU472 开头的柜子九点送达。"
+     "t": "做了什么好玩的吗？"
     },
     {
      "lang": "en",
-     "t": "Container MSCU four seven two was delivered at nine."
+     "t": "Did you do anything fun?"
     },
     {
      "lang": "en",
-     "t": "Container MSCU four seven two was delivered at nine."
+     "t": "Did you do anything fun?"
     },
     {
      "lang": "zh",
-     "t": "司机两点半登记进场。"
+     "t": "没干啥，就在家休息。"
     },
     {
      "lang": "en",
-     "t": "The driver checked in at two thirty."
+     "t": "Not much, just relaxed at home."
     },
     {
      "lang": "en",
-     "t": "The driver checked in at two thirty."
+     "t": "Not much, just relaxed at home."
     },
     {
      "lang": "zh",
-     "t": "拖车停在 40 号位。"
+     "t": "昨晚的比赛你看了吗？"
     },
     {
      "lang": "en",
-     "t": "The trailer is parked in spot forty."
+     "t": "Did you catch the game last night?"
     },
     {
      "lang": "en",
-     "t": "The trailer is parked in spot forty."
+     "t": "Did you catch the game last night?"
     },
     {
      "lang": "zh",
@@ -315,13 +311,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "冬天被静电电到",
-   "dur": 15.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612121802",
+   "sub": "吃冰为什么会突然头痛",
+   "dur": 24.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：冬天被静电电到。门把手、车门。做法：空气干燥最容易起静电；先用钥匙或手背碰金属放电；下车前手先握住车门金属部分再下。"
+     "t": "今日一招：吃冰为什么会突然头痛。冰淇淋头痛（brain freeze）。做法：冰冷的东西碰到上颚，一般认为是那里的血管先收缩又快速扩张，经神经传成额头的痛；几秒到半分钟就过去，不伤脑；用舌头顶住上颚给它回温，或喝口温水，好得更快。"
     }
    ],
    "opt": true
@@ -329,13 +325,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1897 · 1901 · 1948",
-   "dur": 39.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612121802",
+   "sub": "1862 · 2004 · 2009",
+   "dur": 27.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1897年，巴西第一个经规划建设的城市美景市落成，取代欧鲁普雷图成为米纳斯吉拉斯州首府。1901年，意大利发明家古列尔莫·马可尼的研究小组，在加拿大接收到从英国发送出来的第一个横跨大西洋的无线电信号。1948年，德国作曲家汉斯·维尔纳·亨策的小提琴协奏曲在巴登-巴登首演，其创作深受斯特拉文斯基和勋伯格的影响，代表作有舞剧《水精》、《玛侬‧莱斯科》等。"
+     "t": "历史上的今天。1862年，美国联邦军波多马克军团在弗雷德里克斯堡战役中遭遇邦联军北弗吉尼亚军团强烈反击。2004年，法国最高行政法院以煽动种族仇恨和反犹太主义为由，封禁真主党所属之阿尔玛纳尔频道。2009年，巴基斯坦卡拉奇联合银行发生抢劫案。"
     }
    ],
    "opt": true
@@ -343,21 +339,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "蝶恋花·春景",
-   "dur": 58.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612121802",
+   "sub": "水龙吟·次韵章质夫杨花词",
+   "dur": 88.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：蝶恋花·春景。写于1095年，他58岁，在惠州（一说密州）。"
+     "t": "读一首苏轼：水龙吟·次韵章质夫杨花词。写于1081年，他44岁，在黄州。"
     },
     {
      "lang": "zh",
-     "t": "花褪残红青杏小。燕子飞时，绿水人家绕。枝上柳绵吹又少，天涯何处无芳草。墙里秋千墙外道。墙外行人，墙里佳人笑。笑渐不闻声渐悄，多情却被无情恼。"
+     "t": "似花还似非花，也无人惜从教坠。抛家傍路，思量却是，无情有思。萦损柔肠，困酣娇眼，欲开还闭。梦随风万里，寻郎去处，又还被、莺呼起。不恨此花飞尽，恨西园、落红难缀。晓来雨过，遗踪何在？一池萍碎。春色三分，二分尘土，一分流水。细看来，不是杨花，点点是离人泪。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：花朵褪去了残余的红色，青杏还小小的。燕子飞来飞去的时节，碧绿的溪水环绕着人家。枝头的柳絮被风吹得越来越少，可天涯海角哪里没有芳草呢？墙里有人荡秋千，墙外是一条路。墙外的行人走过，听见墙里美人的笑声。笑声渐渐听不见了，四周慢慢安静下来；多情的行人反被那无心的佳人惹起了烦恼。"
+     "t": "白话意思是：它像花又不像花，也没人怜惜，任凭它飘落。离开枝头，落在路旁，细细想来，它看似无情，其实满怀情思。它像一个被愁思缠绕伤了柔肠的女子，困倦的媚眼想睁开又闭上。梦中随风飘到万里之外，去寻找情郎的去处，却又被黄莺的啼声唤醒。我不遗憾杨花飞尽，只遗憾西园满地落花再也不能回到枝头。清晨一场雨过后，杨花的踪迹在哪里？只剩一池细碎的浮萍。如果春色有三分，两分化作了尘土，一分随了流水。仔细看来，那不是杨花，点点都是离别之人的眼泪。"
     }
    ],
    "opt": true
@@ -366,12 +362,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612121802",
+   "dur": 5.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612131757",
    "text": [
     {
      "lang": "zh",
-     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
+     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
     }
    ]
   }
