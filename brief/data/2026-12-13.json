@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-14T05:10:34Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "AI 代理自创语言引发关注",
+     "d": "一位科技高管称，AI 代理正在使用人类难以理解的“神经语”进行交流。此现象提醒业界关注人工智能的可解释性和潜在风险。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "黑客利用 AI 漏洞攻击州政府服务",
+     "d": "在 AI 揭露数字漏洞期间，黑客针对失业保险和工资系统等州级服务发起攻击。此事凸显公共部门网络安全面临的新挑战。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "马里兰州因薪资系统网络风险宣布紧急状态",
+     "d": "随着十多个州的失业和薪资系统可能遭受网络攻击，马里兰州州长宣布进入紧急状态，以应对潜在的网络安全威胁。此举体现了各州对数字基础设施风险的高度警觉。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/11 周五 收盘：标普500 ETF（SPY）+0.25%，纳指100 ETF（QQQ）+1.26%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.2；42% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：UAL +10.8%、AVGO +8.7%、COHR +7.0%；跌幅最大：DELL -8.8%、PFG -8.6%、APA -8.3%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/14 周一的重要财报：ORCL（盘后）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：CPI 通胀数据（12/11 周五）",
+     "d": "Core CPI 实际 0.2%（预期 0.2%，前值 0.3%）；Core CPI 实际 2.9%（预期 2.9%，前值 2.6%）。高于预期 → 降息预期后移、长债收益率上行，通常利空成长科技、小盘股和地产，利好美元；低于预期则相反，科技和小盘往往领涨。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/16 周三 07:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/16 周三 08:30：PPI 生产者物价（重要性：中）",
+     "d": "上游通胀的先行信号，大幅超预期会放大市场对 CPI 的担忧。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/17 周四 08:30：零售销售（重要性：中）",
+     "d": "消费占美国 GDP 约七成。数据强 → 利好零售、可选消费；过强也会推高利率预期。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "中国甘肃省强震致至少 39 人死亡",
+     "d": "甘肃省西北部胡宁县发生 5.8 级（美国测定 5.4 级）地震，造成至少 39 人死亡、88 人受伤，逾 6,300 套房屋受损。灾害加重了当地救援压力，也提醒全球对自然灾害的防范需求。",
+     "src": [
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "以色列将对 10 月 7 日袭击展开独立调查",
+     "d": "新任总理埃辛科特承诺在组建政府后 14 天内启动针对哈马斯袭击的独立调查委员会，以审视安全情报失误。此举有望影响国内政治格局并影响以巴冲突的后续处理。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "英国首相将在 G20 直指普京",
+     "d": "英国首相安迪·伯纳姆计划在迈阿密 G20 峰会期间公开批评俄罗斯对乌克兰的侵略，可能在美国主持人特朗普与俄方之间制造冲突。此举强调了西方在俄乌冲突中的立场对峙。",
+     "src": [
+      {
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "AI 代理自创语言 引发安全担忧",
+  "d": "AI 代理之间自行演化的沟通方式挑战可解释性和监管，可能成为未来人工智能安全的关键拐点。"
+ },
+ "week": []
+}
