@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-15T07:44:17Z",
- "date": "2026-12-14",
+ "generated": "2026-12-15T08:56:10Z",
+ "date": "2026-12-15",
  "engine": "edge",
- "total": 481.2,
- "short": 296.6,
+ "total": 448.1,
+ "short": 277.2,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612142342",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612150055",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月14日 星期一",
-   "dur": 9.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612142342",
+   "sub": "12月15日 星期二",
+   "dur": 9.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "新的一周开始了，加油！星期一，12月14日。通勤电台陪你上路，按下一首可以跳段。"
+     "t": "今天是12月15日，星期二。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 72°/45°F",
-   "dur": 32.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612142342",
+   "sub": "Upland 阴天 72°/49°F",
+   "dur": 29.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏51度，11摄氏度，体感42度。傍晚5点下班大约华氏64度，18摄氏度，体感56度。白天最高72度，约22摄氏度；最低45度。基本不会下雨。白天空气质量良好，指数最高43。今天日落时间是傍晚4点42分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天阴天。早上7点出门大约华氏49度，10摄氏度，体感43度。傍晚5点下班大约华氏63度，17摄氏度，体感56度。白天最高72度，约22摄氏度；最低49度。基本不会下雨。白天空气质量良好，指数最高35。今天日落时间是傍晚4点42分。"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 34.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612142342",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +52,7 @@
    "title": "📈 股票池",
    "sub": "30 个候选",
    "dur": 64.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612142342",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
@@ -83,21 +83,13 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "2 件大事",
-   "dur": 28.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612142342",
+   "sub": "1 件大事",
+   "dur": 13.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
      "t": "今天，有1家大公司发财报。"
-    },
-    {
-     "lang": "zh",
-     "t": "Oracle，代码 O R C L，盘后发财报。期权定价波动正负12.8%。标签：大波动、利好出尽型。"
-    },
-    {
-     "lang": "zh",
-     "t": "明天，有1家大公司发财报。"
     },
     {
      "lang": "zh",
@@ -109,8 +101,8 @@
    "id": "news",
    "title": "📰 英文新闻",
    "sub": "BBC · NPR · Al Jazeera",
-   "dur": 89.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612142342",
+   "dur": 90.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
@@ -118,7 +110,7 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，国际，难度B2。大意是：中国地震造成61人死亡，救援人员在严寒天气中搜寻幸存者。"
+     "t": "第1条，来自BBC，国际，难度B2。大意是：中国地震已造成61人死亡，救援人员在严寒天气中搜寻幸存者。"
     },
     {
      "lang": "en",
@@ -130,7 +122,7 @@
     },
     {
      "lang": "zh",
-     "t": "第2条，来自NPR，综合，难度B2。大意是：宇宙射线中子传感器听起来像是科幻小说里的东西。它们是真实存在的，并且对人类大有裨益。"
+     "t": "第2条，来自NPR，综合，难度B2。大意是：宇宙射线中子传感器听起来像是科幻小说里的东西。它们是真实存在的，对人类来说是一大福音。"
     },
     {
      "lang": "en",
@@ -157,9 +149,9 @@
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "station · el plato",
-   "dur": 31.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612142342",
+   "sub": "device · el hotel",
+   "dur": 30.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
@@ -167,15 +159,15 @@
     },
     {
      "lang": "en",
-     "t": "station"
+     "t": "device"
     },
     {
      "lang": "zh",
-     "t": "意思是：车站。拼写是："
+     "t": "意思是：设备。拼写是："
     },
     {
      "lang": "en",
-     "t": "s, t, a, t, i, o, n"
+     "t": "d, e, v, i, c, e"
     },
     {
      "lang": "zh",
@@ -183,7 +175,7 @@
     },
     {
      "lang": "en",
-     "t": "station"
+     "t": "device"
     },
     {
      "lang": "zh",
@@ -191,48 +183,40 @@
     },
     {
      "lang": "es",
-     "t": "el plato"
+     "t": "el hotel"
     },
     {
      "lang": "zh",
-     "t": "意思是：盘子。跟着读一遍。"
+     "t": "意思是：酒店。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el plato"
+     "t": "el hotel"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "习语",
-   "dur": 23.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612142342",
+   "sub": "口头禅",
+   "dur": 12.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一个地道习语。"
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "beat around the bush"
+     "t": "Anyway"
     },
     {
      "lang": "zh",
-     "t": "意思是：拐弯抹角。说话绕圈子，不说重点。"
-    },
-    {
-     "lang": "zh",
-     "t": "例句："
+     "t": "意思是：总之；不管怎样"
     },
     {
      "lang": "en",
-     "t": "Stop beating around the bush and tell me the truth."
-    },
-    {
-     "lang": "zh",
-     "t": "别拐弯抹角了，跟我说实话。"
+     "t": "Anyway"
     }
    ],
    "opt": true
@@ -240,61 +224,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "给调度打电话",
-   "dur": 69.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612142342",
+   "sub": "对讲机用语",
+   "dur": 62.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：给调度打电话。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：对讲机用语。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "柜子还不能提。"
+     "t": "再说一遍？"
     },
     {
      "lang": "en",
-     "t": "The container isn't ready for pickup yet."
+     "t": "Say again?"
     },
     {
      "lang": "en",
-     "t": "The container isn't ready for pickup yet."
+     "t": "Say again?"
     },
     {
      "lang": "zh",
-     "t": "能派另一个司机来吗？"
+     "t": "你声音断断续续的。"
     },
     {
      "lang": "en",
-     "t": "Can you send another driver?"
+     "t": "You're breaking up."
     },
     {
      "lang": "en",
-     "t": "Can you send another driver?"
+     "t": "You're breaking up."
     },
     {
      "lang": "zh",
-     "t": "这票货今天还走吗？"
+     "t": "听得很清楚。"
     },
     {
      "lang": "en",
-     "t": "Is this load still on for today?"
+     "t": "Loud and clear."
     },
     {
      "lang": "en",
-     "t": "Is this load still on for today?"
+     "t": "Loud and clear."
     },
     {
      "lang": "zh",
-     "t": "我需要这票货的提货号。"
+     "t": "Mark，我是 Steve，收到吗？"
     },
     {
      "lang": "en",
-     "t": "I need the pickup number for this load."
+     "t": "Mark, this is Steve. Do you copy?"
     },
     {
      "lang": "en",
-     "t": "I need the pickup number for this load."
+     "t": "Mark, this is Steve. Do you copy?"
     },
     {
      "lang": "zh",
@@ -306,13 +290,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "铁锅不生锈",
-   "dur": 15.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612142342",
+   "sub": "车窗起雾马上除",
+   "dur": 15.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：铁锅不生锈。铁锅洗完不长红锈。做法：洗完马上放回火上，把水分烧干；关火，倒几滴油，用厨房纸抹薄薄一层；放凉了再收起来。"
+     "t": "今日一招：车窗起雾马上除。早上、下雨天看不清路。做法：打开前挡风除雾档，同时开 A/C；关掉内循环，用外循环；后窗按后除雾按钮。"
     }
    ],
    "opt": true
@@ -320,13 +304,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1896 · 1913 · 1962",
-   "dur": 23.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612142342",
+   "sub": "1906 · 1944 · 2014",
+   "dur": 26.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1896年，苏格兰格拉斯哥地铁正式启用，成为世界上第三个启用的地铁系统。1913年，金刚级第四艘也是最后一艘日本战斗巡洋舰榛名号战舰下水，之后参与了两次世界大战的服役。1962年，水手2号抵达金星。"
+     "t": "历史上的今天。1906年，大北方、皮卡迪利及布朗普顿铁路正式通车，这是一条全长14.17公里、连接伦敦哈默史密斯与芬斯伯里公园的深层地下铁路。1944年，美国建立五星上将军衔。2014年，中国大陆长达18年的冤案呼格吉勒图案被平反。"
     }
    ],
    "opt": true
@@ -334,21 +318,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "望江南·超然台作",
-   "dur": 52.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612142342",
+   "sub": "南乡子·送述古",
+   "dur": 53.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：望江南·超然台作。写于1076年，他39岁，在密州超然台。"
+     "t": "读一首苏轼：南乡子·送述古。写于1074年，他37岁，在杭州（送别至临平）。"
     },
     {
      "lang": "zh",
-     "t": "春未老，风细柳斜斜。试上超然台上看，半壕春水一城花。烟雨暗千家。寒食后，酒醒却咨嗟。休对故人思故国，且将新火试新茶。诗酒趁年华。"
+     "t": "回首乱山横，不见居人只见城。谁似临平山上塔，亭亭，迎客西来送客行。归路晚风清，一枕初寒梦不成。今夜残灯斜照处，荧荧，秋雨晴时泪不晴。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：春天还没有过去，微风轻拂，柳枝斜斜地飘动。登上超然台眺望，半满的护城河里荡着春水，满城都是鲜花，蒙蒙烟雨笼罩着千家万户。寒食节过后，酒醒了，反倒叹起气来。不要在老朋友面前思念故乡了，姑且用新点的火来煮新茶，趁着大好年华，作诗饮酒吧。"
+     "t": "白话意思是：回头望去，只见群山纵横，看不见城里的人，只看得见城郭。谁能像临平山上的那座塔一样，高高耸立着，迎接客人西来，又目送客人离去？回去的路上晚风清凉，躺下时初秋的寒意让我难以入梦。今夜残灯斜照之处，灯光微微闪烁，秋雨已经停了，我的泪却还没有停。"
     }
    ],
    "opt": true
@@ -358,7 +342,7 @@
    "title": "👋 结束",
    "sub": "开车注意安全",
    "dur": 5.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612142342",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612150055",
    "text": [
     {
      "lang": "zh",
