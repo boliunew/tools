@@ -105,6 +105,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <input id="sName">
   <label for="sQ">🖼️ 保存质量</label>
   <select id="sQ"><option value="0.92">高（推荐）</option><option value="0.8">中（省空间）</option><option value="1">原画</option></select>
+  <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sAuto" style="width:22px;height:22px;flex:none"> 📥 拍完自动保存</label>
+  <div class="gps" id="saveHint">网页版保存在「下载」文件夹，相册的「Download」相簿里能看到</div>
   <div class="row">
     <button type="button" id="bLoc">🛰️ 重新定位</button>
     <button value="ok" style="background:var(--sage);color:#fff">✅ 完成</button>
@@ -134,7 +136,7 @@ const STYLES=[
   {k:'classic',n:'🟨 经典'},{k:'card',n:'🃏 卡片'},{k:'line',n:'➖ 简约'},{k:'poem',n:'🍃 文艺'}
 ];
 const WEEK=['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
-let S={title:'现场记录',note:'',place:'',name:'',q:'0.92',style:'classic'};
+let S={title:'现场记录',note:'',place:'',name:'',q:'0.92',style:'classic',auto:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yinshi')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('yinshi',JSON.stringify(S))}catch(e){}};
 let mode='photo',rec=null,gps=null,facing='environment',stream=null,torch=false,shots=[],cur=-1;
@@ -299,8 +301,20 @@ function compose(src,sw,sh,mirror,date){
   return new Promise(res=>cv.toBlob(b=>res(b),'image/jpeg',+S.q));
 }
 function addShot(blob,d,kind='photo',poster=null,ext='jpg'){
-  const url=URL.createObjectURL(blob);shots.unshift({blob,url,d,kind,poster:poster||url,ext});
+  const url=URL.createObjectURL(blob),s={blob,url,d,kind,poster:poster||url,ext};shots.unshift(s);
   const g=$('bGal');g.style.backgroundImage=`url(${poster||url})`;g.textContent=kind==='video'?'🎬':'';
+  autoSave(s);
+}
+/* 本地版（Termux 服务）能直接写进手机相册 DCIM/印时；网页版自动下载到「下载」文件夹 */
+let LOCAL=null;
+fetch('api/ping').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok){LOCAL=j;$('saveHint').textContent='📥 本地版：拍完直接存进相册 '+j.dir}}).catch(()=>{});
+function autoSave(s){
+  const later=t=>setTimeout(()=>toast(t),60);
+  if(LOCAL){
+    fetch('api/save?name='+encodeURIComponent(fname(s)),{method:'POST',body:s.blob})
+      .then(r=>r.ok?r.json():Promise.reject()).then(j=>{s.saved=true;later(`📥 已存入相册 · ${j.dir}`)})
+      .catch(()=>{dl(s);s.saved=true;later('⚠️ 存相册失败，已改存到「下载」')});
+  }else if(S.auto){dl(s);s.saved=true;later('📥 已保存 · 相册里的「Download」相簿可见')}
 }
 function setMode(m){
   if(rec)return;mode=m;
@@ -389,10 +403,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value});
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked});
   save();drawLive();
 };
 
