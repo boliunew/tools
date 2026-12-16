@@ -307,15 +307,35 @@ function addShot(blob,d,kind='photo',poster=null,ext='jpg'){
 }
 /* 本地版（Termux 服务）能直接写进手机相册 DCIM/印时；网页版自动下载到「下载」文件夹 */
 let LOCAL=null;
+if(window.YinshiNative)setTimeout(()=>{$('saveHint').textContent='📥 App：拍完直接存进相册 DCIM/印时 · 音量键也能拍'},0);
+window.yinshiShutter=()=>{if(!document.querySelector('dialog[open]'))$('bShot').click()};
 fetch('api/ping').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok){LOCAL=j;$('saveHint').textContent='📥 本地版：拍完直接存进相册 '+j.dir}}).catch(()=>{});
-function autoSave(s){
+/* 保存一个文件：App 里直接存相册 → 本地 Termux 服务存相册 → 网页下载 */
+function nativeSave(s){
+  return new Promise((ok,bad)=>{
+    const N=window.YinshiNative,b=s.blob,id=N.saveStart(fname(s),b.type||'');
+    if(!id)return bad(new Error('App 不能保存'));
+    const CH=786432;let i=0;
+    const next=()=>{
+      if(i>=b.size){const r=N.saveEnd(id);return r.indexOf('✅')===0?ok(r.slice(2)):bad(new Error(r))}
+      const fr=new FileReader();
+      fr.onload=()=>{const t=String(fr.result);if(!N.saveChunk(id,t.slice(t.indexOf(',')+1)))return bad(new Error('保存失败'));i+=CH;setTimeout(next,0)};
+      fr.onerror=()=>{N.saveCancel(id);bad(new Error('读取失败'))};
+      fr.readAsDataURL(b.slice(i,i+CH));
+    };next();
+  });
+}
+function saveOne(s){
   const later=t=>setTimeout(()=>toast(t),60);
-  if(LOCAL){
+  if(window.YinshiNative){
+    nativeSave(s).then(w=>{s.saved=true;later('📥 已存入相册 · DCIM/印时')}).catch(e=>later('⚠️ '+e.message));
+  }else if(LOCAL){
     fetch('api/save?name='+encodeURIComponent(fname(s)),{method:'POST',body:s.blob})
       .then(r=>r.ok?r.json():Promise.reject()).then(j=>{s.saved=true;later(`📥 已存入相册 · ${j.dir}`)})
       .catch(()=>{dl(s);s.saved=true;later('⚠️ 存相册失败，已改存到「下载」')});
-  }else if(S.auto){dl(s);s.saved=true;later('📥 已保存 · 相册里的「Download」相簿可见')}
+  }else{dl(s);s.saved=true;later('📥 已保存 · 相册里的「Download」相簿可见')}
 }
+function autoSave(s){if(S.auto!==false)saveOne(s)}
 function setMode(m){
   if(rec)return;mode=m;
   for(const b of $('modes').children)b.classList.toggle('on',b.dataset.m===m);
@@ -394,8 +414,8 @@ $('grid').onclick=e=>{const it=e.target.closest('.gi');if(!it)return;cur=+it.dat
   $('vImg').hidden=v;$('vVid').hidden=!v;if(v){$('vVid').src=s.url}else{$('vImg').src=s.url}$('dView').showModal()};
 $('dView').onclose=()=>{$('vVid').pause()};
 $('bCloseV').onclick=()=>$('dView').close();
-$('bSave').onclick=()=>{dl(shots[cur]);toast('💾 已保存')};
-$('bSaveAll').onclick=()=>{shots.forEach((s,k)=>setTimeout(()=>dl(s),k*400));toast(`💾 正在保存 ${shots.length} 个文件`)};
+$('bSave').onclick=()=>saveOne(shots[cur]);
+$('bSaveAll').onclick=()=>{shots.forEach((s,k)=>setTimeout(()=>saveOne(s),k*400));toast(`💾 正在保存 ${shots.length} 个文件`)};
 $('bDel').onclick=()=>{URL.revokeObjectURL(shots[cur].url);shots.splice(cur,1);$('dView').close();grid();resetThumb()};
 $('bShare').onclick=async()=>{
   const s=shots[cur],file=new File([s.blob],fname(s),{type:s.blob.type||'image/jpeg'});
