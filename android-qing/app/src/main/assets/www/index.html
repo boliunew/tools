@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f1e8">
+<title>晴窗</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1e8;--ink:#2b2a26;--sage:#2f4a3a;--leaf:#6d8f6a;--soft:#e6e1d2;--accent:#e0a63b;--card:#fffdf7;--muted:#7a766a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 24px)}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px}
+header{padding:calc(env(safe-area-inset-top,0px) + 18px) 4px 8px;display:flex;align-items:flex-end;gap:12px}
+header h1{font:700 30px/1 "Noto Serif SC",serif;margin:0;color:var(--sage)}
+header .sub{color:var(--muted);font-size:13px;padding-bottom:3px}
+header .sp{flex:1}
+#clock{font:700 22px/1 "Noto Serif SC",serif;color:var(--sage);text-align:right}
+#clock small{display:block;font:12px system-ui;color:var(--muted);margin-top:4px}
+.card{background:var(--card);border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 1px 0 #ddd6c2}
+.card h2{font:700 17px "Noto Serif SC",serif;margin:0 0 10px;color:var(--sage);display:flex;align-items:center;gap:8px}
+.card h2 .r{margin-left:auto;font:13px system-ui;color:var(--muted);font-weight:400}
+button{font:inherit;border:0;border-radius:14px;background:var(--soft);color:var(--ink);min-height:44px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button.main{background:var(--sage);color:#fff}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row>button{flex:1 1 auto}
+input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
+/* Ubuntu 卡片 */
+.hub{background:linear-gradient(135deg,#2f4a3a,#3f6650);color:#fff}
+.hub h2{color:#fff}.hub h2 .r{color:#cfe0c9}
+.hub .st{font-size:15px;margin:2px 0 12px;display:flex;align-items:center;gap:8px}
+.hub .st b{font-weight:600}
+.hub .dot{width:10px;height:10px;border-radius:50%;background:#c9c3b0;flex:none}
+.hub .dot.ok{background:#8fe08a;box-shadow:0 0 0 4px #8fe08a33}
+.hub .dot.busy{background:var(--accent);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hub button{background:#ffffff22;color:#fff}
+.hub button.main{background:#fffdf7;color:var(--sage);font-weight:600}
+.bar{height:4px;border-radius:2px;background:#ffffff26;overflow:hidden;margin:-4px 0 12px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.hub .man{margin-top:10px}
+.hub .man input{background:#ffffff18;border-color:#ffffff40;color:#fff}
+.hub .man input::placeholder{color:#ffffffa0}
+.hub .tip{font-size:12px;color:#cfe0c9;margin-top:8px}
+/* 天气 */
+.wx-now{display:flex;align-items:center;gap:14px}
+.wx-now .ic{font-size:52px;line-height:1}
+.wx-now .t{font:700 44px/1 "Noto Serif SC",serif;color:var(--sage)}
+.wx-now .d{color:var(--muted);font-size:14px}
+.hours{display:flex;gap:6px;overflow-x:auto;margin-top:12px;padding-bottom:4px;scrollbar-width:none}
+.hours div{flex:none;width:54px;text-align:center;background:var(--bg);border-radius:12px;padding:6px 0;font-size:12px;color:var(--muted)}
+.hours b{display:block;font-size:20px;line-height:1.4}
+.hours span{display:block;color:var(--ink);font-weight:600;font-size:13px}
+.days{margin-top:10px}
+.days div{display:grid;grid-template-columns:4.2em 2em 1fr 2.6em;align-items:center;gap:8px;padding:5px 0;border-top:1px dashed var(--soft);font-size:14px}
+.days .rng{height:6px;border-radius:3px;background:var(--soft);position:relative}
+.days .rng i{position:absolute;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,#7fb0c9,#e0a63b)}
+.days .lo{color:var(--muted);text-align:right}
+/* 新闻 */
+.news a{display:block;color:inherit;text-decoration:none;padding:10px 0;border-top:1px dashed var(--soft)}
+.news a:first-child{border-top:0;padding-top:0}
+.news b{display:block;font-size:16px;line-height:1.4}
+.news p{margin:4px 0 0;color:#55524a;font-size:14px}
+.news small{color:var(--muted);font-size:12px}
+.tabs{display:flex;gap:6px;margin-bottom:10px;overflow-x:auto;scrollbar-width:none}
+.tabs button{min-height:34px;padding:2px 12px;font-size:13px;flex:none}
+.tabs button.on{background:var(--sage);color:#fff}
+/* 手机状态 */
+.stat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat>div{background:var(--bg);border-radius:14px;padding:10px 12px}
+.stat small{color:var(--muted);font-size:12px;display:block}
+.stat b{font-size:18px}
+.meter{height:6px;border-radius:3px;background:var(--soft);margin-top:6px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--leaf)}
+/* 快捷 */
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.quick button{flex-direction:column;min-height:84px;background:var(--bg);border-radius:16px;font-size:13px}
+.quick button b{font-size:28px;font-weight:400;line-height:1}
+.empty{color:var(--muted);font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 28px);transform:translateX(-50%);background:var(--sage);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>🪟 晴窗</h1><div class="sub">Ubuntu 遥控 · 手机小工具</div></div>
+  <span class="sp"></span>
+  <div id="clock">--:--<small>—</small></div>
+</header>
+
+<section class="card hub">
+  <h2>🖥️ Ubuntu 晴窗 <span class="r" id="lanIp"></span></h2>
+  <div class="st"><span class="dot" id="dot"></span><span id="hubSt">准备查找…</span></div>
+  <div class="bar" id="bar" hidden><i id="barI"></i></div>
+  <div class="row">
+    <button class="main" id="bOpen" disabled>🖥️ 打开完整晴窗</button>
+    <button id="bScan">🔍 重新扫描</button>
+    <button id="bMan">✏️ 手动</button>
+  </div>
+  <div class="man" id="man" hidden>
+    <div class="row"><input id="manIn" placeholder="例如 192.168.1.23:8080" inputmode="url" autocomplete="off"><button id="bManGo" style="flex:none">连接</button></div>
+    <div class="tip">在 Ubuntu 上打开晴窗时，浏览器地址栏里的「IP:端口」就是它。</div>
+  </div>
+  <div class="tip" id="hubTip">Ubuntu 和手机连同一个 Wi‑Fi，晴窗开着，就能自动找到。</div>
+</section>
+
+<section class="card" id="wxCard">
+  <h2>🌤️ 天气 <span class="r" id="wxPlace">定位中…</span></h2>
+  <div id="wx"><div class="empty">正在获取天气…</div></div>
+</section>
+
+<section class="card">
+  <h2>📰 今日大事 <span class="r" id="newsT"></span></h2>
+  <div class="tabs" id="newsTabs"></div>
+  <div class="news" id="news"><div class="empty">正在加载新闻…</div></div>
+  <button id="newsMore" hidden style="width:100%;margin-top:8px">⬇️ 展开更多</button>
+</section>
+
+<section class="card">
+  <h2>📱 手机状态 <span class="r"><button id="bStat" style="min-height:30px;padding:0 10px;font-size:12px">🔄 刷新</button></span></h2>
+  <div class="stat" id="stat"><div class="empty" style="grid-column:1/-1">—</div></div>
+</section>
+
+<section class="card">
+  <h2>🧭 快捷</h2>
+  <div class="quick">
+    <button id="qCam"><b>📸</b>印时相机</button>
+    <button id="qTools"><b>🧰</b>工具箱网站</button>
+    <button id="qHub"><b>🖥️</b>晴窗</button>
+  </div>
+</section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const N=window.QcNative||null;
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const p2=n=>String(n).padStart(2,'0');
+const WEEK=['日','一','二','三','四','五','六'];
+let S={};try{S=JSON.parse(localStorage.getItem('qc')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('qc',JSON.stringify(S))}catch(e){}};
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2200)}
+const openOut=u=>{if(N&&N.openUrl)N.openUrl(u);else location.href=u};
+
+/* ---------- 时钟 ---------- */
+function tick(){const d=new Date();$('clock').innerHTML=`${p2(d.getHours())}:${p2(d.getMinutes())}<small>${d.getMonth()+1}月${d.getDate()}日 · 星期${WEEK[d.getDay()]}</small>`}
+tick();setInterval(tick,10000);
+
+/* ---------- Ubuntu 晴窗：查找 / 连接 ---------- */
+let hub=null,scanning=false;
+function setSt(t,cls){$('hubSt').textContent=t;$('dot').className='dot'+(cls?' '+cls:'')}
+function found(addr){
+  hub=addr;S.hub=addr;save();scanning=false;
+  setSt('已找到 · '+addr,'ok');$('bOpen').disabled=false;$('bar').hidden=true;$('hubTip').hidden=true;
+}
+window.qcScanProgress=p=>{$('barI').style.width=Math.round(p*100)+'%'};
+window.qcScanResult=addr=>{
+  if(addr){found(addr);toast('✅ 找到晴窗 · '+addr)}
+  else{scanning=false;$('bar').hidden=true;hub=null;$('bOpen').disabled=true;setSt('没找到 Ubuntu 上的晴窗');$('hubTip').hidden=false;
+    $('hubTip').textContent='请确认：Ubuntu 开着、晴窗在运行、和手机是同一个 Wi‑Fi。也可以点「✏️ 手动」填地址。'}
+};
+window.qcCheckResult=(addr,ok)=>{if(ok)found(addr);else{setSt(addr+' 连不上','');toast('⚠️ '+addr+' 连不上，看看地址对不对')}};
+function scan(){
+  if(!N||!N.scan){setSt('（网页预览里不能扫描局域网，装 App 才行）');return}
+  if(scanning)return;scanning=true;
+  const lan=N.lanIp?N.lanIp():'';$('lanIp').textContent=lan?'本机 '+lan:'';
+  if(!lan){scanning=false;setSt('没连 Wi‑Fi，找不到 Ubuntu');$('hubTip').hidden=false;$('hubTip').textContent='连上家里的 Wi‑Fi 后点「🔍 重新扫描」。';return}
+  setSt(S.hub?'正在连接上次的 '+S.hub+'…':'正在扫描局域网…','busy');$('bar').hidden=false;$('barI').style.width='0';
+  N.scan(S.port||'',S.hub||'');
+}
+$('bScan').onclick=()=>scan();
+$('bMan').onclick=()=>{$('man').hidden=!$('man').hidden;if(!$('man').hidden){$('manIn').value=S.hub||'';$('manIn').focus()}};
+$('bManGo').onclick=()=>{
+  let v=$('manIn').value.trim().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
+  if(!/^[\w.-]+(:\d{2,5})?$/.test(v)){toast('格式：IP:端口，例如 192.168.1.23:8080');return}
+  if(!/:\d+$/.test(v))v+=':8080';
+  S.port=v.split(':')[1];save();
+  if(N&&N.check){setSt('正在连接 '+v+'…','busy');N.check(v)}else found(v);
+};
+const openHub=()=>{if(!hub){toast('还没找到晴窗，先扫描或手动填地址');return}if(N&&N.openHub)N.openHub('http://'+hub+'/');else location.href='http://'+hub+'/'};
+$('bOpen').onclick=openHub;$('qHub').onclick=openHub;
+
+/* ---------- 天气（Open-Meteo，免费） ---------- */
+const WMO=c=>c===0?['☀️','晴']:c<=2?['🌤️','少云']:c===3?['☁️','阴']:c<=48?['🌫️','雾']:c<=57?['🌦️','毛毛雨']:c<=67?['🌧️','雨']:c<=77?['🌨️','雪']:c<=82?['🌦️','阵雨']:c<=86?['🌨️','阵雪']:['⛈️','雷雨'];
+const F=S.unit==='f';
+const tp=c=>F?Math.round(c*9/5+32)+'°':Math.round(c)+'°';
+async function weather(lat,lon){
+  try{
+    const u=`https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(3)}&longitude=${lon.toFixed(3)}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m&hourly=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=7`;
+    const j=await (await fetch(u)).json();
+    S.wx={j,t:Date.now()};save();renderWx(j);
+  }catch(e){if(S.wx)renderWx(S.wx.j,true);else $('wx').innerHTML='<div class="empty">⚠️ 没网，拿不到天气</div>'}
+}
+function renderWx(j,old){
+  const c=j.current,[ic,de]=WMO(c.weather_code);
+  const now=new Date(),hi=j.hourly.time.findIndex(t=>new Date(t)>=now);
+  const hrs=j.hourly.time.slice(Math.max(0,hi),Math.max(0,hi)+12).map((t,k)=>{const i=Math.max(0,hi)+k;return`<div>${new Date(t).getHours()}时<b>${WMO(j.hourly.weather_code[i])[0]}</b><span>${tp(j.hourly.temperature_2m[i])}</span></div>`}).join('');
+  const lo=Math.min(...j.daily.temperature_2m_min),hiT=Math.max(...j.daily.temperature_2m_max),span=hiT-lo||1;
+  const days=j.daily.time.map((t,i)=>{const d=new Date(t+'T12:00');const a=(j.daily.temperature_2m_min[i]-lo)/span*100,b=(j.daily.temperature_2m_max[i]-lo)/span*100;
+    return`<div><span>${i===0?'今天':'周'+WEEK[d.getDay()]}</span><span>${WMO(j.daily.weather_code[i])[0]}</span><span class="rng"><i style="left:${a}%;width:${Math.max(4,b-a)}%"></i></span><span class="lo">${tp(j.daily.temperature_2m_min[i])}/${tp(j.daily.temperature_2m_max[i])}</span></div>`}).join('');
+  $('wx').innerHTML=`<div class="wx-now"><span class="ic">${ic}</span><span class="t">${tp(c.temperature_2m)}</span><span class="d">${de} · 体感 ${tp(c.apparent_temperature)}<br>湿度 ${c.relative_humidity_2m}% · 风 ${Math.round(c.wind_speed_10m)} km/h${j.daily.precipitation_probability_max[0]!=null?` · 降水 ${j.daily.precipitation_probability_max[0]}%`:''}${old?'<br>（离线，显示上次的）':''}</span></div><div class="hours">${hrs}</div><div class="days">${days}</div>`;
+}
+function locate(){
+  if(S.wx&&Date.now()-S.wx.t<6*3600e3)renderWx(S.wx.j);
+  if(!navigator.geolocation){$('wxPlace').textContent='不能定位';return}
+  navigator.geolocation.getCurrentPosition(async p=>{
+    const {latitude:la,longitude:lo}=p.coords;weather(la,lo);
+    try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=12&lat=${la}&lon=${lo}&accept-language=zh-CN,en`);const a=(await r.json()).address||{};
+      const one=x=>x?String(x).split(';')[0]:'';$('wxPlace').textContent='📍 '+([one(a.city||a.town||a.village||a.county),one(a.state)].filter(Boolean).join('，')||'当前位置');S.place=$('wxPlace').textContent;save()}
+    catch(e){$('wxPlace').textContent=S.place||'📍 当前位置'}
+  },()=>{$('wxPlace').textContent='未允许定位';if(!S.wx)$('wx').innerHTML='<div class="empty">允许定位后才能显示本地天气</div>'},{timeout:15000,maximumAge:10*60e3});
+}
+
+/* ---------- 今日大事（工具箱网站每天自动整理的中文新闻） ---------- */
+const NEWS='https://boliunew.github.io/tools/news/data/';
+let newsData=null,newsTab='big',newsMore=false;
+function ago(t){const m=Math.round((Date.now()-new Date(t))/60000);return m<60?m+' 分钟前':m<1440?Math.round(m/60)+' 小时前':Math.round(m/1440)+' 天前'}
+function renderNews(){
+  const d=newsData;if(!d)return;
+  const tabs=[['big','🔥 头条'],...(d.world?d.world.regions.map(r=>[r.k,(r.e||'')+' '+r.n]):[])];
+  $('newsTabs').innerHTML=tabs.map(([k,n])=>`<button data-k="${esc(k)}" class="${k===newsTab?'on':''}">${esc(n)}</button>`).join('');
+  const list=newsTab==='big'?(d.today.big||[]):((d.world.regions.find(r=>r.k===newsTab)||{}).stories||[]);
+  $('news').innerHTML=list.slice(0,newsMore?12:6).map(s=>`<a href="#" data-u="${esc(s.link)}"><b>${esc(s.title)}</b>${s.summary?`<p>${esc(s.summary)}</p>`:''}<small>${esc(s.source)}${s.n>1?` · ${s.n} 家报道`:''}${s.time?' · '+ago(s.time):''}</small></a>`).join('')||'<div class="empty">暂时没有</div>';
+  $('newsMore').hidden=newsMore||list.length<=6;
+}
+$('newsTabs').onclick=e=>{const b=e.target.closest('button');if(b){newsTab=b.dataset.k;newsMore=false;renderNews()}};
+$('newsMore').onclick=()=>{newsMore=true;renderNews()};
+$('news').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const u=a.dataset.u;if(/^https:\/\//.test(u))openOut(u)};
+async function news(){
+  if(S.news){newsData=S.news;renderNews()}
+  try{
+    const [today,world]=await Promise.all(['today','world'].map(f=>fetch(NEWS+f+'.json',{cache:'no-store'}).then(r=>r.json())));
+    newsData={today:{big:today.big,generated:today.generated},world:{regions:world.regions.map(r=>({k:r.k,n:r.n,e:r.e,stories:r.stories.slice(0,10)}))}};
+    S.news=newsData;save();renderNews();
+    $('newsT').textContent=today.generated?ago(today.generated)+'更新':'';
+  }catch(e){if(!S.news)$('news').innerHTML='<div class="empty">⚠️ 没网，拿不到新闻</div>';else $('newsT').textContent='离线 · 上次的'}
+}
+
+/* ---------- 手机状态（App 才有） ---------- */
+const GB=b=>(b/1073741824).toFixed(b>1e11?0:1)+' GB';
+function stat(){
+  if(!N||!N.info){$('stat').innerHTML='<div class="empty" style="grid-column:1/-1">装 App 才能看手机状态</div>';return}
+  let i={};try{i=JSON.parse(N.info())}catch(e){}
+  const pct=(a,b)=>b?Math.round(a/b*100):0;
+  const cells=[
+    ['🔋 电量',i.battery!=null?i.battery+'%'+(i.charging?' ⚡':''):'—',i.battery],
+    ['💾 存储剩余',i.storFree!=null?GB(i.storFree):'—',100-pct(i.storFree,i.storTotal),i.storTotal?'共 '+GB(i.storTotal):''],
+    ['🧠 内存可用',i.memFree!=null?GB(i.memFree):'—',100-pct(i.memFree,i.memTotal),i.memTotal?'共 '+GB(i.memTotal):''],
+    ['📶 网络',i.net||'—',null,i.ip||'']
+  ];
+  $('stat').innerHTML=cells.map(([k,v,m,s])=>`<div><small>${k}</small><b>${esc(v)}</b>${s?`<small>${esc(s)}</small>`:''}${m!=null?`<div class="meter"><i style="width:${m}%"></i></div>`:''}</div>`).join('');
+}
+$('bStat').onclick=stat;
+
+/* ---------- 快捷 ---------- */
+$('qCam').onclick=()=>{
+  if(N&&N.launch&&N.launch('io.github.boliunew.yinshi'))return;
+  toast('没装印时 App，打开网页版');openOut('https://boliunew.github.io/tools/cam.html');
+};
+$('qTools').onclick=()=>openOut('https://boliunew.github.io/tools/');
+
+/* ---------- 启动 ---------- */
+if(S.hub){setSt('上次：'+S.hub);$('bOpen').disabled=false;hub=S.hub}
+scan();locate();news();stat();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){stat();tick()}});
+}
+</script>
+</body>
+</html>

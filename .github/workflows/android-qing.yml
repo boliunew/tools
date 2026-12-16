@@ -1,0 +1,48 @@
+name: 晴窗 App
+
+# 🪟 晴窗 App（android-qing/）：首页（天气、今日大事、手机状态）打包在 App 里，
+# 同时自动在局域网找 Ubuntu 上的晴窗，找到就在 App 里打开完整晴窗。
+# 下载地址固定：https://github.com/boliunew/tools/releases/download/qingchuang/qingchuang.apk
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["android-qing/**", ".github/workflows/android-qing.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-qing
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: "8.7"
+      - name: Build APK
+        run: |
+          set -o pipefail
+          gradle -p android-qing assembleRelease --no-daemon --stacktrace 2>&1 | tee /tmp/build.log || {
+            grep -E "error:|What went wrong|FAILURE|Could not|> " /tmp/build.log | head -40 | while IFS= read -r l; do echo "::error title=打包失败::$l"; done
+            exit 1; }
+          cp android-qing/app/build/outputs/apk/release/app-release.apk qingchuang.apk
+          echo "::notice title=晴窗 App::打包成功，$(du -h qingchuang.apk | cut -f1)"
+      - name: Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view qingchuang >/dev/null 2>&1 || \
+            gh release create qingchuang --title "🪟 晴窗 App" --latest=false \
+              --notes "手机下载安装：https://github.com/boliunew/tools/releases/download/qingchuang/qingchuang.apk （第一次安装要允许「安装未知应用」）"
+          gh release upload qingchuang qingchuang.apk --clobber
+          gh release edit qingchuang --title "🪟 晴窗 App 1.${GITHUB_RUN_NUMBER}" --latest=false
