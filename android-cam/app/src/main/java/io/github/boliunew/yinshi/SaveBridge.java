@@ -132,6 +132,28 @@ public class SaveBridge {
         p.file.delete();
     }
 
+    /** 原生录像（CameraX，防抖、直接存 MP4）。cfg：水印内容 JSON；res：2160 / 1080 / 720 */
+    @JavascriptInterface
+    public boolean recNative(String cfg, String res) {
+        if (!(act instanceof MainActivity)) return false;
+        act.runOnUiThread(() -> ((MainActivity) act).startRec(cfg, res));
+        return true;
+    }
+
+    /** 用系统播放器 / 相册打开（原生录的视频在页面里没有数据，直接交给系统） */
+    @JavascriptInterface
+    public boolean openUri(String uri, String mime) {
+        try {
+            Intent i = new Intent(Intent.ACTION_VIEW);
+            i.setDataAndType(Uri.parse(uri), mime == null || mime.isEmpty() ? "video/mp4" : mime);
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            act.runOnUiThread(() -> act.startActivity(i));
+            return true;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
     /** 打开系统分享面板（微信、Telegram、短信…） */
     @JavascriptInterface
     public boolean share(String uri, String mime) {

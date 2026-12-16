@@ -39,7 +39,7 @@ import java.util.List;
 public class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/assets/www/index.html";
-    private static final int REQ_PERMS = 1, REQ_FILE = 2, REQ_CAM = 3;
+    private static final int REQ_PERMS = 1, REQ_FILE = 2, REQ_CAM = 3, REQ_REC = 4;
 
     private WebView web;
     private WebViewAssetLoader loader;
@@ -151,6 +151,16 @@ public class MainActivity extends Activity {
         else requestPermissions(need.toArray(new String[0]), REQ_PERMS);
     }
 
+    /** 页面请求原生录像：打开 RecordActivity（页面已先释放自己的相机） */
+    void startRec(String cfg, String res) {
+        Intent i = new Intent(this, RecordActivity.class);
+        i.putExtra(RecordActivity.EXTRA_CFG, cfg);
+        i.putExtra(RecordActivity.EXTRA_RES, res);
+        startActivityForResult(i, REQ_REC);
+    }
+
+    private static String q(String s) { return org.json.JSONObject.quote(s == null ? "" : s); }
+
     private void load() {
         if (loaded) return;
         loaded = true;
@@ -168,6 +178,14 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onActivityResult(int code, int result, Intent data) {
+        if (code == REQ_REC) {
+            boolean ok = result == RESULT_OK && data != null;
+            String js = "window.yinshiNativeVideo&&window.yinshiNativeVideo(" + ok + ","
+                    + q(ok ? data.getStringExtra("uri") : "") + "," + q(ok ? data.getStringExtra("name") : "") + ","
+                    + q(ok ? data.getStringExtra("thumb") : "") + "," + q(data == null ? "" : data.getStringExtra("error")) + ")";
+            web.evaluateJavascript(js, null);
+            return;
+        }
         if (code == REQ_CAM && fileCallback != null) {
             fileCallback.onReceiveValue(result == RESULT_OK && captureUri != null ? new Uri[]{captureUri} : null);
             fileCallback = null;

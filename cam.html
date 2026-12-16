@@ -145,7 +145,9 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <select id="sShoot"><option value="fast">App 内快拍（全分辨率，速度快）</option><option value="system">用手机相机拍（三星 HDR / 夜景，画质最好）</option></select>
   <div class="gps" id="pxTxt">还没拍照</div>
   <label for="sVres">🎞️ 视频清晰度</label>
-  <select id="sVres"><option value="1080">1080p 高清（推荐）</option><option value="720">720p（手机发热或卡顿时用）</option></select>
+  <select id="sVres"><option value="2160">4K（仅 App 原生录像）</option><option value="1080">1080p 高清（推荐）</option><option value="720">720p（手机发热或卡顿时用）</option></select>
+  <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sVnat" style="width:22px;height:22px;flex:none"> 🎬 原生录像（App 专用：防抖、硬件编码，画质最好）</label>
+  <div class="gps">关掉就用网页录像（兼容性好，但画质一般）</div>
   <label for="sFmt">🎞️ 视频格式</label>
   <select id="sFmt"><option value="auto">自动（安卓用 WebM，最稳）</option><option value="webm">WebM</option><option value="mp4">MP4（部分安卓手机会卡帧）</option></select>
   <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sAuto" style="width:22px;height:22px;flex:none"> 📥 拍完自动保存</label>
@@ -397,7 +399,7 @@ function mark(ctx,W,H,d,sec){
     for(const l of lines){ctx.fillText(l,x+3*u,yy);yy+=4.3*u}
   }
   else if(S.style==='line'){
-    const t=[`${i.date} ${i.time}:${i.sec}`,i.title,...i.fl,i.note,i.place,i.wx].filter(Boolean).join('  ·  ');
+    const t=[`${i.date} ${sec?i.time:i.time+':'+i.sec}`,i.title,...i.fl,i.note,i.place,i.wx].filter(Boolean).join('  ·  ');
     ctx.font=`${2.8*u}px ${SANS}`;const ls=wrap(ctx,t,maxW-4*u);
     const h=(ls.length*3.8+2.4)*u;ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(0,H-h,W,h);
     ctx.fillStyle='#fff';let y=H-h+3.6*u;for(const l of ls){ctx.fillText(l,pad,y);y+=3.8*u}
@@ -615,6 +617,23 @@ function setMode(m){
   if(m==='night')toast('🌙 夜景：连拍 8 帧合成降噪，按下后拿稳 1 秒');
 }
 $('modes').onclick=e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)};
+/* ---------- App 原生录像：CameraX 防抖 + 硬件编码 MP4，水印由原生逐帧画（样式一样） ---------- */
+function nativeRec(){
+  const N=window.YinshiNative;
+  if(!N||!N.recNative||S.vnative===false)return false;
+  const i=info(new Date());
+  const cfg={style:S.style,title:i.title||'',fields:i.fl,note:i.note||'',place:i.place,wx:i.wx||'',coord:i.coord||'',name:i.name||'',scale:+S.wscale||1,alpha:+S.walpha||1};
+  /* 把相机让给原生录像（回来时 visibilitychange 会重新打开） */
+  if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}
+  vid.srcObject=null;
+  return N.recNative(JSON.stringify(cfg),S.vres||'1080');
+}
+window.yinshiNativeVideo=(ok,uri,name,thumb,err)=>{
+  startCam(0);
+  if(!ok){if(err)toast('⚠️ '+err+'（可在设置里关掉原生录像）');return}
+  const s={kind:'video',native:true,uri,savedName:name,saved:true,mime:'video/mp4',poster:thumb||'',d:new Date(),ext:'mp4',blob:null,url:''};
+  shots.unshift(s);resetThumb();toast('🎬 已存入相册 · DCIM/印时/'+name);
+};
 /* 安卓上（App 内置浏览器 / Chrome）硬件 MP4 编码在部分机型会卡住第一帧或花屏，默认用 WebM；电脑上用 MP4 */
 const ANDROID=/Android/i.test(navigator.userAgent);
 const MP4=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4'],WEBM=['video/webm;codecs=vp8,opus','video/webm;codecs=vp9,opus','video/webm'];
@@ -683,7 +702,7 @@ async function grabStill(){
   }catch(e){return null}
 }
 $('bShot').onclick=async()=>{
-  if(mode==='video'){rec?stopRec():startRec();return}
+  if(mode==='video'){if(!rec&&nativeRec())return;rec?stopRec():startRec();return}
   if(mode==='night'){nightShot();return}
   if(S.shootBy==='system'||!vid.videoWidth){$('cap').click();return}
   if(busy)return;busy=true;
@@ -783,17 +802,19 @@ $('bCloseG').onclick=()=>{pick=null;$('dGal').close()};
 $('grid').onclick=e=>{const it=e.target.closest('.gi');if(!it)return;
   if(pick){const k=+it.dataset.k;if(shots[k].kind==='video'){toast('视频不能拼图');return}const j=pick.indexOf(k);if(j>=0)pick.splice(j,1);else if(pick.length<9)pick.push(k);else toast('最多 9 张');grid();return}
   cur=+it.dataset.k;const s=shots[cur],v=s.kind==='video';
+  if(s.native){$('vVid').hidden=true;$('vImg').hidden=false;$('vImg').src=s.poster;$('bSave').textContent='▶️ 播放';$('dView').showModal();return}
+  $('bSave').textContent='💾 保存';
   $('vImg').hidden=v;$('vVid').hidden=!v;if(v){$('vVid').src=s.url}else{$('vImg').src=s.url}$('dView').showModal()};
 $('dView').onclose=()=>{$('vVid').pause()};
 $('bCloseV').onclick=()=>$('dView').close();
-$('bSave').onclick=()=>saveOne(shots[cur]);
-$('bSaveAll').onclick=()=>{shots.forEach((s,k)=>setTimeout(()=>saveOne(s),k*400));toast(`💾 正在保存 ${shots.length} 个文件`)};
-$('bDel').onclick=()=>{URL.revokeObjectURL(shots[cur].url);shots.splice(cur,1);$('dView').close();grid();resetThumb()};
+$('bSave').onclick=()=>{const s=shots[cur];if(s.native){window.YinshiNative.openUri(s.uri,'video/mp4')||toast('打不开，去相册「印时」里看');return}saveOne(s)};
+$('bSaveAll').onclick=()=>{shots.filter(s=>!s.native).forEach((s,k)=>setTimeout(()=>saveOne(s),k*400));toast(`💾 正在保存 ${shots.length} 个文件`)};
+$('bDel').onclick=()=>{const s=shots[cur];if(s.url)URL.revokeObjectURL(s.url);shots.splice(cur,1);$('dView').close();grid();resetThumb();if(s.saved)toast('已从本次列表移除，相册里的文件还在')};
 $('bShare').onclick=async()=>{
   const s=shots[cur];
   if(window.YinshiNative){
     /* 先存进相册（视频会先转 MP4），再打开系统分享 → 选微信 */
-    try{await nativeSave(s);if(!s.uri||!window.YinshiNative.share(s.uri,s.mime))toast('⚠️ 分享失败，可以去相册里分享')}catch(e){toast('⚠️ '+e.message)}
+    try{if(!s.uri)await nativeSave(s);if(!s.uri||!window.YinshiNative.share(s.uri,s.mime))toast('⚠️ 分享失败，可以去相册里分享')}catch(e){toast('⚠️ '+e.message)}
     return;
   }
   const file=new File([s.blob],fname(s),{type:s.blob.type||'image/jpeg'});
@@ -801,10 +822,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';$('sLook').value=S.look||'pixel';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';$('sVnat').checked=S.vnative!==false;$('sLook').value=S.look||'pixel';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,look:$('sLook').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,vnative:$('sVnat').checked,look:$('sLook').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
   save();drawLive();
 };
 

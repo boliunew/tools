@@ -31,6 +31,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".RecordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/RecTheme"
+            android:configChanges="keyboardHidden|screenSize|smallestScreenSize|screenLayout|uiMode" />
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="io.github.boliunew.yinshi.files"

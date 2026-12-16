@@ -43,4 +43,13 @@ dependencies {
     implementation "androidx.webkit:webkit:1.11.0"   // WebViewAssetLoader：页面打包在 App 里，离线也能用相机
     implementation "androidx.media3:media3-transformer:1.4.1"   // WebM → MP4（H.264 + AAC），微信能直接发
     implementation "androidx.media3:media3-common:1.4.1"
+    // 原生录像：CameraX（防抖、硬件编码直接出 MP4）+ OverlayEffect（水印画进每一帧）
+    def cx = "1.4.1"
+    implementation "androidx.camera:camera-core:$cx"
+    implementation "androidx.camera:camera-camera2:$cx"
+    implementation "androidx.camera:camera-lifecycle:$cx"
+    implementation "androidx.camera:camera-video:$cx"
+    implementation "androidx.camera:camera-view:$cx"
+    implementation "androidx.camera:camera-effects:$cx"
+    implementation "androidx.activity:activity:1.9.3"
 }
