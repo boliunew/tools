@@ -41,7 +41,7 @@ import androidx.webkit.WebViewAssetLoader;
 public class MainActivity extends Activity {
     static final String HOST = "appassets.androidplatform.net";
     static final String HOME = "https://" + HOST + "/assets/www/index.html";
-    private static final int REQ_PERMS = 1, REQ_FILE = 2;
+    private static final int REQ_PERMS = 1, REQ_FILE = 2, REQ_LOC = 3;
 
     WebView web;
     private WebViewAssetLoader loader;
@@ -247,6 +247,30 @@ public class MainActivity extends Activity {
     @Override
     public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
         if (code == REQ_PERMS) load();
+        if (code == REQ_LOC) {
+            boolean ok = false;
+            for (int r : res) ok |= r == PackageManager.PERMISSION_GRANTED;
+            if (!ok && !shouldShowRequestPermissionRationale(Manifest.permission.ACCESS_COARSE_LOCATION)) {
+                // 被「不再询问」挡住了：直接打开本 App 的设置页，让用户手动打开
+                try {
+                    startActivity(new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName())));
+                    Toast.makeText(this, "在「权限 → 位置信息」里选「仅在使用时允许」", Toast.LENGTH_LONG).show();
+                } catch (Exception ignored) { }
+            }
+            web.evaluateJavascript("window.qcLocPerm&&window.qcLocPerm(" + ok + ")", null);
+        }
+    }
+
+    void askLocation() {
+        requestPermissions(new String[]{Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION}, REQ_LOC);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        web.onResume();
+        // 从设置页回来：权限可能已经打开了
+        web.evaluateJavascript("window.qcResume&&window.qcResume()", null);
     }
 
     @Override
@@ -279,8 +303,6 @@ public class MainActivity extends Activity {
         } else web.loadUrl(HOME);
     }
 
-    @Override
-    protected void onResume() { super.onResume(); web.onResume(); }
 
     @Override
     protected void onPause() { web.onPause(); super.onPause(); }

@@ -136,7 +136,9 @@ public class QcBridge {
             s.connect(new InetSocketAddress(host, port), timeout);
             return 2;
         } catch (ConnectException e) {
-            return 1;
+            // 只有真被拒绝（ECONNREFUSED）才说明机器在线；「主机不可达」之类的不算
+            String m = String.valueOf(e.getMessage());
+            return m.contains("ECONNREFUSED") || m.toLowerCase(Locale.ROOT).contains("refused") ? 1 : 0;
         } catch (Exception e) {
             return 0;
         }
@@ -559,6 +561,18 @@ public class QcBridge {
             js("window.qcHub&&window.qcHub(" + q(id) + "," + code + "," + q(txt) + ")");
         }, "qc-hub").start();
     }
+
+    /** 定位权限：granted / denied */
+    @JavascriptInterface
+    public String locState() {
+        boolean ok = act.checkSelfPermission(android.Manifest.permission.ACCESS_COARSE_LOCATION) == android.content.pm.PackageManager.PERMISSION_GRANTED
+                || act.checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) == android.content.pm.PackageManager.PERMISSION_GRANTED;
+        return ok ? "granted" : "denied";
+    }
+
+    /** 再要一次定位权限；之前点过「不再询问」就打开 App 设置页 */
+    @JavascriptInterface
+    public void askLocation() { act.runOnUiThread(act::askLocation); }
 
     /** 电量、存储、内存、网络 */
     @JavascriptInterface

@@ -89,6 +89,10 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
 .wx-now .ic{font-size:52px;line-height:1}
 .wx-now .t{font:700 44px/1 "Noto Serif SC",serif;color:var(--sage)}
 .wx-now .d{color:var(--muted);font-size:14px}
+.wxbar{font-size:13px;color:var(--muted);background:var(--bg);border-radius:12px;padding:8px 10px;margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.wxbar button{min-height:32px;padding:2px 10px;font-size:13px}
+.city{margin-bottom:12px}
+#cityList button{width:100%;justify-content:flex-start;margin-top:6px;background:var(--bg);min-height:40px;font-size:14px}
 .hours{display:flex;gap:6px;overflow-x:auto;margin-top:12px;padding-bottom:4px;scrollbar-width:none}
 .hours div{flex:none;width:54px;text-align:center;background:var(--bg);border-radius:12px;padding:6px 0;font-size:12px;color:var(--muted)}
 .hours b{display:block;font-size:20px;line-height:1.4}
@@ -172,7 +176,13 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
 <dialog id="dJob"><h2 style="margin:0;font:700 17px 'Noto Serif SC',serif" id="jobT">运行中</h2><div class="tip" id="jobS" style="color:var(--muted);font-size:13px"></div><pre id="jobO"></pre><div class="row"><button id="bJobClose">✅ 关闭</button></div></dialog>
 
 <section class="card" id="wxCard">
-  <h2>🌤️ 天气 <span class="r" id="wxPlace">定位中…</span></h2>
+  <h2>🌤️ 天气 <span class="r"><button id="bCity" style="min-height:30px;padding:0 10px;font-size:12px">📍 <span id="wxPlace">定位中…</span></button></span></h2>
+  <div class="wxbar" id="wxBar" hidden></div>
+  <div class="city" id="city" hidden>
+    <div class="row"><input id="cityIn" placeholder="搜城市，例如 Fontana、洛杉矶、上海" autocomplete="off"><button id="bCityGo" style="flex:none">🔍</button></div>
+    <div id="cityList"></div>
+    <div class="row" style="margin-top:6px"><button id="bHere">🛰️ 用我现在的位置</button></div>
+  </div>
   <div id="wx"><div class="empty">正在获取天气…</div></div>
 </section>
 
@@ -411,16 +421,60 @@ function renderWx(j,old){
     return`<div><span>${i===0?'今天':'周'+WEEK[d.getDay()]}</span><span>${WMO(j.daily.weather_code[i])[0]}</span><span class="rng"><i style="left:${a}%;width:${Math.max(4,b-a)}%"></i></span><span class="lo">${tp(j.daily.temperature_2m_min[i])}/${tp(j.daily.temperature_2m_max[i])}</span></div>`}).join('');
   $('wx').innerHTML=`<div class="wx-now"><span class="ic">${ic}</span><span class="t">${tp(c.temperature_2m)}</span><span class="d">${de} · 体感 ${tp(c.apparent_temperature)}<br>湿度 ${c.relative_humidity_2m}% · 风 ${Math.round(c.wind_speed_10m)} km/h${j.daily.precipitation_probability_max[0]!=null?` · 降水 ${j.daily.precipitation_probability_max[0]}%`:''}${old?'<br>（离线，显示上次的）':''}</span></div><div class="hours">${hrs}</div><div class="days">${days}</div>`;
 }
+/* 天气位置：① 自己选的城市 ② 手机定位 ③ 上次定位到的地方 ④ 按网络大致定位（IP）。哪步都不行才让用户搜城市 */
+function wxBar(html){$('wxBar').hidden=!html;$('wxBar').innerHTML=html||''}
+function usePlace(lat,lon,name,how){
+  S.loc={lat,lon,name,t:Date.now()};save();
+  $('wxPlace').textContent=name||'当前位置';weather(lat,lon);
+  wxBar(how||'');
+}
+async function nameOf(la,lo){
+  try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=12&lat=${la}&lon=${lo}&accept-language=zh-CN,en`);const a=(await r.json()).address||{};
+    const one=x=>x?String(x).split(';')[0]:'';return [one(a.city||a.town||a.village||a.county),one(a.state)].filter(Boolean).join('，')||'当前位置'}
+  catch(e){return S.loc&&S.loc.name||'当前位置'}
+}
+async function ipLocate(why){
+  try{
+    const j=await (await fetch('https://ipapi.co/json/')).json();
+    if(j&&j.latitude){usePlace(j.latitude,j.longitude,(j.city||'')+(j.region?'，'+j.region:''),why+' · 先按网络大致定位到 '+esc(j.city||'附近')+' <button id="wxAsk">📍 允许定位</button>');return true}
+  }catch(e){}
+  return false;
+}
 function locate(){
   if(S.wx&&Date.now()-S.wx.t<6*3600e3)renderWx(S.wx.j);
-  if(!navigator.geolocation){$('wxPlace').textContent='不能定位';return}
+  if(S.city){usePlace(S.city.lat,S.city.lon,S.city.name);return}
+  const denied=N&&N.locState&&N.locState()==='denied';
+  const fallback=async(why)=>{
+    if(S.loc){usePlace(S.loc.lat,S.loc.lon,S.loc.name,why+' · 显示上次的位置 <button id="wxAsk">📍 允许定位</button>');return}
+    if(await ipLocate(why))return;
+    $('wxPlace').textContent='选城市';
+    wxBar(why+' <button id="wxAsk">📍 允许定位</button>');
+    $('city').hidden=false;if(!S.wx)$('wx').innerHTML='<div class="empty">允许定位，或者在上面搜一个城市</div>';
+  };
+  if(!navigator.geolocation||denied){fallback('🔒 App 没有定位权限');return}
+  $('wxPlace').textContent='定位中…';
   navigator.geolocation.getCurrentPosition(async p=>{
-    const {latitude:la,longitude:lo}=p.coords;weather(la,lo);
-    try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=12&lat=${la}&lon=${lo}&accept-language=zh-CN,en`);const a=(await r.json()).address||{};
-      const one=x=>x?String(x).split(';')[0]:'';$('wxPlace').textContent='📍 '+([one(a.city||a.town||a.village||a.county),one(a.state)].filter(Boolean).join('，')||'当前位置');S.place=$('wxPlace').textContent;save()}
-    catch(e){$('wxPlace').textContent=S.place||'📍 当前位置'}
-  },()=>{$('wxPlace').textContent='未允许定位';if(!S.wx)$('wx').innerHTML='<div class="empty">允许定位后才能显示本地天气</div>'},{timeout:15000,maximumAge:10*60e3});
+    const {latitude:la,longitude:lo}=p.coords;
+    usePlace(la,lo,await nameOf(la,lo));
+  },e=>fallback(e&&e.code===1?'🔒 定位被拒绝':'📡 定位没成功（手机的「位置」开关开着吗？）'),{timeout:12000,maximumAge:30*60e3});
 }
+$('wxBar').onclick=e=>{if(e.target.id==='wxAsk'){if(N&&N.askLocation)N.askLocation();else toast('在手机设置里给晴窗打开定位')}};
+window.qcLocPerm=ok=>{if(ok){S.city=null;save();toast('📍 定位已打开');locate()}};
+window.qcResume=()=>{if(!S.city&&N&&N.locState&&N.locState()==='granted'&&!$('wxBar').hidden)locate()};
+$('bCity').onclick=()=>{$('city').hidden=!$('city').hidden;if(!$('city').hidden)$('cityIn').focus()};
+$('bCityGo').onclick=async()=>{
+  const q=$('cityIn').value.trim();if(!q)return;
+  $('cityList').innerHTML='<div class="empty">搜索中…</div>';
+  try{
+    const j=await (await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&language=zh`)).json();
+    $('cityList').innerHTML=(j.results||[]).map(r=>`<button data-la="${r.latitude}" data-lo="${r.longitude}" data-n="${esc(r.name+(r.admin1?'，'+r.admin1:''))}">📍 ${esc(r.name)}<span style="color:var(--muted);font-size:12px;margin-left:6px">${esc([r.admin1,r.country].filter(Boolean).join(' · '))}</span></button>`).join('')||'<div class="empty">没找到，换个写法试试（英文名也行）</div>';
+  }catch(e){$('cityList').innerHTML='<div class="empty">⚠️ 没网，搜不了</div>'}
+};
+$('cityIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('bCityGo').click()});
+$('cityList').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  S.city={lat:+b.dataset.la,lon:+b.dataset.lo,name:b.dataset.n};save();$('city').hidden=true;$('cityList').innerHTML='';
+  usePlace(S.city.lat,S.city.lon,S.city.name);toast('📍 天气固定显示 '+S.city.name)};
+$('bHere').onclick=()=>{S.city=null;save();$('city').hidden=true;locate()};
 
 /* ---------- 今日大事（工具箱网站每天自动整理的中文新闻） ---------- */
 const NEWS='https://boliunew.github.io/tools/news/data/';
