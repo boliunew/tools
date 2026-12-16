@@ -651,8 +651,13 @@ async function startRec(){
     toast(`🎬 已录好（${ext.toUpperCase()}）`);
   };
   rec={mr,draw,t0,timer:setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('recb').textContent=`🔴 ${p2(Math.floor(s/60))}:${p2(s%60)}`},500)};
-  /* 用定时器稳定每秒约 30 帧地画（不依赖 rAF） */
-  rec.tick=setInterval(()=>{if(rec)draw()},33);
+  /* 跟着相机的帧走：相机每出一帧就画一帧（不重复、不漏帧）；万一回调停了，定时器兜底 */
+  let last=performance.now();
+  if(vid.requestVideoFrameCallback){
+    const onF=()=>{if(!rec)return;draw();last=performance.now();vid.requestVideoFrameCallback(onF)};
+    vid.requestVideoFrameCallback(onF);
+    rec.tick=setInterval(()=>{if(rec&&performance.now()-last>120)draw()},40);
+  }else rec.tick=setInterval(()=>{if(rec)draw()},33);
   mr.start(1000);
   $('recb').textContent='🔴 00:00';$('recb').hidden=false;$('bShot').classList.add('rec');$('bShot').setAttribute('aria-label','停止录像');
   $('bFlip').disabled=true;
