@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-15T13:02:31Z",
+ "generated": "2026-12-16T07:04:44Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,34 +9,34 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "Nvidia 创始人丑闻或为竞争芯片厂商提供机遇",
-     "d": "Nvidia 创始人黄仁勋因婚外情及涉华间谍指控被美国多部门调查，可能分散其对 AI 芯片业务的关注。Nvidia 占 AI 芯片市场超 76%，若其专注度下降，功耗更低的竞争者如 SambaNova 可能抢占训练和推理市场份额。",
+     "t": "微软总裁布拉德·史密斯警告AI风险",
+     "d": "在NPR采访中，微软总裁布拉德·史密斯强调人工智能可能带来的重大风险，呼吁公众和业界关注。此警示突显科技巨头对AI监管和安全的日益重视。",
      "src": [
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks"
       }
      ],
      "full": true
     },
     {
-     "t": "前首相布莱尔呼吁英国加快建设 AI 数据中心",
-     "d": "托尼·布莱尔在其智库报告中称，缺乏数据中心将削弱英国 AI 竞争力，建议设立国家任务加速建设，并提出环保标准和社区收益要求。此举关系到英国在 AI 基础设施、能源消耗及环境监管方面的布局。",
+     "t": "英首相警示AI危机或在数周内爆发",
+     "d": "英国首相安迪·伯恩汉在G20期间与业界领袖会面后称，可能在数周甚至数月内出现危险的AI事件，主张建立全球监管防线。此言论提升了AI治理的国际议程。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "Anthropic CEO 暗示 AI 模型内部运行机制未知",
-     "d": "Anthropic 首席执行官达里奥·阿莫代表示，AI 模型像“自组织的植物”，公司并不清楚其内部工作细节，同时认为全人类被 AI 灭绝的风险远低于 10%。此言论凸显业界对 AI 可解释性和安全性的持续担忧。",
+     "t": "欧盟批准特斯拉全自动驾驶系统全域使用",
+     "d": "欧盟各成员国批准特斯拉的辅助驾驶软件在整个欧盟范围内使用，允许车辆在驾驶员监督下自动转向、加速和制动，尽管安全组织仍表示担忧。此决定标志着自动驾驶技术监管趋向宽松。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
@@ -48,8 +48,8 @@
    "title": "📈 美股市场",
    "items": [
     {
-     "t": "12/11 周五 收盘：标普500 ETF（SPY）+0.25%，纳指100 ETF（QQQ）+1.26%",
-     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.2；42% 的股票站在 50 日均线上方。",
+     "t": "12/14 周一 收盘：标普500 ETF（SPY）-1.11%，纳指100 ETF（QQQ）-1.37%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 24.6；37% 的股票站在 50 日均线上方。",
      "src": [
       {
        "n": "今日股票池",
@@ -58,8 +58,8 @@
      ]
     },
     {
-     "t": "涨幅最大：UAL +10.8%、AVGO +8.7%、COHR +7.0%；跌幅最大：DELL -8.8%、PFG -8.6%、APA -8.3%",
-     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "t": "涨幅最大：SKYD +9.6%、DDOG +6.4%、PCG +6.2%；跌幅最大：TTWO -9.4%、BMY -8.4%、EXPE -6.0%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。通信服务 板块的股票在涨跌榜上占了不止一席。",
      "src": [
       {
        "n": "今日股票池",
@@ -68,8 +68,8 @@
      ]
     },
     {
-     "t": "今天的重要财报：BHP（时间未定）、HEI（盘后）、HEI-A（盘后）、NDSN（盘后）",
-     "d": "按市值挑出最大的几家，共 4 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "t": "12/16 周三的重要财报：JBL（盘前）、LEN（盘后）",
+     "d": "按市值挑出最大的几家，共 2 家公司发布财报。财报日个股波动通常比平时大得多。",
      "src": [
       {
        "n": "财报与经济日历",
@@ -104,8 +104,8 @@
      ]
     },
     {
-     "t": "12/16 周三 08:30：PPI 生产者物价（重要性：中）",
-     "d": "上游通胀的先行信号，大幅超预期会放大市场对 CPI 的担忧。",
+     "t": "12/17 周四 08:30：零售销售（重要性：中）",
+     "d": "消费占美国 GDP 约七成。数据强 → 利好零售、可选消费；过强也会推高利率预期。",
      "src": [
       {
        "n": "财报与经济日历",
@@ -114,8 +114,8 @@
      ]
     },
     {
-     "t": "12/17 周四 08:30：零售销售（重要性：中）",
-     "d": "消费占美国 GDP 约七成。数据强 → 利好零售、可选消费；过强也会推高利率预期。",
+     "t": "12/17 周四 09:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
      "src": [
       {
        "n": "财报与经济日历",
@@ -130,61 +130,59 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "中国甘肃强震致至少62人死亡 救援基本完成",
-     "d": "12月14日凌晨5点13分，甘肃省会宁县发生5.8级（美测5.4）地震，已确认62人死亡、120余人受伤，救援团队在12小时内完成两轮搜救并撤离455人。灾害突显当地基础设施脆弱与应急响应能力。",
-     "src": [
-      {
-       "n": "NPR",
-       "u": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-      },
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "普京在G20峰会上否认俄乌战争为入侵并谈AI投资",
-     "d": "俄总统普京在G20发言称俄乌战争不构成入侵，强调制裁成本上升并警告AI投资将达2.75万亿美元，呼吁防止AI金融泡沫与军用失控。其表态涉及全球经济、能源与高科技安全的地缘政治议题。",
+     "t": "印度矿难死亡人数升至18人",
+     "d": "印度一次矿井爆炸导致至少18人遇难，凸显矿业安全问题，对印度能源行业及投资者情绪产生负面影响。",
      "src": [
       {
        "n": "半岛电视台",
-       "u": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss"
       },
-      {
-       "n": "NPR",
-       "u": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "特朗普在G20签署美印越临时贸易协议",
-     "d": "美国总统特朗普在迈阿密G20峰会期间与印度、越南签署价值至少5000亿美元的临时贸易协议，涉及航空、农业及核能合作，旨在扩大双边贸易并削减对越贸易逆差。该协议将影响美洲与亚洲的供应链与关税格局。",
-     "src": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "n": "CBC",
-       "u": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395?cmp=rss"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "亚马逊领袖、土著英雄拉奥尼逝世",
-     "d": "巴西著名原住民领袖、亚马逊雨林保护者拉奥尼·梅图克蒂雷因癌症在94岁时去世，他以抵制土地侵占和森林砍伐闻名，并曾与全球名人合作提升环保意识。其离世标志着原住民保护运动的一个重要象征性人物的失去。",
-     "src": [
       {
        "n": "ABC News",
-       "u": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575"
+       "u": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431"
+      }
+     ]
+    },
+    {
+     "t": "俄乌首次大规模换俘500人",
+     "d": "俄罗斯与乌克兰在阿布扎比达成首次大规模换俘协议，各换回500名战俘，缓和紧张局势并可能影响能源市场及地区安全预期。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
       },
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/"
+      }
+     ]
+    },
+    {
+     "t": "印度‑欧盟自由贸易协定即将签署",
+     "d": "印度总理莫迪将于12月16日在布鲁塞尔签署印度‑欧盟自由贸易协定，预计削减99%印度出口关税并开放欧盟市场450万人口，对劳动密集型行业和欧盟高端制造业均有重要影响。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-eu-2092-rdf"
+      },
+      {
+       "n": "Politico 欧洲",
+       "u": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "特朗普主持G20峰会并邀请普京引争议",
+     "d": "特朗普在佛罗里达的高尔夫俱乐部举行2026年G20峰会，邀请俄罗斯总统普京视频连线，引发欧洲领导人批评，并围绕能源、AI和贸易展开讨论。此事凸显美俄关系在多边平台上的复杂互动。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
       }
      ],
      "full": true
@@ -193,8 +191,8 @@
   }
  ],
  "pick": {
-  "t": "美国在G20签署对印越贸易协定",
-  "d": "该协议将降低美国产品进入亚洲市场的关税，提升美国农业、国防和航天行业的出口前景，短期内或推动相关板块资金流入。"
+  "t": "微软总裁警示人工智能风险",
+  "d": "AI安全已成主流科技公司议程，微软高层公开警示凸显监管压力，可能引发行业标准变动，对投资者判断技术股前景尤为关键。"
  },
  "week": []
 }
