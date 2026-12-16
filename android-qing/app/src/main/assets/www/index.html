@@ -42,6 +42,7 @@ header .sp{flex:1}
 .card h2 .r{margin-left:auto;font:13px system-ui;color:var(--muted);font-weight:400}
 button{font:inherit;border:0;border-radius:14px;background:var(--soft);color:var(--ink);min-height:44px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
 button.main{background:var(--sage);color:var(--on)}
+button:disabled{opacity:.45}
 button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 .row>button{flex:1 1 auto}
@@ -63,6 +64,10 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
 .hub .man input{background:#ffffff18;border-color:#ffffff40;color:#fff}
 .hub .man input::placeholder{color:#ffffffa0}
 .hub .tip{font-size:12px;color:#cfe0c9;margin-top:8px}
+.svc{margin-top:12px}
+.svc>div{font-size:13px;color:#e6efe2;margin-bottom:2px}
+.svc button{width:100%;flex-direction:column;align-items:flex-start;text-align:left;margin-top:6px;background:#ffffff1f;min-height:48px}
+.svc button small{display:block;opacity:.75;font-size:12px}
 /* 天气 */
 .wx-now{display:flex;align-items:center;gap:14px}
 .wx-now .ic{font-size:52px;line-height:1}
@@ -131,6 +136,8 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
     <div class="row"><input id="manIn" placeholder="例如 192.168.1.23:8080" inputmode="url" autocomplete="off"><button id="bManGo" style="flex:none">连接</button></div>
     <div class="tip">在 Ubuntu 上打开晴窗时，浏览器地址栏里的「IP:端口」就是它。</div>
   </div>
+  <div class="svc" id="svc" hidden></div>
+  <div class="row" id="deepRow" hidden style="margin-top:10px"><button id="bDeep">🔬 深度扫描（约 1–3 分钟）</button></div>
   <div class="tip" id="hubTip">Ubuntu 和手机连同一个 Wi‑Fi，晴窗开着，就能自动找到。</div>
 </section>
 
@@ -221,25 +228,35 @@ tick();setInterval(tick,10000);
 let hub=null,scanning=false;
 function setSt(t,cls){$('hubSt').textContent=t;$('dot').className='dot'+(cls?' '+cls:'')}
 function found(addr){
+  $('deepRow').hidden=true;$('svc').hidden=true;
   hub=addr;S.hub=addr;save();scanning=false;
   setSt('已找到 · '+addr,'ok');$('bOpen').disabled=false;$('bar').hidden=true;$('hubTip').hidden=true;
 }
-window.qcScanProgress=p=>{$('barI').style.width=Math.round(p*100)+'%'};
+window.qcScanProgress=(p,t)=>{$('barI').style.width=Math.round(p*100)+'%';if(t)setSt(t,'busy')};
+/* 认不出晴窗时：把局域网里找到的网页服务列出来，点一下就设为晴窗 */
+window.qcScanServices=list=>{
+  if(!list||!list.length){$('svc').hidden=true;return}
+  $('svc').hidden=false;
+  $('svc').innerHTML='<div>认不出哪个是晴窗？局域网里找到这些网页服务，点一下连接：</div>'+list.slice(0,12).map(x=>`<button data-a="${esc(x.addr)}">🌐 ${esc(x.title)}<small>${esc(x.addr)}</small></button>`).join('');
+};
+$('svc').onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;S.port=a.split(':')[1];found(a);toast('✅ 已设为晴窗 · '+a)};
 window.qcScanResult=addr=>{
   if(addr){found(addr);toast('✅ 找到晴窗 · '+addr)}
-  else{scanning=false;$('bar').hidden=true;hub=null;$('bOpen').disabled=true;setSt('没找到 Ubuntu 上的晴窗');$('hubTip').hidden=false;
-    $('hubTip').textContent='请确认：Ubuntu 开着、晴窗在运行、和手机是同一个 Wi‑Fi。也可以点「✏️ 手动」填地址。'}
+  else{scanning=false;$('bar').hidden=true;hub=null;$('bOpen').disabled=true;setSt('没找到 Ubuntu 上的晴窗');$('hubTip').hidden=false;$('deepRow').hidden=false;
+    $('hubTip').textContent='请确认：Ubuntu 开着、晴窗在运行、和手机是同一个 Wi‑Fi。还找不到就点「🔬 深度扫描」，或「✏️ 手动」填地址（Ubuntu 终端运行 hostname -I 可以看到 IP）。'}
 };
 window.qcCheckResult=(addr,ok)=>{if(ok)found(addr);else{setSt(addr+' 连不上','');toast('⚠️ '+addr+' 连不上，看看地址对不对')}};
-function scan(){
+function scan(deep){
   if(!N||!N.scan){setSt('（网页预览里不能扫描局域网，装 App 才行）');return}
   if(scanning)return;scanning=true;
   const lan=N.lanIp?N.lanIp():'';$('lanIp').textContent=lan?'本机 '+lan:'';
   if(!lan){scanning=false;setSt('没连 Wi‑Fi，找不到 Ubuntu');$('hubTip').hidden=false;$('hubTip').textContent='连上家里的 Wi‑Fi 后点「🔍 重新扫描」。';return}
-  setSt(S.hub?'正在连接上次的 '+S.hub+'…':'正在扫描局域网…','busy');$('bar').hidden=false;$('barI').style.width='0';
-  N.scan(S.port||'',S.hub||'');
+  $('deepRow').hidden=true;$('svc').hidden=true;
+  setSt(deep?'深度扫描中…':S.hub?'正在连接上次的 '+S.hub+'…':'正在扫描局域网…','busy');$('bar').hidden=false;$('barI').style.width='0';
+  N.scan(S.port||'',deep?'':(S.hub||''),!!deep);
 }
 $('bScan').onclick=()=>scan();
+$('bDeep').onclick=()=>scan(true);
 $('bMan').onclick=()=>{$('man').hidden=!$('man').hidden;if(!$('man').hidden){$('manIn').value=S.hub||'';$('manIn').focus()}};
 $('bManGo').onclick=()=>{
   let v=$('manIn').value.trim().replace(/^https?:\/\//,'').replace(/\/.*$/,'');

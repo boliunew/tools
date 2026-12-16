@@ -7,42 +7,66 @@ import android.content.IntentFilter;
 import android.net.ConnectivityManager;
 import android.net.NetworkCapabilities;
 import android.net.Uri;
+import android.net.nsd.NsdManager;
+import android.net.nsd.NsdServiceInfo;
 import android.os.BatteryManager;
 import android.os.Environment;
 import android.os.StatFs;
 import android.webkit.JavascriptInterface;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.io.InputStream;
+import java.net.ConnectException;
 import java.net.HttpURLConnection;
 import java.net.Inet4Address;
 import java.net.InetAddress;
 import java.net.InetSocketAddress;
+import java.net.InterfaceAddress;
 import java.net.NetworkInterface;
 import java.net.Socket;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicReference;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
- * 页面用的本机能力（window.QcNative）：
- * 找 Ubuntu 晴窗（扫局域网常用端口，网页标题里有「晴窗」才算）、手机状态、打开印时 / 外部链接。
- * 结果通过 window.qcScanProgress / qcScanResult / qcCheckResult 回给页面。
+ * 页面用的本机能力（window.QcNative）。
+ *
+ * 找 Ubuntu 晴窗分几步：
+ *  ① 上次的地址；
+ *  ② 局域网服务发现（mDNS：_http._tcp / _workstation._tcp / _ssh._tcp），直接问「谁在提供网页」；
+ *  ③ 全网段 × 60 多个常用端口并发扫：开着的端口读网页标题，记下所有网页服务；
+ *     连接被拒绝（而不是超时）也说明那台机器在线，记下来；
+ *  ④ 深度扫描（没找到或用户点了「深度」）：挑最像 Ubuntu 的在线机器（开 SSH、名字带 ubuntu、mDNS 里出现过），
+ *     把 1–65535 全部端口扫一遍；其他在线机器扫 1024–20000。
+ * 认出晴窗：网页里有「晴窗」「Ubuntu 工具台」「ubuntu_hub」「qingchuang」。认不出就把找到的网页服务列给用户挑。
+ * 回调：qcScanProgress(进度, 文字) / qcScanServices(列表) / qcScanResult(地址或空)。
  */
 public class QcBridge {
-    /** 晴窗可能用的端口：先试用户填过的，再试这些常见的 */
     private static final int[] PORTS = {8080, 8000, 8888, 5000, 8765, 7860, 9000, 8090, 8081, 8001, 5050, 3000,
-            8501, 8866, 8899, 6060, 7000, 8088, 9090, 8008, 8686, 8787, 8800, 9999};
+            8501, 8866, 8899, 6060, 7000, 8088, 9090, 8008, 8686, 8787, 8800, 9999, 80, 8082, 8083, 8084, 8085,
+            8086, 8087, 8089, 8100, 8123, 8181, 8200, 8282, 8383, 8443, 8484, 8585, 8880, 8881, 8889, 8890, 9001,
+            9080, 9100, 9200, 5001, 5005, 5500, 5555, 6000, 6080, 6789, 7070, 7777, 8010, 8020, 8050, 8060, 8070,
+            3001, 4000, 4200, 4567, 1880, 2000, 10000, 18080, 28080, 18000};
+    private static final Pattern TITLE = Pattern.compile("<title[^>]*>([^<]{0,120})</title>", Pattern.CASE_INSENSITIVE);
+
     private final MainActivity act;
     private final AtomicBoolean scanning = new AtomicBoolean(false);
 
@@ -63,136 +87,288 @@ public class QcBridge {
         return false;
     }
 
-    private static String localIp() {
+    /** 本机局域网地址和网段长度（先找 Wi‑Fi） */
+    private static Object[] localAddr() {
         try {
             List<NetworkInterface> ifs = Collections.list(NetworkInterface.getNetworkInterfaces());
-            // 先找 Wi‑Fi（wlan），再找其他私有地址
             for (int pass = 0; pass < 2; pass++) {
                 for (NetworkInterface ni : ifs) {
                     if (!ni.isUp() || ni.isLoopback()) continue;
                     if (pass == 0 && !ni.getName().startsWith("wlan")) continue;
-                    for (InetAddress a : Collections.list(ni.getInetAddresses())) {
-                        if (a instanceof Inet4Address && isLan(a.getHostAddress())) return a.getHostAddress();
+                    for (InterfaceAddress ia : ni.getInterfaceAddresses()) {
+                        InetAddress a = ia.getAddress();
+                        if (a instanceof Inet4Address && isLan(a.getHostAddress()))
+                            return new Object[]{a.getHostAddress(), (int) ia.getNetworkPrefixLength()};
                     }
                 }
             }
         } catch (Exception ignored) { }
-        return "";
+        return new Object[]{"", 24};
     }
 
-    /** 换皮肤时状态栏、导航栏跟着变色（darkIcons：浅色背景用深色图标） */
-    @JavascriptInterface
-    public void setBars(String color, boolean darkIcons) {
-        act.runOnUiThread(() -> {
-            try {
-                int c = android.graphics.Color.parseColor(color);
-                android.view.Window w = act.getWindow();
-                w.setStatusBarColor(c);
-                w.setNavigationBarColor(c);
-                android.view.View d = w.getDecorView();
-                int f = d.getSystemUiVisibility();
-                f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
-                if (android.os.Build.VERSION.SDK_INT >= 26)
-                    f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
-                d.setSystemUiVisibility(f);
-            } catch (Exception ignored) { }
-        });
-    }
+    private static String localIp() { return (String) localAddr()[0]; }
 
     @JavascriptInterface
     public String lanIp() { return localIp(); }
 
-    /** 这个地址上是不是晴窗：打开首页，标题或内容里有「晴窗」 */
-    private static boolean isHub(String host, int port, int timeout) {
+    /** 同网段所有地址（/24 以上按实际网段，最多 1024 个） */
+    private static List<String> hosts() {
+        Object[] la = localAddr();
+        String me = (String) la[0];
+        List<String> out = new ArrayList<>();
+        if (me.isEmpty()) return out;
+        int prefix = Math.max(22, Math.min(30, (Integer) la[1]));
+        String[] p = me.split("\\.");
+        long ip = (Long.parseLong(p[0]) << 24) | (Long.parseLong(p[1]) << 16) | (Long.parseLong(p[2]) << 8) | Long.parseLong(p[3]);
+        long mask = (0xFFFFFFFFL << (32 - prefix)) & 0xFFFFFFFFL, net = ip & mask, n = 1L << (32 - prefix);
+        // 离自己近的先扫
+        List<Long> all = new ArrayList<>();
+        for (long i = 1; i < n - 1; i++) if (net + i != ip) all.add(net + i);
+        all.sort((x, y) -> Long.compare(Math.abs(x - ip), Math.abs(y - ip)));
+        for (long v : all) out.add(((v >> 24) & 255) + "." + ((v >> 16) & 255) + "." + ((v >> 8) & 255) + "." + (v & 255));
+        return out;
+    }
+
+    /** 0：没人；1：在线但端口关着（连接被拒绝）；2：端口开着 */
+    private static int probe(String host, int port, int timeout) {
+        try (Socket s = new Socket()) {
+            s.connect(new InetSocketAddress(host, port), timeout);
+            return 2;
+        } catch (ConnectException e) {
+            return 1;
+        } catch (Exception e) {
+            return 0;
+        }
+    }
+
+    /** 打开网页，返回 {是不是晴窗, 标题}；不是网页返回 null */
+    private static Object[] page(String host, int port, int timeout) {
         HttpURLConnection c = null;
         try {
             c = (HttpURLConnection) new URL("http://" + host + ":" + port + "/").openConnection();
             c.setConnectTimeout(timeout);
             c.setReadTimeout(timeout * 3);
             c.setInstanceFollowRedirects(true);
-            if (c.getResponseCode() >= 400) return false;
-            try (InputStream in = c.getInputStream()) {
-                byte[] buf = new byte[96 * 1024];
-                int n = 0, r;
-                while (n < buf.length && (r = in.read(buf, n, buf.length - n)) > 0) n += r;
-                String s = new String(buf, 0, n, StandardCharsets.UTF_8);
-                return s.contains("晴窗") || s.contains("ubuntu_hub");
+            int code = c.getResponseCode();
+            InputStream in = code >= 400 ? c.getErrorStream() : c.getInputStream();
+            String s = "";
+            if (in != null) {
+                try (InputStream i2 = in) {
+                    byte[] buf = new byte[96 * 1024];
+                    int n = 0, r;
+                    while (n < buf.length && (r = i2.read(buf, n, buf.length - n)) > 0) n += r;
+                    s = new String(buf, 0, n, StandardCharsets.UTF_8);
+                }
             }
+            String low = s.toLowerCase(Locale.ROOT);
+            boolean hub = code < 400 && (s.contains("晴窗") || s.contains("Ubuntu 工具台") || s.contains("Ubuntu工具台")
+                    || low.contains("ubuntu_hub") || low.contains("qingchuang"));
+            Matcher m = TITLE.matcher(s);
+            String title = m.find() ? m.group(1).trim() : (c.getHeaderField("Server") != null ? c.getHeaderField("Server") : "网页服务");
+            return new Object[]{hub, title.isEmpty() ? "网页服务" : title};
         } catch (Exception e) {
-            return false;
+            return null;
         } finally {
             if (c != null) c.disconnect();
         }
     }
 
-    private static boolean open(String host, int port, int timeout) {
-        try (Socket s = new Socket()) {
-            s.connect(new InetSocketAddress(host, port), timeout);
-            return true;
-        } catch (Exception e) {
-            return false;
+    // ---------- 扫描 ----------
+    private final Map<String, String> services = new ConcurrentHashMap<>();
+    private final Set<String> alive = ConcurrentHashMap.newKeySet();
+    private final Set<String> likely = ConcurrentHashMap.newKeySet();   // 像 Ubuntu 的机器
+    private final AtomicReference<String> hit = new AtomicReference<>(null);
+
+    private void progress(double p, String text) {
+        js("window.qcScanProgress&&window.qcScanProgress(" + p + "," + q(text) + ")");
+    }
+
+    private void sendServices() {
+        JSONArray a = new JSONArray();
+        for (Map.Entry<String, String> e : new LinkedHashMap<>(services).entrySet()) {
+            JSONObject o = new JSONObject();
+            try { o.put("addr", e.getKey()); o.put("title", e.getValue()); } catch (Exception ignored) { }
+            a.put(o);
         }
+        js("window.qcScanServices&&window.qcScanServices(" + a + ")");
+    }
+
+    /** 试一个地址：是晴窗就记下并返回 true；是别的网页服务也记下来 */
+    private boolean tryAddr(String host, int port, int timeout) {
+        Object[] pg = page(host, port, timeout);
+        if (pg == null) return false;
+        if ((Boolean) pg[0]) { hit.compareAndSet(null, host + ":" + port); return true; }
+        services.put(host + ":" + port, (String) pg[1]);
+        return false;
     }
 
     /**
-     * 扫描：① 上次找到的地址 ② 同网段 1–254 × 常见端口（先 TCP 探一下，开着的再看是不是晴窗）。
-     * prefPort：用户手动填过的端口，优先试。
+     * prefPort：用户填过的端口；last：上次的地址；deep：直接做深度扫描。
      */
     @JavascriptInterface
-    public void scan(String prefPort, String last) {
+    public void scan(String prefPort, String last, boolean deep) {
         if (!scanning.compareAndSet(false, true)) return;
         new Thread(() -> {
             String found = null;
             try {
+                services.clear(); alive.clear(); likely.clear(); hit.set(null);
                 if (last != null && last.contains(":")) {
+                    progress(0.02, "正在连接上次的 " + last + "…");
                     String[] hp = last.split(":");
-                    try { if (isHub(hp[0], Integer.parseInt(hp[1]), 1200)) found = last; } catch (Exception ignored) { }
+                    try { if (tryAddr(hp[0], Integer.parseInt(hp[1]), 1500)) found = hit.get(); } catch (Exception ignored) { }
                 }
-                if (found == null) found = sweep(prefPort);
+                if (found == null) { nsd(); found = hit.get(); }
+                if (found == null) { sweep(prefPort); found = hit.get(); }
+                // 自动只深扫「像 Ubuntu」的机器；用户点了深度扫描才把所有在线机器都扫一遍
+                if (found == null && (deep || !likely.isEmpty())) { deepScan(deep); found = hit.get(); }
+            } catch (Exception ignored) {
             } finally {
                 scanning.set(false);
+                if (found == null) sendServices();
                 js("window.qcScanResult&&window.qcScanResult(" + q(found) + ")");
             }
         }, "qc-scan").start();
     }
 
-    private String sweep(String prefPort) {
-        String me = localIp();
-        if (me.isEmpty()) return null;
-        String pre = me.substring(0, me.lastIndexOf('.') + 1);
+    /** ② mDNS 服务发现：4 秒内收集 _http._tcp、_workstation._tcp、_ssh._tcp */
+    private void nsd() {
+        progress(0.05, "第 1 步：问局域网里谁在提供网页（mDNS）…");
+        NsdManager nm = (NsdManager) act.getSystemService(Context.NSD_SERVICE);
+        if (nm == null) return;
+        List<NsdServiceInfo> seen = Collections.synchronizedList(new ArrayList<>());
+        List<NsdManager.DiscoveryListener> ls = new ArrayList<>();
+        for (String type : new String[]{"_http._tcp.", "_workstation._tcp.", "_ssh._tcp."}) {
+            NsdManager.DiscoveryListener l = new NsdManager.DiscoveryListener() {
+                public void onStartDiscoveryFailed(String t, int e) { }
+                public void onStopDiscoveryFailed(String t, int e) { }
+                public void onDiscoveryStarted(String t) { }
+                public void onDiscoveryStopped(String t) { }
+                public void onServiceFound(NsdServiceInfo s) { seen.add(s); }
+                public void onServiceLost(NsdServiceInfo s) { }
+            };
+            try { nm.discoverServices(type, NsdManager.PROTOCOL_DNS_SD, l); ls.add(l); } catch (Exception ignored) { }
+        }
+        try { Thread.sleep(4000); } catch (InterruptedException ignored) { }
+        for (NsdManager.DiscoveryListener l : ls) try { nm.stopServiceDiscovery(l); } catch (Exception ignored) { }
+
+        // 逐个解析出 IP 和端口（老接口一次只能解析一个）
+        List<NsdServiceInfo> list;
+        synchronized (seen) { list = new ArrayList<>(seen); }
+        for (NsdServiceInfo s : list) {
+            if (hit.get() != null) return;
+            final Object lock = new Object();
+            final NsdServiceInfo[] res = {null};
+            try {
+                nm.resolveService(s, new NsdManager.ResolveListener() {
+                    public void onResolveFailed(NsdServiceInfo i, int e) { synchronized (lock) { lock.notifyAll(); } }
+                    public void onServiceResolved(NsdServiceInfo i) { res[0] = i; synchronized (lock) { lock.notifyAll(); } }
+                });
+                synchronized (lock) { lock.wait(2500); }
+            } catch (Exception ignored) { }
+            NsdServiceInfo r = res[0];
+            if (r == null || r.getHost() == null) continue;
+            String h = r.getHost().getHostAddress();
+            if (h == null || !isLan(h)) continue;
+            alive.add(h);
+            String nm2 = (s.getServiceName() + " " + s.getServiceType()).toLowerCase(Locale.ROOT);
+            if (nm2.contains("ubuntu") || nm2.contains("linux") || nm2.contains("_ssh") || nm2.contains("_workstation")) likely.add(h);
+            if (s.getServiceType().contains("_http")) tryAddr(h, r.getPort(), 1500);
+        }
+    }
+
+    /** ③ 全网段 × 常用端口，所有组合一起并发 */
+    private void sweep(String prefPort) {
+        List<String> hs = hosts();
+        if (hs.isEmpty()) return;
         Set<Integer> ports = new LinkedHashSet<>();
         try { if (prefPort != null && !prefPort.isEmpty()) ports.add(Integer.parseInt(prefPort)); } catch (Exception ignored) { }
         for (int p : PORTS) ports.add(p);
+        ports.add(22);   // SSH：用来判断「像 Ubuntu」
         List<Integer> pl = new ArrayList<>(ports);
 
-        ExecutorService ex = Executors.newFixedThreadPool(96);
-        AtomicBoolean done = new AtomicBoolean(false);
-        AtomicInteger finished = new AtomicInteger(0);
-        final String[] hit = {null};
-        int total = 254;
-        for (int i = 1; i <= 254; i++) {
-            final String host = pre + i;
-            ex.execute(() -> {
-                try {
-                    if (done.get() || host.equals(me)) return;
-                    for (int p : pl) {
-                        if (done.get()) return;
-                        if (open(host, p, 280) && isHub(host, p, 1500)) {
-                            synchronized (hit) { if (hit[0] == null) hit[0] = host + ":" + p; }
-                            done.set(true);
-                            return;
+        int total = hs.size() * pl.size();
+        AtomicInteger done = new AtomicInteger(0);
+        ExecutorService ex = Executors.newFixedThreadPool(256);
+        for (int p : pl) {
+            for (String h : hs) {
+                ex.execute(() -> {
+                    try {
+                        if (hit.get() != null) return;
+                        int st = probe(h, p, 300);
+                        if (st >= 1) alive.add(h);
+                        if (st == 2) {
+                            if (p == 22) likely.add(h);
+                            else tryAddr(h, p, 1500);
                         }
+                    } finally {
+                        int d = done.incrementAndGet();
+                        if (d % 400 == 0)
+                            progress(0.1 + 0.55 * d / total, "第 2 步：扫 " + hs.size() + " 个地址 × " + pl.size() + " 个常用端口 · 在线 " + alive.size() + " 台");
                     }
-                } finally {
-                    int f = finished.incrementAndGet();
-                    if (f % 16 == 0) js("window.qcScanProgress&&window.qcScanProgress(" + (f / (double) total) + ")");
-                }
-            });
+                });
+            }
         }
         ex.shutdown();
-        try { ex.awaitTermination(90, TimeUnit.SECONDS); } catch (InterruptedException ignored) { }
-        ex.shutdownNow();
-        return hit[0];
+        try {
+            while (!ex.awaitTermination(500, TimeUnit.MILLISECONDS)) if (hit.get() != null) { ex.shutdownNow(); break; }
+        } catch (InterruptedException ignored) { }
+    }
+
+    /** ④ 深度扫描：最像 Ubuntu 的 2 台扫全部端口，其他在线机器（最多 6 台）扫 1024–20000 */
+    private void deepScan(boolean userAsked) {
+        if (alive.isEmpty()) {
+            // 什么都没扫到（可能防火墙全挡了）：至少把网关以外最近的几台当候选
+            return;
+        }
+        // 机器名带 ubuntu / linux 的也算像
+        ExecutorService nameEx = Executors.newFixedThreadPool(16);
+        for (String h : alive) nameEx.execute(() -> {
+            try {
+                String n = InetAddress.getByName(h).getCanonicalHostName().toLowerCase(Locale.ROOT);
+                if (n.contains("ubuntu") || n.contains("linux") || n.contains("mini") || n.contains("pc")) likely.add(h);
+            } catch (Exception ignored) { }
+        });
+        nameEx.shutdown();
+        try { nameEx.awaitTermination(4, TimeUnit.SECONDS); } catch (InterruptedException ignored) { }
+
+        List<String> order = new ArrayList<>();
+        for (String h : likely) if (!h.endsWith(".1")) order.add(h);
+        if (userAsked) for (String h : alive) if (!order.contains(h) && !h.endsWith(".1")) order.add(h);   // .1 一般是路由器
+        if (order.isEmpty()) return;
+        int full = Math.min(2, order.size()), max = Math.min(userAsked ? 8 : 6, order.size());
+
+        List<String[]> jobs = new ArrayList<>();
+        for (int i = 0; i < max; i++) {
+            String h = order.get(i);
+            int from = i < full ? 1 : 1024, to = i < full ? 65535 : 20000;
+            jobs.add(new String[]{h, String.valueOf(from), String.valueOf(to)});
+        }
+        long total = 0;
+        for (String[] j : jobs) total += Integer.parseInt(j[2]) - Integer.parseInt(j[1]) + 1;
+        final long T = total;
+        AtomicInteger done = new AtomicInteger(0);
+        ExecutorService ex = Executors.newFixedThreadPool(300);
+        for (String[] j : jobs) {
+            String h = j[0];
+            int from = Integer.parseInt(j[1]), to = Integer.parseInt(j[2]);
+            for (int p = from; p <= to; p++) {
+                final int port = p;
+                ex.execute(() -> {
+                    try {
+                        if (hit.get() != null) return;
+                        if (probe(h, port, 220) == 2 && port != 22) tryAddr(h, port, 1500);
+                    } finally {
+                        int d = done.incrementAndGet();
+                        if (d % 3000 == 0)
+                            progress(0.65 + 0.34 * d / T, "第 3 步：深度扫描 " + jobs.size() + " 台在线机器的全部端口…");
+                    }
+                });
+            }
+        }
+        ex.shutdown();
+        try {
+            while (!ex.awaitTermination(500, TimeUnit.MILLISECONDS)) if (hit.get() != null) { ex.shutdownNow(); break; }
+        } catch (InterruptedException ignored) { }
     }
 
     /** 手动填的地址：看看是不是晴窗 */
@@ -203,8 +379,7 @@ public class QcBridge {
             try {
                 String[] hp = addr.split(":");
                 int port = hp.length > 1 ? Integer.parseInt(hp[1]) : 8080;
-                ok = open(hp[0], port, 1500) && isHub(hp[0], port, 2500);
-                if (!ok) ok = open(hp[0], port, 1500);   // 端口开着但认不出：也让用户打开试试
+                ok = probe(hp[0], port, 1500) == 2;   // 端口开着就让用户打开（认不出也能用）
             } catch (Exception ignored) { }
             js("window.qcCheckResult&&window.qcCheckResult(" + q(addr) + "," + ok + ")");
         }, "qc-check").start();
@@ -234,6 +409,25 @@ public class QcBridge {
         if (i == null) return false;
         act.runOnUiThread(() -> act.startActivity(i));
         return true;
+    }
+
+    /** 换皮肤时状态栏、导航栏跟着变色（darkIcons：浅色背景用深色图标） */
+    @JavascriptInterface
+    public void setBars(String color, boolean darkIcons) {
+        act.runOnUiThread(() -> {
+            try {
+                int c = android.graphics.Color.parseColor(color);
+                android.view.Window w = act.getWindow();
+                w.setStatusBarColor(c);
+                w.setNavigationBarColor(c);
+                android.view.View d = w.getDecorView();
+                int f = d.getSystemUiVisibility();
+                f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+                if (android.os.Build.VERSION.SDK_INT >= 26)
+                    f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+                d.setSystemUiVisibility(f);
+            } catch (Exception ignored) { }
+        });
     }
 
     /** 电量、存储、内存、网络 */
