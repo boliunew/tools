@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-15T08:56:10Z",
- "date": "2026-12-15",
+ "generated": "2026-12-16T19:57:28Z",
+ "date": "2026-12-16",
  "engine": "edge",
- "total": 448.1,
- "short": 277.2,
+ "total": 508.1,
+ "short": 292.6,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612150055",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612161156",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月15日 星期二",
-   "dur": 9.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612150055",
+   "sub": "12月16日 星期三",
+   "dur": 10.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "今天是12月15日，星期二。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "一周过半了。这里是你的通勤电台。今天是12月16日，星期三，方向盘上的下一首可以随时跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 72°/49°F",
-   "dur": 29.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612150055",
+   "sub": "Upland 晴 73°/47°F",
+   "dur": 29.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏49度，10摄氏度，体感43度。傍晚5点下班大约华氏63度，17摄氏度，体感56度。白天最高72度，约22摄氏度；最低49度。基本不会下雨。白天空气质量良好，指数最高35。今天日落时间是傍晚4点42分。"
+     "t": "Upland今天晴。早上7点出门大约华氏49度，10摄氏度，体感42度。傍晚5点下班大约华氏63度，17摄氏度，体感56度。白天最高73度，约23摄氏度；最低47度。基本不会下雨。白天空气质量中等，指数最高54。今天日落时间是傍晚4点43分。"
     }
    ]
   },
@@ -38,41 +38,41 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "防守",
-   "dur": 34.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612150055",
+   "dur": 35.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月11日收盘。标普500 ETF 上涨0.2%，纳指100 ETF 上涨1.3%。恐慌指数VIX 23.2，偏高，市场有点紧张。标普成分股里，42%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
+     "t": "先看大盘，数据截至美股12月14日收盘。标普500 ETF 下跌1.1%，纳指100 ETF 下跌1.4%。恐慌指数VIX 24.6，偏高，市场有点紧张。标普成分股里，站上50日均线的只占37%。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "30 个候选",
-   "dur": 64.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612150055",
+   "sub": "21 个候选",
+   "dur": 65.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天30个候选，评分最高的是Moderna，代码 M R N A。不想听细节可以按下一首。"
+     "t": "股票池今天21个候选，评分最高的是Moderna，代码 M R N A。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了500只股票，其中RSI2 超跌反弹12个，回踩金坑12个，血筹码4个，强势新高2个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中RSI2 超跌反弹12个，血筹码6个，回踩金坑2个，强势新高1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Moderna，代码 M R N A，RSI2 超跌反弹信号，收盘价235.11美元，止损参考191.54。"
+     "t": "第1，Moderna，代码 M R N A，RSI2 超跌反弹信号，收盘价227.18美元，止损参考184.57。"
     },
     {
      "lang": "zh",
-     "t": "第2，SharkNinja，代码 S N，RSI2 超跌反弹信号，收盘价241.23美元，止损参考217.68。"
+     "t": "第2，SharkNinja，代码 S N，RSI2 超跌反弹信号，收盘价239.26美元，止损参考215.63。"
     },
     {
      "lang": "zh",
-     "t": "第3，Agilent Technologies，代码 A，RSI2 超跌反弹信号，收盘价176.13美元，止损参考164.08。"
+     "t": "第3，Idexx Laboratories，代码 I D X X，RSI2 超跌反弹信号，收盘价692.53美元，止损参考644.57。"
     },
     {
      "lang": "zh",
@@ -83,26 +83,30 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "1 件大事",
-   "dur": 13.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612150055",
+   "sub": "2 件大事",
+   "dur": 27.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "今天，有1家大公司发财报。"
+     "t": "明天，有2家大公司发财报。"
     },
     {
      "lang": "zh",
-     "t": "BHP，代码 B H P，发财报。期权定价波动正负3.6%。标签：样本不足。"
+     "t": "Micron Technology，代码 M U，盘后发财报。期权定价波动正负8.3%。标签：大波动、利好出尽型、已提前炒作。"
+    },
+    {
+     "lang": "zh",
+     "t": "Accenture，代码 A C N，盘前发财报。期权定价波动正负9.4%。标签：利好出尽型。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "BBC · NPR · Al Jazeera",
-   "dur": 90.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612150055",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 85.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
@@ -110,48 +114,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，国际，难度B2。大意是：中国地震已造成61人死亡，救援人员在严寒天气中搜寻幸存者。"
+     "t": "第1条，来自BBC，国际，难度B2。大意是：美国特使库什纳和维特科夫出席俄乌囚犯交换活动。"
     },
     {
      "lang": "en",
-     "t": "China earthquake kills 61 as rescuers search for survivors in freezing weather"
+     "t": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap"
     },
     {
      "lang": "en",
-     "t": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+     "t": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自NPR，综合，难度B2。大意是：宇宙射线中子传感器听起来像是科幻小说里的东西。它们是真实存在的，对人类来说是一大福音。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：巴勒斯坦人担心亲人被困在以色列的加沙“黄线”后方。"
     },
     {
      "lang": "en",
-     "t": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans"
+     "t": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’"
     },
     {
      "lang": "en",
-     "t": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought."
+     "t": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：中国西北部发生地震，造成至少39人死亡。"
+     "t": "第3条，来自NPR，综合，难度B2。大意是：最高法院驳回华盛顿州一名青少年提出的禁止跨性别运动员参加校园体育运动的请求。"
     },
     {
      "lang": "en",
-     "t": "Earthquake in northwest China kills at least 39"
+     "t": "Supreme Court denies Washington teen's request to ban trans athletes in school sports"
     },
     {
      "lang": "en",
-     "t": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings."
+     "t": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "device · el hotel",
-   "dur": 30.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612150055",
+   "sub": "engineer · el primo",
+   "dur": 32.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
@@ -159,15 +163,15 @@
     },
     {
      "lang": "en",
-     "t": "device"
+     "t": "engineer"
     },
     {
      "lang": "zh",
-     "t": "意思是：设备。拼写是："
+     "t": "意思是：工程师。拼写是："
     },
     {
      "lang": "en",
-     "t": "d, e, v, i, c, e"
+     "t": "e, n, g, i, n, e, e, r"
     },
     {
      "lang": "zh",
@@ -175,7 +179,7 @@
     },
     {
      "lang": "en",
-     "t": "device"
+     "t": "engineer"
     },
     {
      "lang": "zh",
@@ -183,15 +187,15 @@
     },
     {
      "lang": "es",
-     "t": "el hotel"
+     "t": "el primo"
     },
     {
      "lang": "zh",
-     "t": "意思是：酒店。跟着读一遍。"
+     "t": "意思是：堂兄弟，表兄弟。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el hotel"
+     "t": "el primo"
     }
    ]
   },
@@ -199,8 +203,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "口头禅",
-   "dur": 12.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612150055",
+   "dur": 12.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
@@ -208,15 +212,15 @@
     },
     {
      "lang": "en",
-     "t": "Anyway"
+     "t": "I'll take it from here"
     },
     {
      "lang": "zh",
-     "t": "意思是：总之；不管怎样"
+     "t": "意思是：接下来交给我"
     },
     {
      "lang": "en",
-     "t": "Anyway"
+     "t": "I'll take it from here"
     }
    ],
    "opt": true
@@ -224,61 +228,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "对讲机用语",
-   "dur": 62.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612150055",
+   "sub": "报柜号/拼字母",
+   "dur": 72.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：对讲机用语。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：报柜号/拼字母。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "再说一遍？"
+     "t": "J、L、V"
     },
     {
      "lang": "en",
-     "t": "Say again?"
+     "t": "J as in Juliett, L as in Lima, V as in Victor."
     },
     {
      "lang": "en",
-     "t": "Say again?"
+     "t": "J as in Juliett, L as in Lima, V as in Victor."
     },
     {
      "lang": "zh",
-     "t": "你声音断断续续的。"
+     "t": "W、Z"
     },
     {
      "lang": "en",
-     "t": "You're breaking up."
+     "t": "W as in Whiskey, Z as in Zulu."
     },
     {
      "lang": "en",
-     "t": "You're breaking up."
+     "t": "W as in Whiskey, Z as in Zulu."
     },
     {
      "lang": "zh",
-     "t": "听得很清楚。"
+     "t": "校验码是 3。"
     },
     {
      "lang": "en",
-     "t": "Loud and clear."
+     "t": "The check digit is three."
     },
     {
      "lang": "en",
-     "t": "Loud and clear."
+     "t": "The check digit is three."
     },
     {
      "lang": "zh",
-     "t": "Mark，我是 Steve，收到吗？"
+     "t": "我给你复述一遍。"
     },
     {
      "lang": "en",
-     "t": "Mark, this is Steve. Do you copy?"
+     "t": "Let me read that back to you."
     },
     {
      "lang": "en",
-     "t": "Mark, this is Steve. Do you copy?"
+     "t": "Let me read that back to you."
     },
     {
      "lang": "zh",
@@ -290,13 +294,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "车窗起雾马上除",
-   "dur": 15.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612150055",
+   "sub": "纳帕谷（Napa Valley）",
+   "dur": 18.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：车窗起雾马上除。早上、下雨天看不清路。做法：打开前挡风除雾档，同时开 A/C；关掉内循环，用外循环；后窗按后除雾按钮。"
+     "t": "今日一招：纳帕谷（Napa Valley）。美国最有名的葡萄酒产区。做法：从 Upland 开车约 7 小时，可和旧金山一起安排；很多酒庄品酒需要预约，以官网为准；秋季收获季风景最美，也最贵最挤。"
     }
    ],
    "opt": true
@@ -304,13 +308,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1906 · 1944 · 2014",
-   "dur": 26.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612150055",
+   "sub": "1919 · 1989 · 1997",
+   "dur": 29.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1906年，大北方、皮卡迪利及布朗普顿铁路正式通车，这是一条全长14.17公里、连接伦敦哈默史密斯与芬斯伯里公园的深层地下铁路。1944年，美国建立五星上将军衔。2014年，中国大陆长达18年的冤案呼格吉勒图案被平反。"
+     "t": "历史上的今天。1919年，香港华仁书院由耶稣会创立。1989年，中国民航（当时北京管理局已改组为中国国际航空）一架由北京飞往纽约的客机被骑劫迫降日本福冈。1997年，日本电视节目《神奇宝贝》中的节目画面造成了685名儿童出现类似癫痫发作的症状，此为3D龙事件。"
     }
    ],
    "opt": true
@@ -318,21 +322,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "南乡子·送述古",
-   "dur": 53.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612150055",
+   "sub": "满庭芳·蜗角虚名",
+   "dur": 83.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：南乡子·送述古。写于1074年，他37岁，在杭州（送别至临平）。"
+     "t": "读一首苏轼：满庭芳·蜗角虚名。写于1082年，他45岁，在黄州。"
     },
     {
      "lang": "zh",
-     "t": "回首乱山横，不见居人只见城。谁似临平山上塔，亭亭，迎客西来送客行。归路晚风清，一枕初寒梦不成。今夜残灯斜照处，荧荧，秋雨晴时泪不晴。"
+     "t": "蜗角虚名，蝇头微利，算来著甚干忙。事皆前定，谁弱又谁强。且趁闲身未老，尽放我、些子疏狂。百年里，浑教是醉，三万六千场。思量。能几许，忧愁风雨，一半相妨。又何须，抵死说短论长。幸对清风皓月，苔茵展、云幕高张。江南好，千钟美酒，一曲满庭芳。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：回头望去，只见群山纵横，看不见城里的人，只看得见城郭。谁能像临平山上的那座塔一样，高高耸立着，迎接客人西来，又目送客人离去？回去的路上晚风清凉，躺下时初秋的寒意让我难以入梦。今夜残灯斜照之处，灯光微微闪烁，秋雨已经停了，我的泪却还没有停。"
+     "t": "白话意思是：那些像蜗牛触角一样渺小的名声，像苍蝇头一样微薄的利益，算起来何必为它们白白奔忙。事情都是命中注定的，谁弱谁强又有什么好争。暂且趁着清闲、身体还没老，放任我一点疏狂吧。人生百年，全让它都在醉中度过，也不过三万六千场。细想一想，一生能有多少日子，其中忧愁和风雨就占去了一半。又何必总是拼命地议论别人的长短。幸好还有清风明月，青苔铺开像褥垫，云彩高张像帷幕。江南真好，有千杯美酒，再唱一曲《满庭芳》。"
     }
    ],
    "opt": true
@@ -341,12 +345,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612150055",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612161156",
    "text": [
     {
      "lang": "zh",
-     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
