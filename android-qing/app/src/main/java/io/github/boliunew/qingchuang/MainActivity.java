@@ -91,6 +91,12 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setLoadWithOverviewMode(true);
         s.setUseWideViewPort(true);
+        // 和浏览器一样：能开新窗口（window.open / target=_blank）、双指缩放
+        s.setSupportMultipleWindows(true);
+        s.setJavaScriptCanOpenWindowsAutomatically(true);
+        s.setBuiltInZoomControls(true);
+        s.setDisplayZoomControls(false);
+        s.setTextZoom(100);
         CookieManager.getInstance().setAcceptCookie(true);
 
         web.addJavascriptInterface(new QcBridge(this), "QcNative");
@@ -114,11 +120,47 @@ public class MainActivity extends Activity {
             @Override
             public void onPageFinished(WebView v, String url) {
                 Uri u = Uri.parse(url);
-                homeBtn.setVisibility(HOST.equals(u.getHost()) ? View.GONE : View.VISIBLE);
+                boolean home = HOST.equals(u.getHost());
+                homeBtn.setVisibility(home ? View.GONE : View.VISIBLE);
+                // 晴窗里用脚本生成的文件（blob:/data: 下载）浏览器能存，WebView 默认存不了：接管下来存进「下载/晴窗」
+                if (!home) v.evaluateJavascript(DL_HOOK, null);
             }
         });
 
         web.setWebChromeClient(new WebChromeClient() {
+            /** window.open / target=_blank：局域网和首页在 App 里打开，别的网站交给浏览器 */
+            @Override
+            public boolean onCreateWindow(WebView v, boolean dialog, boolean user, android.os.Message msg) {
+                WebView tmp = new WebView(MainActivity.this);
+                tmp.setWebViewClient(new WebViewClient() {
+                    @Override
+                    public boolean shouldOverrideUrlLoading(WebView t, WebResourceRequest r) {
+                        Uri u = r.getUrl();
+                        String h = u.getHost() == null ? "" : u.getHost();
+                        if (HOST.equals(h) || QcBridge.isLan(h)) web.loadUrl(u.toString());
+                        else try { startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (ActivityNotFoundException ignored) { }
+                        t.destroy();
+                        return true;
+                    }
+                });
+                WebView.WebViewTransport tr = (WebView.WebViewTransport) msg.obj;
+                tr.setWebView(tmp);
+                msg.sendToTarget();
+                return true;
+            }
+
+            /** 视频全屏 */
+            @Override
+            public void onShowCustomView(View view, CustomViewCallback cb) {
+                if (fullView != null) { cb.onCustomViewHidden(); return; }
+                fullView = view; fullCb = cb;
+                ((FrameLayout) getWindow().getDecorView()).addView(view, new FrameLayout.LayoutParams(-1, -1));
+                web.setVisibility(View.GONE);
+            }
+
+            @Override
+            public void onHideCustomView() { exitFull(); }
+
             @Override
             public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback cb) {
                 boolean ok = checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
@@ -170,6 +212,29 @@ public class MainActivity extends Activity {
         else requestPermissions(new String[]{Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION}, REQ_PERMS);
     }
 
+    private View fullView;
+    private WebChromeClient.CustomViewCallback fullCb;
+
+    private void exitFull() {
+        if (fullView == null) return;
+        ((FrameLayout) getWindow().getDecorView()).removeView(fullView);
+        fullView = null;
+        web.setVisibility(View.VISIBLE);
+        if (fullCb != null) fullCb.onCustomViewHidden();
+        fullCb = null;
+    }
+
+    /** 拦下 blob:/data: 下载链接，分块交给 QcNative.save* 存到「下载/晴窗」 */
+    private static final String DL_HOOK = "(function(){if(window.__qcDl)return;window.__qcDl=1;"
+            + "function save(href,name){fetch(href).then(function(r){return r.blob()}).then(function(b){"
+            + "var N=window.QcNative,id=N.saveStart(name||'晴窗文件',b.type||'');if(!id)return;var CH=786432,i=0;"
+            + "(function next(){if(i>=b.size){N.saveEnd(id);return}var fr=new FileReader();fr.onload=function(){var t=String(fr.result);"
+            + "if(!N.saveChunk(id,t.slice(t.indexOf(',')+1)))return;i+=CH;setTimeout(next,0)};fr.readAsDataURL(b.slice(i,i+CH))})()})}"
+            + "document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;"
+            + "var h=a.getAttribute('href')||'';if(/^(blob:|data:)/i.test(h)){e.preventDefault();e.stopPropagation();save(a.href,a.getAttribute('download')||'')}},true);"
+            + "var oc=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){var h=this.getAttribute('href')||'';"
+            + "if(/^(blob:|data:)/i.test(h)){save(this.href,this.getAttribute('download')||'');return}return oc.apply(this,arguments)};})()";
+
     private void load() {
         if (loaded) return;
         loaded = true;
@@ -204,6 +269,7 @@ public class MainActivity extends Activity {
     /** 返回键：晴窗里先网页后退，退到头回首页；首页再按退出 */
     @Override
     public void onBackPressed() {
+        if (fullView != null) { exitFull(); return; }
         String url = web.getUrl();
         boolean onHome = url == null || url.startsWith(HOME);
         if (onHome) { super.onBackPressed(); return; }

@@ -430,6 +430,67 @@ public class QcBridge {
         });
     }
 
+    // ---------- 晴窗里脚本生成的文件 → 手机「下载/晴窗」 ----------
+    private final Map<String, Object[]> parts = new ConcurrentHashMap<>();
+
+    @JavascriptInterface
+    public String saveStart(String name, String mime) {
+        try {
+            String n = (name == null ? "" : name).replaceAll("[\\\\/:*?\"<>|\\x00-\\x1f]", "_").trim();
+            if (n.isEmpty()) n = "晴窗文件_" + System.currentTimeMillis();
+            java.io.File dir = new java.io.File(act.getCacheDir(), "dl");
+            dir.mkdirs();
+            java.io.File f = java.io.File.createTempFile("part_", ".bin", dir);
+            String id = Long.toString(System.nanoTime(), 36);
+            parts.put(id, new Object[]{f, new java.io.FileOutputStream(f), n, mime == null || mime.isEmpty() ? "application/octet-stream" : mime.split(";")[0]});
+            return id;
+        } catch (Exception e) { return ""; }
+    }
+
+    @JavascriptInterface
+    public boolean saveChunk(String id, String b64) {
+        Object[] p = parts.get(id);
+        if (p == null) return false;
+        try { ((java.io.FileOutputStream) p[1]).write(android.util.Base64.decode(b64, android.util.Base64.DEFAULT)); return true; }
+        catch (Exception e) { parts.remove(id); return false; }
+    }
+
+    @JavascriptInterface
+    public void saveEnd(String id) {
+        Object[] p = parts.remove(id);
+        if (p == null) return;
+        java.io.File f = (java.io.File) p[0];
+        String name = (String) p[2], mime = (String) p[3], msg;
+        try {
+            ((java.io.FileOutputStream) p[1]).close();
+            if (android.os.Build.VERSION.SDK_INT >= 29) {
+                android.content.ContentValues v = new android.content.ContentValues();
+                v.put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, name);
+                v.put(android.provider.MediaStore.MediaColumns.MIME_TYPE, mime);
+                v.put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/晴窗");
+                Uri u = act.getContentResolver().insert(android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
+                try (java.io.InputStream in = new java.io.FileInputStream(f); java.io.OutputStream out = act.getContentResolver().openOutputStream(u)) {
+                    byte[] buf = new byte[1 << 16]; int n;
+                    while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                }
+            } else {
+                java.io.File dir = new java.io.File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "晴窗");
+                dir.mkdirs();
+                try (java.io.InputStream in = new java.io.FileInputStream(f); java.io.OutputStream out = new java.io.FileOutputStream(new java.io.File(dir, name))) {
+                    byte[] buf = new byte[1 << 16]; int n;
+                    while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                }
+            }
+            msg = "⬇️ 已存到「下载/晴窗」：" + name;
+        } catch (Exception e) {
+            msg = "保存失败：" + e.getMessage();
+        } finally {
+            f.delete();
+        }
+        final String m = msg;
+        act.runOnUiThread(() -> android.widget.Toast.makeText(act, m, android.widget.Toast.LENGTH_SHORT).show());
+    }
+
     /** 电量、存储、内存、网络 */
     @JavascriptInterface
     public String info() {
