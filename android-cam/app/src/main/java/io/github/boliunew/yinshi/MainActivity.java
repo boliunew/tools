@@ -9,6 +9,7 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.provider.MediaStore;
 import android.view.KeyEvent;
 import android.view.WindowManager;
 import android.webkit.GeolocationPermissions;
@@ -21,7 +22,10 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
+import androidx.core.content.FileProvider;
 import androidx.webkit.WebViewAssetLoader;
+
+import java.io.File;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -35,12 +39,13 @@ import java.util.List;
 public class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/assets/www/index.html";
-    private static final int REQ_PERMS = 1, REQ_FILE = 2;
+    private static final int REQ_PERMS = 1, REQ_FILE = 2, REQ_CAM = 3;
 
     private WebView web;
     private WebViewAssetLoader loader;
     private ValueCallback<Uri[]> fileCallback;
     private boolean loaded = false;
+    private Uri captureUri;
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -104,6 +109,24 @@ public class MainActivity extends Activity {
             public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams p) {
                 if (fileCallback != null) fileCallback.onReceiveValue(null);
                 fileCallback = cb;
+                // 「用手机相机拍」：打开三星 / 系统相机拍一张全画质照片，拍完交回页面加水印
+                if (p.isCaptureEnabled()) {
+                    try {
+                        File dir = new File(getCacheDir(), "shots");
+                        dir.mkdirs();
+                        File[] old = dir.listFiles();
+                        if (old != null) for (File o : old) o.delete();
+                        File f = new File(dir, "cap_" + System.currentTimeMillis() + ".jpg");
+                        captureUri = FileProvider.getUriForFile(MainActivity.this, getPackageName() + ".files", f);
+                        Intent c = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
+                        c.putExtra(MediaStore.EXTRA_OUTPUT, captureUri);
+                        c.addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                        startActivityForResult(c, REQ_CAM);
+                        return true;
+                    } catch (Exception e) {
+                        captureUri = null;   // 没有相机 App：退回选图
+                    }
+                }
                 Intent i = new Intent(Intent.ACTION_GET_CONTENT);
                 i.addCategory(Intent.CATEGORY_OPENABLE);
                 i.setType("image/*");
@@ -145,6 +168,11 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onActivityResult(int code, int result, Intent data) {
+        if (code == REQ_CAM && fileCallback != null) {
+            fileCallback.onReceiveValue(result == RESULT_OK && captureUri != null ? new Uri[]{captureUri} : null);
+            fileCallback = null;
+            return;
+        }
         if (code != REQ_FILE || fileCallback == null) { super.onActivityResult(code, result, data); return; }
         Uri[] out = null;
         if (result == RESULT_OK && data != null) {

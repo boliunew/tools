@@ -105,7 +105,10 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <label for="sName">👤 拍摄人（可留空）</label>
   <input id="sName">
   <label for="sQ">🖼️ 保存质量</label>
-  <select id="sQ"><option value="0.92">高（推荐）</option><option value="0.8">中（省空间）</option><option value="1">原画</option></select>
+  <select id="sQ"><option value="0.95">高（推荐）</option><option value="0.85">中（省空间）</option><option value="1">原画（文件很大）</option></select>
+  <label for="sShoot">📷 拍照方式</label>
+  <select id="sShoot"><option value="fast">App 内快拍（全分辨率，速度快）</option><option value="system">用手机相机拍（三星 HDR / 夜景，画质最好）</option></select>
+  <div class="gps" id="pxTxt">还没拍照</div>
   <label for="sFmt">🎞️ 视频格式</label>
   <select id="sFmt"><option value="auto">自动（安卓用 WebM，最稳）</option><option value="webm">WebM</option><option value="mp4">MP4（部分安卓手机会卡帧）</option></select>
   <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sAuto" style="width:22px;height:22px;flex:none"> 📥 拍完自动保存</label>
@@ -139,8 +142,9 @@ const STYLES=[
   {k:'classic',n:'🟨 经典'},{k:'card',n:'🃏 卡片'},{k:'line',n:'➖ 简约'},{k:'poem',n:'🍃 文艺'}
 ];
 const WEEK=['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
-let S={title:'现场记录',note:'',place:'',name:'',q:'0.92',style:'classic',auto:true};
+let S={title:'现场记录',note:'',place:'',name:'',q:'0.95',style:'classic',auto:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yinshi')||'{}'))}catch(e){}
+if(!['0.95','0.85','1'].includes(String(S.q)))S.q='0.95';
 const save=()=>{try{localStorage.setItem('yinshi',JSON.stringify(S))}catch(e){}};
 let mode='photo',rec=null,gps=null,facing='environment',stream=null,torch=false,shots=[],cur=-1;
 
@@ -186,7 +190,13 @@ async function startCam(level=0){
 }
 /* 点画面：如果没出画面就重试（用户点击可以解除自动播放限制） */
 $('msg').onclick=()=>{if(!vid.videoWidth||vid.paused){$('msg').innerHTML='<div><b>🌿 正在重新打开相机…</b></div>';startCam(0)}};
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&stream&&vid.paused&&!rec)vid.play().catch(()=>{})});
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden||rec)return;
+  const t=stream&&stream.getVideoTracks()[0];
+  /* 从三星相机或别的 App 回来：相机被系统收走了就重新打开 */
+  if(!t||t.readyState==='ended'||t.muted)startCam(0);
+  else if(vid.paused)vid.play().catch(()=>{});
+});
 $('bFlip').onclick=()=>{facing=facing==='environment'?'user':'environment';torch=false;startCam()};
 $('bTorch').onclick=async()=>{
   const t=stream&&stream.getVideoTracks()[0];
@@ -401,12 +411,36 @@ function stopRec(){
   rec.mr.stop();rec=null;
   $('recb').hidden=true;$('bShot').classList.remove('rec');$('bShot').setAttribute('aria-label','开始录像');$('bFlip').disabled=false;
 }
+/* 全分辨率拍照：ImageCapture.takePhoto 直接从相机拿整张照片（S23 Ultra 约 4000×3000），不行再退回截预览帧 */
+let busy=false;
+async function grabStill(){
+  const t=stream&&stream.getVideoTracks()[0];
+  if(!window.ImageCapture||!t)return null;
+  try{
+    const ic=new ImageCapture(t);
+    const caps=await ic.getPhotoCapabilities().catch(()=>null);
+    const o=caps&&caps.imageWidth&&caps.imageWidth.max?{imageWidth:caps.imageWidth.max,imageHeight:caps.imageHeight.max}:{};
+    const blob=await Promise.race([ic.takePhoto(o),new Promise((_,r)=>setTimeout(()=>r(new Error('timeout')),6000))]);
+    const bmp=await createImageBitmap(blob);
+    /* 比预览帧还小就不用它 */
+    return bmp.width*bmp.height>vid.videoWidth*vid.videoHeight?bmp:null;
+  }catch(e){return null}
+}
 $('bShot').onclick=async()=>{
   if(mode==='video'){rec?stopRec():startRec();return}
-  if(!vid.videoWidth){$('cap').click();return}
+  if(S.shootBy==='system'||!vid.videoWidth){$('cap').click();return}
+  if(busy)return;busy=true;
   const f=$('flash');f.style.opacity=.8;setTimeout(()=>f.style.opacity=0,120);
-  const d=new Date(),b=await compose(vid,vid.videoWidth,vid.videoHeight,facing==='user',d);
-  addShot(b,d);toast('✨ 已拍下，点左下角保存');
+  const d=new Date();
+  try{
+    const still=await grabStill();
+    const b=still?await compose(still,still.width,still.height,facing==='user',d):await compose(vid,vid.videoWidth,vid.videoHeight,facing==='user',d);
+    const px=still?`${still.width}×${still.height}`:`${vid.videoWidth}×${vid.videoHeight}`;
+    addShot(b,d);if(S.auto===false)toast(`✨ 已拍下 · ${px}`);
+    $('pxTxt').textContent='上一张：'+px;
+  }finally{busy=false}
+  /* 拍照后部分手机预览会停，补一下 */
+  if(vid.paused)vid.play().catch(()=>{});
 };
 $('bImp').onclick=()=>$('file').click();
 /* ---------- 快捷键 ---------- */
@@ -417,7 +451,15 @@ document.addEventListener('keydown',e=>{
   else if(k==='v'){setMode(mode==='video'?'photo':'video')}
   else if('1234'.includes(k)&&k){S.style=STYLES[+k-1].k;save();chips();drawLive()}
 });
-$('cap').onchange=$('file').onchange=async e=>{
+/* 用手机自带相机拍的：时间取按下快门的时刻 */
+$('cap').onchange=async e=>{
+  const f=e.target.files[0];e.target.value='';if(!f)return;
+  const d=new Date(),img=await createImageBitmap(f).catch(()=>null);
+  if(!img){toast('⚠️ 读不了这张照片');return}
+  addShot(await compose(img,img.width,img.height,false,d),d);
+  $('pxTxt').textContent=`上一张：${img.width}×${img.height}`;
+};
+$('file').onchange=async e=>{
   for(const f of e.target.files){
     const img=await createImageBitmap(f).catch(()=>null);if(!img)continue;
     const d=new Date(f.lastModified||Date.now());
@@ -452,10 +494,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value});
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value});
   save();drawLive();
 };
 
