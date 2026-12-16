@@ -105,6 +105,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <input id="sName">
   <label for="sQ">🖼️ 保存质量</label>
   <select id="sQ"><option value="0.92">高（推荐）</option><option value="0.8">中（省空间）</option><option value="1">原画</option></select>
+  <label for="sFmt">🎞️ 视频格式</label>
+  <select id="sFmt"><option value="auto">自动（安卓用 WebM，最稳）</option><option value="webm">WebM</option><option value="mp4">MP4（部分安卓手机会卡帧）</option></select>
   <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sAuto" style="width:22px;height:22px;flex:none"> 📥 拍完自动保存</label>
   <div class="gps" id="saveHint">网页版保存在「下载」文件夹，相册的「Download」相簿里能看到</div>
   <div class="row">
@@ -343,38 +345,47 @@ function setMode(m){
   $('bShot').setAttribute('aria-label',m==='video'?'开始录像':'拍照');drawLive();
 }
 $('modes').onclick=e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)};
-const MIMES=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
+/* 安卓上（App 内置浏览器 / Chrome）硬件 MP4 编码在部分机型会卡住第一帧或花屏，默认用 WebM；电脑上用 MP4 */
+const ANDROID=/Android/i.test(navigator.userAgent);
+const MP4=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4'],WEBM=['video/webm;codecs=vp8,opus','video/webm;codecs=vp9,opus','video/webm'];
+function pickMime(){
+  const f=S.vfmt||'auto',order=f==='mp4'?MP4.concat(WEBM):f==='webm'||ANDROID?WEBM.concat(MP4):MP4.concat(WEBM);
+  return order.find(m=>MediaRecorder.isTypeSupported(m))||'';
+}
 async function startRec(){
   if(!vid.videoWidth||!window.MediaRecorder){toast(vid.videoWidth?'此浏览器不支持录像':'🔒 相机未打开，录像需要 localhost 或 https 地址');return}
-  const vw=vid.videoWidth,vh=vid.videoHeight,k=Math.min(1,1920/Math.max(vw,vh));
+  const vw=vid.videoWidth,vh=vid.videoHeight,k=Math.min(1,(ANDROID?1280:1920)/Math.max(vw,vh));
   const w=Math.round(vw*k/2)*2,h=Math.round(vh*k/2)*2,mirror=facing==='user';
-  const cv=document.createElement('canvas');cv.width=w;cv.height=h;const c=cv.getContext('2d');
-  const draw=()=>{if(mirror){c.setTransform(-1,0,0,1,w,0)}c.drawImage(vid,0,0,w,h);c.setTransform(1,0,0,1,0,0);mark(c,w,h,new Date(),true)};
+  /* 画布挂在页面上（看不见），部分安卓浏览器对游离的画布不出新帧 */
+  const cv=document.createElement('canvas');cv.width=w;cv.height=h;
+  cv.style.cssText='position:fixed;left:0;top:0;width:2px;height:2px;opacity:0.01;pointer-events:none;z-index:-1';
+  document.body.appendChild(cv);
+  const c=cv.getContext('2d',{alpha:false});
+  const out=cv.captureStream(30),vt=out.getVideoTracks()[0];
+  const draw=()=>{if(mirror){c.setTransform(-1,0,0,1,w,0)}c.drawImage(vid,0,0,w,h);c.setTransform(1,0,0,1,0,0);mark(c,w,h,new Date(),true);vt&&vt.requestFrame&&vt.requestFrame()};
   draw();
   const poster=cv.toDataURL('image/jpeg',.6);
-  const out=cv.captureStream(30);
   let mic=null;
   try{mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true}});mic.getAudioTracks().forEach(t=>out.addTrack(t))}catch(e){toast('🔇 未获得麦克风，录制无声视频')}
-  const mime=MIMES.find(m=>MediaRecorder.isTypeSupported(m))||'';
-  const mr=new MediaRecorder(out,mime?{mimeType:mime,videoBitsPerSecond:8e6}:{});
+  const mime=pickMime();
+  const mr=new MediaRecorder(out,mime?{mimeType:mime,videoBitsPerSecond:ANDROID?5e6:8e6}:{});
   const chunks=[],d=new Date(),t0=Date.now();
   mr.ondataavailable=e=>e.data.size&&chunks.push(e.data);
   mr.onstop=()=>{
     const type=mr.mimeType||mime||'video/webm',ext=type.includes('mp4')?'mp4':'webm';
     addShot(new Blob(chunks,{type}),d,'video',poster,ext);
-    mic&&mic.getTracks().forEach(t=>t.stop());out.getTracks().forEach(t=>t.stop());
-    toast(`🎬 已录好（${ext.toUpperCase()}），点左下角保存`);
+    mic&&mic.getTracks().forEach(t=>t.stop());out.getTracks().forEach(t=>t.stop());cv.remove();
+    toast(`🎬 已录好（${ext.toUpperCase()}）`);
   };
   rec={mr,draw,t0,timer:setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('recb').textContent=`🔴 ${p2(Math.floor(s/60))}:${p2(s%60)}`},500)};
-  const loop=()=>{if(!rec)return;draw();rec.raf=requestAnimationFrame(loop)};loop();
-  /* 页面在后台时 rAF 停止，用定时器兜底 */
-  rec.bg=setInterval(()=>{if(document.hidden&&rec)draw()},66);
+  /* 用定时器稳定每秒约 30 帧地画（不依赖 rAF） */
+  rec.tick=setInterval(()=>{if(rec)draw()},33);
   mr.start(1000);
   $('recb').textContent='🔴 00:00';$('recb').hidden=false;$('bShot').classList.add('rec');$('bShot').setAttribute('aria-label','停止录像');
   $('bFlip').disabled=true;
 }
 function stopRec(){
-  if(!rec)return;cancelAnimationFrame(rec.raf);clearInterval(rec.timer);clearInterval(rec.bg);
+  if(!rec)return;clearInterval(rec.tick);clearInterval(rec.timer);
   rec.mr.stop();rec=null;
   $('recb').hidden=true;$('bShot').classList.remove('rec');$('bShot').setAttribute('aria-label','开始录像');$('bFlip').disabled=false;
 }
@@ -423,10 +434,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked});
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value});
   save();drawLive();
 };
 
