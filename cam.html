@@ -60,6 +60,21 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
 .empty{color:#8a8677;text-align:center;padding:24px 0}
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 110px);transform:translateX(-50%);background:var(--sage);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.show{opacity:1}
+.ztools{position:absolute;top:10px;left:10px;display:flex;gap:6px;z-index:2}
+.ztools button{min-height:36px;padding:4px 10px;font-size:13px;background:#1d221e99;color:#fff;box-shadow:none;border-radius:18px}
+.ztools button.on{background:var(--accent);color:#2b2a26}
+#zoom{position:absolute;top:56px;left:16px;right:16px;width:auto;z-index:2;accent-color:var(--accent);padding:0;border:0;background:transparent}
+#gridOv{position:absolute;inset:0;pointer-events:none;background:
+ linear-gradient(90deg,transparent calc(33.33% - .5px),#fff8 calc(33.33% - .5px),#fff8 calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),#fff8 calc(66.66% - .5px),#fff8 calc(66.66% + .5px),transparent calc(66.66% + .5px)),
+ linear-gradient(0deg,transparent calc(33.33% - .5px),#fff8 calc(33.33% - .5px),#fff8 calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),#fff8 calc(66.66% - .5px),#fff8 calc(66.66% + .5px),transparent calc(66.66% + .5px))}
+.frow{display:flex;gap:6px;margin-top:6px}
+.frow input{padding:8px 10px}
+.frow .fk{flex:0 0 34%}
+.frow button{flex:none;min-height:40px;padding:4px 10px}
+.sec{font:700 15px "Noto Serif SC",serif;color:var(--sage);margin:18px 0 2px;padding-top:12px;border-top:1px dashed var(--soft)}
+.grid.picking .gi{opacity:.55}
+.grid .gi.sel{opacity:1;outline:3px solid var(--accent);outline-offset:2px;border-radius:12px}
+.grid .gi b{position:absolute;right:6px;top:6px;background:var(--accent);color:#2b2a26;border-radius:10px;font-size:12px;padding:0 7px;pointer-events:none}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .2s}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -78,6 +93,9 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <img id="still" alt="" hidden>
   <canvas id="live"></canvas>
   <div class="msg" id="msg"><div><b>🌿 正在打开相机…</b>若浏览器没弹出授权，请用 https 地址或 localhost 打开本页；<br>也可以点下方「🖼️ 导入」给已有照片加水印。</div></div>
+  <div id="gridOv" hidden></div>
+  <div class="ztools"><button id="bGrid" aria-label="九宫格">▦ 网格</button><button id="bZoom" hidden>🔭 1.0×</button></div>
+  <input type="range" id="zoom" hidden aria-label="变焦">
   <div class="flash" id="flash"></div>
   <div class="recb" id="recb" hidden>🔴 00:00</div>
 </div>
@@ -95,8 +113,13 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
 
 <dialog id="dSet"><form class="sheet" method="dialog" id="fSet">
   <h2>⚙️ 水印内容</h2>
+  <label for="sTpl">📋 模板</label>
+  <select id="sTpl"></select>
   <label for="sTitle">🏷️ 标题</label>
   <input id="sTitle" placeholder="如：现场记录 / 堆场巡检">
+  <label>🧾 字段（左边名称、右边内容；内容留空就不显示）</label>
+  <div id="fRows"></div>
+  <button type="button" id="bAddF" style="margin-top:8px;width:100%">➕ 添加一行</button>
   <label for="sNote">📝 备注（集装箱号、车牌、事项…）</label>
   <textarea id="sNote" rows="2" placeholder="如：MSKU 123456 7 · 3 号门"></textarea>
   <label for="sPlace">📍 地点（自动定位，可手动改）</label>
@@ -104,6 +127,16 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <div class="gps" id="gpsTxt">—</div>
   <label for="sName">👤 拍摄人（可留空）</label>
   <input id="sName">
+  <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sWx" style="width:22px;height:22px;flex:none"> 🌤️ 显示天气、温度、海拔</label>
+  <div class="gps" id="wxTxt">—</div>
+  <label for="sUnit">🌡️ 温度单位</label>
+  <select id="sUnit"><option value="c">摄氏 °C</option><option value="f">华氏 °F</option></select>
+  <div class="sec">🎨 水印样式</div>
+  <label for="sScale">🔍 水印大小</label>
+  <select id="sScale"><option value="0.8">小</option><option value="1">中</option><option value="1.25">大</option><option value="1.5">特大</option></select>
+  <label for="sAlpha">🌫️ 透明度</label>
+  <select id="sAlpha"><option value="1">不透明</option><option value="0.85">稍透明</option><option value="0.7">半透明</option></select>
+  <div class="sec">📷 拍摄与保存</div>
   <label for="sQ">🖼️ 保存质量</label>
   <select id="sQ"><option value="0.95">高（推荐）</option><option value="0.85">中（省空间）</option><option value="1">原画（文件很大）</option></select>
   <label for="sShoot">📷 拍照方式</label>
@@ -122,7 +155,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
 <dialog id="dGal"><div class="sheet">
   <h2>🗂️ 本次拍摄</h2>
   <div class="grid" id="grid"></div>
-  <div class="row"><button id="bSaveAll">💾 全部保存</button><button id="bCloseG">✖️ 关闭</button></div>
+  <div class="gps" id="pzTip" hidden>点选 2～9 张照片，按顺序拼成一张（标题、日期、地点、字段写在顶部）</div>
+  <div class="row"><button id="bPuzzle">🧩 拼图</button><button id="bSaveAll">💾 全部保存</button><button id="bCloseG">✖️ 关闭</button></div>
 </div></dialog>
 
 <dialog id="dView"><div class="sheet">
@@ -142,7 +176,7 @@ const STYLES=[
   {k:'classic',n:'🟨 经典'},{k:'card',n:'🃏 卡片'},{k:'line',n:'➖ 简约'},{k:'poem',n:'🍃 文艺'}
 ];
 const WEEK=['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
-let S={title:'现场记录',note:'',place:'',name:'',q:'0.95',style:'classic',auto:true};
+let S={title:'现场记录',note:'',place:'',name:'',q:'0.95',tpl:'record',fb:{},wx:true,unit:'c',wscale:'1',walpha:'1',style:'classic',auto:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yinshi')||'{}'))}catch(e){}
 if(!['0.95','0.85','1'].includes(String(S.q)))S.q='0.95';
 const save=()=>{try{localStorage.setItem('yinshi',JSON.stringify(S))}catch(e){}};
@@ -152,8 +186,8 @@ function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');cle
 const p2=n=>String(n).padStart(2,'0');
 
 /* ---------- 样式选择 ---------- */
-function chips(){$('chips').innerHTML=STYLES.map(s=>`<button data-k="${s.k}" class="${S.style===s.k?'on':''}">${s.n}</button>`).join('')}
-$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.style=b.dataset.k;save();chips();drawLive()};
+function chips(){$('chips').innerHTML=STYLES.map(s=>`<button data-k="${s.k}" class="${S.style===s.k?'on':''}">${s.n}</button>`).join('')+`<button data-k="__tpl">${TPL[S.tpl].n} ✏️</button>`}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k==='__tpl'){$('bSet').click();return}S.style=b.dataset.k;save();chips();drawLive()};
 
 /* ---------- 相机 ---------- */
 /* 分辨率从高到低依次尝试；某些机型高分辨率会“开了相机但没画面” */
@@ -164,7 +198,24 @@ const CAMS=f=>[
   true
 ];
 let camTry=0,watch=null;
-function camOK(){$('msg').hidden=true;clearTimeout(watch)}
+function camOK(){$('msg').hidden=true;clearTimeout(watch);setupZoom()}
+/* ---------- 变焦 · 网格 ---------- */
+function setupZoom(){
+  const t=stream&&stream.getVideoTracks()[0],c=t&&t.getCapabilities&&t.getCapabilities();
+  const z=$('zoom'),b=$('bZoom');
+  if(!c||!c.zoom||!(c.zoom.max>c.zoom.min)){b.hidden=true;z.hidden=true;return}
+  z.min=c.zoom.min;z.max=c.zoom.max;z.step=c.zoom.step||0.1;
+  const cur=(t.getSettings&&t.getSettings().zoom)||c.zoom.min;z.value=cur;
+  b.textContent=`🔭 ${(+cur).toFixed(1)}×`;b.hidden=false;
+}
+$('bZoom').onclick=()=>{$('zoom').hidden=!$('zoom').hidden;$('bZoom').classList.toggle('on',!$('zoom').hidden)};
+$('zoom').oninput=()=>{
+  const t=stream&&stream.getVideoTracks()[0],v=+$('zoom').value;
+  if(t)t.applyConstraints({advanced:[{zoom:v}]}).catch(()=>{});
+  $('bZoom').textContent=`🔭 ${v.toFixed(1)}×`;
+};
+$('bGrid').onclick=()=>{S.grid=!S.grid;save();$('gridOv').hidden=!S.grid;$('bGrid').classList.toggle('on',!!S.grid)};
+$('gridOv').hidden=!S.grid;$('bGrid').classList.toggle('on',!!S.grid);
 async function startCam(level=0){
   clearTimeout(watch);
   if(stream)stream.getTracks().forEach(t=>t.stop());
@@ -208,7 +259,7 @@ function locate(){
   if(!navigator.geolocation){$('gpsTxt').textContent='此浏览器不支持定位';return}
   $('gpsTxt').textContent='🛰️ 定位中…';
   navigator.geolocation.getCurrentPosition(async p=>{
-    gps={lat:p.coords.latitude,lon:p.coords.longitude,acc:Math.round(p.coords.accuracy)};
+    gps={lat:p.coords.latitude,lon:p.coords.longitude,acc:Math.round(p.coords.accuracy),alt:p.coords.altitude};getWx(true);
     $('gpsTxt').textContent=`${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)} · 精度 ±${gps.acc}m`;
     try{
       const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&lat=${gps.lat}&lon=${gps.lon}&accept-language=zh-CN,en`);
@@ -228,6 +279,60 @@ function locate(){
 }
 $('bLoc').onclick=()=>{S.placeLock=false;locate()};
 
+/* ---------- 模板与字段 ---------- */
+const TPL={
+  record:{n:'📝 现场记录',t:'现场记录',k:['项目','内容']},
+  patrol:{n:'🔦 巡检',t:'巡检记录',k:['巡检区域','状态']},
+  box:{n:'📦 装卸柜',t:'装卸柜记录',k:['柜号','封条号','门号','车牌']},
+  clock:{n:'🕘 考勤打卡',t:'考勤打卡',k:['姓名','班次']},
+  build:{n:'🏗️ 施工',t:'施工记录',k:['工程名称','施工区域','施工内容']},
+  free:{n:'✏️ 自定义',t:'',k:['']}
+};
+if(!TPL[S.tpl])S.tpl='record';
+const fields=()=>(S.fb[S.tpl]||(S.fb[S.tpl]=TPL[S.tpl].k.map(k=>({k,v:''}))));
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function rows(){
+  $('fRows').innerHTML=fields().map((f,i)=>`<div class="frow"><input class="fk" data-i="${i}" data-p="k" value="${esc(f.k)}" placeholder="名称"><input data-i="${i}" data-p="v" value="${esc(f.v)}" placeholder="内容"><button type="button" data-del="${i}" aria-label="删除这一行">🗑️</button></div>`).join('');
+}
+$('fRows').oninput=e=>{const t=e.target;if(t.dataset.i!=null){fields()[+t.dataset.i][t.dataset.p]=t.value;save();drawLive()}};
+$('fRows').onclick=e=>{const d=e.target.closest('[data-del]');if(d){fields().splice(+d.dataset.del,1);rows();save();drawLive()}};
+$('bAddF').onclick=()=>{fields().push({k:'',v:''});rows();const ins=$('fRows').querySelectorAll('.fk');ins[ins.length-1].focus()};
+$('sTpl').innerHTML=Object.entries(TPL).map(([k,t])=>`<option value="${k}">${t.n}</option>`).join('');
+$('sTpl').onchange=()=>{
+  const old=TPL[S.tpl];S.tpl=$('sTpl').value;
+  /* 标题还是旧模板默认的，就跟着换 */
+  if(!$('sTitle').value.trim()||$('sTitle').value.trim()===old.t||$('sTitle').value.trim()==='现场记录')$('sTitle').value=TPL[S.tpl].t;
+  rows();save();
+};
+
+/* ---------- 天气 · 温度 · 海拔（Open-Meteo，免费，无需注册） ---------- */
+let wx=null,wxAt=0;
+const WMO=c=>c===0?['☀️','晴']:c<=2?['🌤️','少云']:c===3?['☁️','阴']:c<=48?['🌫️','雾']:c<=57?['🌦️','毛毛雨']:c<=67?['🌧️','雨']:c<=77?['🌨️','雪']:c<=82?['🌦️','阵雨']:c<=86?['🌨️','阵雪']:['⛈️','雷雨'];
+async function getWx(force){
+  if(!gps||(!force&&Date.now()-wxAt<30*60e3))return;
+  wxAt=Date.now();
+  try{
+    const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${gps.lat.toFixed(4)}&longitude=${gps.lon.toFixed(4)}&current=temperature_2m,weather_code&timezone=auto`);
+    const j=await r.json();
+    wx={temp:j.current.temperature_2m,code:j.current.weather_code,elev:j.elevation};
+    try{localStorage.setItem('yinshi_wx',JSON.stringify({...wx,lat:gps.lat,lon:gps.lon,t:Date.now()}))}catch(e){}
+  }catch(e){
+    /* 离线：同一地方 3 小时内的天气还能用 */
+    try{const o=JSON.parse(localStorage.getItem('yinshi_wx')||'null');if(o&&Date.now()-o.t<3*3600e3&&Math.abs(o.lat-gps.lat)<.02&&Math.abs(o.lon-gps.lon)<.02)wx=o}catch(e){}
+    wxAt=Date.now()-25*60e3;
+  }
+  $('wxTxt').textContent=wxLine()||'—';drawLive();
+}
+setInterval(()=>getWx(),5*60e3);
+function wxLine(){
+  if(S.wx===false)return'';
+  const a=[];
+  if(wx){const [e,t]=WMO(wx.code),tp=S.unit==='f'?Math.round(wx.temp*9/5+32)+'°F':Math.round(wx.temp)+'°C';a.push(`${e} ${t} ${tp}`)}
+  const alt=gps&&gps.alt!=null?gps.alt:wx&&wx.elev;
+  if(alt!=null)a.push(`海拔 ${Math.round(alt)}m`);
+  return a.join(' · ');
+}
+
 /* ---------- 水印绘制 ---------- */
 function info(d,sec){
   return{
@@ -237,7 +342,9 @@ function info(d,sec){
     sec:p2(d.getSeconds()),
     place:S.place||(gps?`${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)}`:'未定位'),
     coord:gps&&S.place?`${gps.lat.toFixed(5)}°, ${gps.lon.toFixed(5)}°`:'',
-    title:S.title,note:S.note,name:S.name
+    title:S.title,note:S.note,name:S.name,
+    fl:fields().filter(f=>String(f.v).trim()).map(f=>(String(f.k).trim()?f.k.trim()+'：':'')+String(f.v).trim()),
+    wx:wxLine()
   }
 }
 function wrap(ctx,text,max){
@@ -247,10 +354,10 @@ function wrap(ctx,text,max){
 }
 const SERIF='"Noto Serif SC","Songti SC",serif',SANS='system-ui,"PingFang SC","Microsoft YaHei",sans-serif';
 function mark(ctx,W,H,d,sec){
-  const u=Math.min(W,H)/100,i=info(d,sec),pad=4*u,maxW=W-pad*2;
-  ctx.save();ctx.textBaseline='alphabetic';
+  const u=Math.min(W,H)/100*(+S.wscale||1),i=info(d,sec),pad=4*Math.min(W,H)/100,maxW=W-pad*2;
+  ctx.save();ctx.textBaseline='alphabetic';ctx.globalAlpha=+S.walpha||1;
   const shadow=()=>{ctx.shadowColor='rgba(0,0,0,.55)';ctx.shadowBlur=u*.8;ctx.shadowOffsetY=u*.15};
-  const sub=[i.place,i.note,[i.coord,i.name&&'👤 '+i.name].filter(Boolean).join('  ')].filter(Boolean);
+  const sub=[...i.fl,i.note&&'📝 '+i.note,'📍 '+i.place,i.wx,[i.coord,i.name&&'👤 '+i.name].filter(Boolean).join('  ')].filter(Boolean);
 
   if(S.style==='classic'){
     ctx.font=`700 ${9*u}px ${SANS}`;shadow();
@@ -279,7 +386,7 @@ function mark(ctx,W,H,d,sec){
     for(const l of lines){ctx.fillText(l,x+3*u,yy);yy+=4.3*u}
   }
   else if(S.style==='line'){
-    const t=[`${i.date} ${i.time}:${i.sec}`,i.place,i.note,i.title].filter(Boolean).join('  ·  ');
+    const t=[`${i.date} ${i.time}:${i.sec}`,i.title,...i.fl,i.note,i.place,i.wx].filter(Boolean).join('  ·  ');
     ctx.font=`${2.8*u}px ${SANS}`;const ls=wrap(ctx,t,maxW-4*u);
     const h=(ls.length*3.8+2.4)*u;ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(0,H-h,W,h);
     ctx.fillStyle='#fff';let y=H-h+3.6*u;for(const l of ls){ctx.fillText(l,pad,y);y+=3.8*u}
@@ -471,11 +578,60 @@ $('file').onchange=async e=>{
 /* ---------- 相册 / 保存 / 分享 ---------- */
 const fname=s=>{const d=s.d;return`${s.kind==='video'?'VID':'IMG'}_${d.getFullYear()}${p2(d.getMonth()+1)}${p2(d.getDate())}_${p2(d.getHours())}${p2(d.getMinutes())}${p2(d.getSeconds())}.${s.ext}`};
 function dl(s){const a=document.createElement('a');a.href=s.url;a.download=fname(s);document.body.appendChild(a);a.click();a.remove()}
-function grid(){$('grid').innerHTML=shots.length?shots.map((s,k)=>`<div class="gi" data-k="${k}"><img src="${s.poster}" alt="${s.kind==='video'?'视频':'照片'} ${k+1}">${s.kind==='video'?'<span>🎬 视频</span>':''}</div>`).join(''):'<div class="empty" style="grid-column:1/-1">🍃 还没有照片或视频</div>'}
+let pick=null;
+function grid(){
+  $('grid').classList.toggle('picking',!!pick);
+  $('grid').innerHTML=shots.length?shots.map((s,k)=>{const n=pick?pick.indexOf(k):-1;return`<div class="gi${n>=0?' sel':''}" data-k="${k}"><img src="${s.poster}" alt="${s.kind==='video'?'视频':'照片'} ${k+1}">${s.kind==='video'?'<span>🎬 视频</span>':''}${n>=0?`<b>${n+1}</b>`:''}</div>`}).join(''):'<div class="empty" style="grid-column:1/-1">🍃 还没有照片或视频</div>';
+  $('pzTip').hidden=!pick;
+  $('bPuzzle').textContent=pick?(pick.length>=2?`✅ 生成拼图（${pick.length}）`:'↩️ 取消拼图'):'🧩 拼图';
+}
+$('bPuzzle').onclick=async()=>{
+  if(!pick){if(shots.filter(s=>s.kind!=='video').length<2){toast('至少要有 2 张照片才能拼图');return}pick=[];grid();return}
+  if(pick.length<2){pick=null;grid();return}
+  const list=pick.map(k=>shots[k]);pick=null;grid();
+  toast('🧩 正在拼图…');
+  try{const b=await puzzle(list);addShot(b,new Date());grid();if(S.auto===false)toast('🧩 拼图好了')}catch(e){toast('⚠️ 拼图失败：'+e.message)}
+};
+/* 拼图：2 张上下排，3～4 张 2×2，5～6 张 2×3，7～9 张 3×3；顶部写标题、日期、地点、字段 */
+async function puzzle(list){
+  const imgs=await Promise.all(list.map(s=>createImageBitmap(s.blob)));
+  const n=imgs.length,cols=n<=2?1:n<=6?2:3,rowsN=Math.ceil(n/cols);
+  const W=2160,g=16,cw=Math.floor((W-g*(cols+1))/cols);
+  /* 格子比例跟照片走（取中间值），整张放进去不裁切——水印一个字都不会被切掉 */
+  const rs=imgs.map(im=>im.width/im.height).sort((x,y)=>x-y),ar=Math.min(16/9,Math.max(9/16,rs[rs.length>>1])),chh=Math.round(cw/ar);
+  const i=info(list[0].d||new Date()),fl=i.fl;
+  const head=290+Math.ceil(fl.length/2)*58+(fl.length?20:0);
+  const H=head+rowsN*(chh+g)+g+70;
+  const cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');
+  c.fillStyle='#f4f1e8';c.fillRect(0,0,W,H);
+  c.fillStyle='#2f4a3a';c.fillRect(0,0,W,head);
+  c.fillStyle='#e0a63b';c.fillRect(0,head-10,W,10);
+  c.fillStyle='#fff';c.textBaseline='alphabetic';
+  c.font=`700 92px ${SANS}`;c.fillText(i.title||'工作记录',60,130);
+  c.font=`44px ${SANS}`;c.fillStyle='#dfe8d9';
+  const d0=list[list.length-1].d,d1=list[0].d,fmt=x=>`${p2(x.getHours())}:${p2(x.getMinutes())}`;
+  c.fillText(`${i.date} ${i.week}  ${fmt(d0<d1?d0:d1)}–${fmt(d0<d1?d1:d0)}  ·  ${n} 张`,60,200);
+  c.font=`40px ${SANS}`;c.fillText(wrap(c,'📍 '+i.place+(i.wx?'   '+i.wx:''),W-120)[0],60,258);
+  c.fillStyle='#fff';c.font=`42px ${SANS}`;
+  fl.forEach((t,k)=>c.fillText(wrap(c,t,W/2-90)[0],60+(k%2)*(W/2),318+Math.floor(k/2)*58));
+  imgs.forEach((im,k)=>{
+    const x=g+(k%cols)*(cw+g),y=head+g+Math.floor(k/cols)*(chh+g);
+    const r=Math.min(cw/im.width,chh/im.height),dw=im.width*r,dh=im.height*r;
+    c.save();c.beginPath();c.roundRect(x,y,cw,chh,14);c.clip();
+    c.fillStyle='#1d221e';c.fillRect(x,y,cw,chh);
+    c.drawImage(im,x+(cw-dw)/2,y+(chh-dh)/2,dw,dh);c.restore();
+    c.fillStyle='#e0a63bdd';c.beginPath();c.roundRect(x+18,y+18,74,58,12);c.fill();
+    c.fillStyle='#2b2a26';c.font=`700 40px ${SANS}`;c.textAlign='center';c.fillText(k+1,x+55,y+61);c.textAlign='left';
+  });
+  c.fillStyle='#8a8677';c.font=`34px ${SANS}`;c.textAlign='center';c.fillText('📷 印时 · 水印相机',W/2,H-24);c.textAlign='left';
+  return new Promise(res=>cv.toBlob(res,'image/jpeg',.92));
+}
 function resetThumb(){const g=$('bGal'),s=shots[0];if(s){g.style.backgroundImage=`url(${s.poster})`;g.textContent=s.kind==='video'?'🎬':''}else{g.style.backgroundImage='';g.textContent='🗂️'}}
 $('bGal').onclick=()=>{grid();$('dGal').showModal()};
-$('bCloseG').onclick=()=>$('dGal').close();
-$('grid').onclick=e=>{const it=e.target.closest('.gi');if(!it)return;cur=+it.dataset.k;const s=shots[cur],v=s.kind==='video';
+$('bCloseG').onclick=()=>{pick=null;$('dGal').close()};
+$('grid').onclick=e=>{const it=e.target.closest('.gi');if(!it)return;
+  if(pick){const k=+it.dataset.k;if(shots[k].kind==='video'){toast('视频不能拼图');return}const j=pick.indexOf(k);if(j>=0)pick.splice(j,1);else if(pick.length<9)pick.push(k);else toast('最多 9 张');grid();return}
+  cur=+it.dataset.k;const s=shots[cur],v=s.kind==='video';
   $('vImg').hidden=v;$('vVid').hidden=!v;if(v){$('vVid').src=s.url}else{$('vImg').src=s.url}$('dView').showModal()};
 $('dView').onclose=()=>{$('vVid').pause()};
 $('bCloseV').onclick=()=>$('dView').close();
@@ -494,10 +650,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value});
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
   save();drawLive();
 };
 
