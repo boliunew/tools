@@ -100,7 +100,7 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <div class="recb" id="recb" hidden>🔴 00:00</div>
 </div>
 
-<div class="modes" id="modes"><button data-m="photo" class="on">📷 照片</button><button data-m="video">🎥 视频</button></div>
+<div class="modes" id="modes"><button data-m="photo" class="on">📷 照片</button><button data-m="night">🌙 夜景</button><button data-m="video">🎥 视频</button></div>
 <div class="bar">
   <button class="thumb" id="bGal" aria-label="相册">🗂️</button>
   <button id="bImp">🖼️ 导入</button>
@@ -139,6 +139,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <div class="sec">📷 拍摄与保存</div>
   <label for="sQ">🖼️ 保存质量</label>
   <select id="sQ"><option value="0.95">高（推荐）</option><option value="0.85">中（省空间）</option><option value="1">原画（文件很大）</option></select>
+  <label for="sLook">🎨 画面风格（App 内快拍、夜景）</label>
+  <select id="sLook"><option value="pixel">Pixel 风（暗部通透、细节清楚）</option><option value="vivid">鲜明（颜色更浓）</option><option value="off">原色（不处理）</option></select>
   <label for="sShoot">📷 拍照方式</label>
   <select id="sShoot"><option value="fast">App 内快拍（全分辨率，速度快）</option><option value="system">用手机相机拍（三星 HDR / 夜景，画质最好）</option></select>
   <div class="gps" id="pxTxt">还没拍照</div>
@@ -421,11 +423,140 @@ function drawLive(){
 new ResizeObserver(drawLive).observe(stage);
 setInterval(drawLive,1000);
 
+/* ================= 画质实验室：Pixel 风调色 + 夜景多帧合成 ================= */
+/* 调色：局部色调映射（暗部提亮、高光压缩，按「周围平均亮度」而不是整张一刀切）+ 局部对比 + 锐化 + 饱和度。
+   在 GPU（WebGL）里算，1200 万像素一张不到一秒。 */
+const LOOKS={
+  pixel:{lift:.75,hi:.45,clar:.45,sharp:.55,sat:1.10,con:.14},
+  vivid:{lift:.55,hi:.35,clar:.35,sharp:.5,sat:1.28,con:.22},
+  night:{lift:1.15,hi:.55,clar:.30,sharp:.35,sat:1.06,con:.10}
+};
+let GLX=null;
+function glInit(){
+  if(GLX!==null)return GLX;
+  try{
+    const cv=document.createElement('canvas'),gl=cv.getContext('webgl',{preserveDrawingBuffer:true,premultipliedAlpha:false,antialias:false});
+    if(!gl)return GLX=false;
+    const sh=(t,src)=>{const x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x};
+    const pr=gl.createProgram();
+    gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}'));
+    gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;
+varying vec2 v;uniform sampler2D img,blr;uniform vec2 px;uniform float lift,hi,clar,sharp,sat,con;
+float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}
+void main(){
+  vec3 c=texture2D(img,v).rgb;
+  vec3 n=(texture2D(img,v+vec2(px.x,0.)).rgb+texture2D(img,v-vec2(px.x,0.)).rgb+texture2D(img,v+vec2(0.,px.y)).rgb+texture2D(img,v-vec2(0.,px.y)).rgb)*.25;
+  c+= (c-n)*sharp;
+  float B=max(lum(texture2D(blr,v).rgb),.004),L=max(lum(c),.001);
+  float t=B+lift*.9*B*(1.-B)*(1.-B);
+  if(t>.72)t=.72+(t-.72)*(1.-hi*.6);
+  c*=clamp(t/B,.65,2.6);
+  c+=(L-B)*clar*.7;
+  c=clamp(c,0.,1.);
+  c=mix(c,c*c*(3.-2.*c),con);
+  float l2=lum(c);c=mix(vec3(l2),c,sat);
+  gl_FragColor=vec4(clamp(c,0.,1.),1.);
+}`));
+    gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw new Error('link');
+    gl.useProgram(pr);
+    const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+    const a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+    const tex=u=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,t);
+      for(const [k,v] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);return t};
+    tex(0);tex(1);
+    gl.uniform1i(gl.getUniformLocation(pr,'img'),0);gl.uniform1i(gl.getUniformLocation(pr,'blr'),1);
+    const U={};for(const k of ['px','lift','hi','clar','sharp','sat','con'])U[k]=gl.getUniformLocation(pr,k);
+    return GLX={cv,gl,U,max:gl.getParameter(gl.MAX_TEXTURE_SIZE)};
+  }catch(e){console.warn('webgl',e);return GLX=false}
+}
+/* src：任意可绘制对象；返回处理好的 canvas，或 null（不支持 / 太大就原样） */
+function enhance(src,w,h,look){
+  const L=LOOKS[look],G=L&&glInit();
+  if(!G||w>G.max||h>G.max)return null;
+  /* ImageBitmap 上传时不吃 FLIP_Y，会上下颠倒——统一先画到 canvas */
+  if(!(src instanceof HTMLCanvasElement)){const t=document.createElement('canvas');t.width=w;t.height=h;t.getContext('2d').drawImage(src,0,0,w,h);src=t}
+  const {cv,gl,U}=G;cv.width=w;cv.height=h;gl.viewport(0,0,w,h);
+  /* 局部平均亮度图：缩到 1/24 再模糊，GPU 双线性放大时自然过渡，不会出光晕块 */
+  const bw=Math.max(24,Math.round(w/24)),bh=Math.max(16,Math.round(h*bw/w));
+  const sm=document.createElement('canvas');sm.width=bw;sm.height=bh;const sc=sm.getContext('2d');
+  sc.filter=`blur(${Math.max(1.5,bw/45)}px)`;sc.drawImage(src,-2,-2,bw+4,bh+4);
+  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
+  gl.activeTexture(gl.TEXTURE0);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
+  gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,sm);
+  gl.uniform2f(U.px,1/w,1/h);for(const k of ['lift','hi','clar','sharp','sat','con'])gl.uniform1f(U[k],L[k]);
+  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  return cv;
+}
+
+/* 夜景：连拍 8 帧 → 挑最清晰的一帧当基准 → 每帧金字塔对齐（1/8→1/4→1/2→原图）
+   → 稳健合并（和基准差太多的像素=在动的东西，自动降低权重，不出重影）→ 夜景调色。 */
+const nextFrame=()=>new Promise(r=>vid.requestVideoFrameCallback?vid.requestVideoFrameCallback(()=>r()):setTimeout(r,40));
+async function burst(n){
+  const w=vid.videoWidth,h=vid.videoHeight,cv=document.createElement('canvas');cv.width=w;cv.height=h;
+  const c=cv.getContext('2d',{willReadFrequently:true}),out=[];
+  for(let i=0;i<n;i++){await nextFrame();c.drawImage(vid,0,0,w,h);out.push(c.getImageData(0,0,w,h).data)}
+  return {w,h,frames:out};
+}
+function lumaOf(d,w,h){const L=new Float32Array(w*h);for(let i=0,j=0;j<L.length;i+=4,j++)L[j]=.299*d[i]+.587*d[i+1]+.114*d[i+2];return L}
+function half(L,w,h){const w2=w>>1,h2=h>>1,o=new Float32Array(w2*h2);for(let y=0;y<h2;y++)for(let x=0;x<w2;x++){const i=2*y*w+2*x;o[y*w2+x]=(L[i]+L[i+1]+L[i+w]+L[i+w+1])*.25}return {L:o,w:w2,h:h2}}
+function pyr(L,w,h,n){const p=[{L,w,h}];for(let i=1;i<n;i++){const t=p[p.length-1];p.push(half(t.L,t.w,t.h))}return p}
+/* 在一层上找让 SAD 最小的位移（隔点采样省时间） */
+function bestShift(A,B,w,h,cx,cy,r,step){
+  let best=1e30,bx=cx,by=cy;const m=Math.ceil(Math.max(Math.abs(cx),Math.abs(cy))+r)+1;
+  for(let dy=cy-r;dy<=cy+r;dy++)for(let dx=cx-r;dx<=cx+r;dx++){
+    let s=0,n=0;
+    for(let y=m;y<h-m;y+=step){const ro=y*w,rb=(y+dy)*w+dx;for(let x=m;x<w-m;x+=step){s+=Math.abs(A[ro+x]-B[rb+x]);n++}}
+    s/=n;if(s<best){best=s;bx=dx;by=dy}
+  }
+  return [bx,by];
+}
+function sharpness(P){const {L,w,h}=P;let s=0;for(let y=1;y<h;y++)for(let x=1;x<w;x++){const i=y*w+x;s+=Math.abs(L[i]-L[i-1])+Math.abs(L[i]-L[i-w])}return s}
+function mergeFrames(w,h,frames){
+  const lum=frames.map(f=>lumaOf(f,w,h)),P=lum.map(L=>pyr(L,w,h,4));
+  /* 最清晰的一帧当基准（手抖最少） */
+  let ri=0,bs=-1;P.forEach((p,i)=>{const s=sharpness(p[2]);if(s>bs){bs=s;ri=i}});
+  const R=frames[ri],RL=lum[ri],acc=new Float32Array(w*h*3),wt=new Float32Array(w*h);
+  for(let i=0,j=0;j<w*h;i+=4,j++){acc[j*3]=R[i];acc[j*3+1]=R[i+1];acc[j*3+2]=R[i+2];wt[j]=1}
+  const SIG=14*14;
+  frames.forEach((F,k)=>{
+    if(k===ri)return;
+    let [dx,dy]=bestShift(P[ri][3].L,P[k][3].L,P[ri][3].w,P[ri][3].h,0,0,6,1);
+    for(let lv=2;lv>=0;lv--){[dx,dy]=bestShift(P[ri][lv].L,P[k][lv].L,P[ri][lv].w,P[ri][lv].h,dx*2,dy*2,lv?2:1,lv?1:2)}
+    const KL=lum[k];
+    for(let y=0;y<h;y++){const yy=y+dy;if(yy<0||yy>=h)continue;
+      for(let x=0;x<w;x++){const xx=x+dx;if(xx<0||xx>=w)continue;
+        const j=y*w+x,q=yy*w+xx,df=KL[q]-RL[j],g=1/(1+df*df/SIG),i4=q*4;
+        acc[j*3]+=F[i4]*g;acc[j*3+1]+=F[i4+1]*g;acc[j*3+2]+=F[i4+2]*g;wt[j]+=g}}
+  });
+  const out=new ImageData(w,h),o=out.data;
+  for(let j=0,i=0;j<w*h;j++,i+=4){const g=wt[j];o[i]=acc[j*3]/g;o[i+1]=acc[j*3+1]/g;o[i+2]=acc[j*3+2]/g;o[i+3]=255}
+  return {img:out,ref:ri};
+}
+async function nightShot(){
+  if(!vid.videoWidth){toast('相机还没打开');return}
+  if(busy)return;busy=true;
+  const d=new Date();
+  try{
+    toast('🌙 拿稳别动…');
+    const {w,h,frames}=await burst(8);
+    toast('🌙 正在合成…');
+    await new Promise(r=>setTimeout(r,30));
+    const {img}=mergeFrames(w,h,frames);
+    const cv=document.createElement('canvas');cv.width=w;cv.height=h;cv.getContext('2d').putImageData(img,0,0);
+    const b=await compose(cv,w,h,facing==='user',d,'night');
+    addShot(b,d);$('pxTxt').textContent=`上一张：🌙 夜景 8 帧合成 ${w}×${h}`;
+  }catch(e){toast('⚠️ 夜景失败：'+e.message)}
+  finally{busy=false}
+}
+window.yinshiLab={enhance,mergeFrames,LOOKS};
+
 /* ---------- 拍照 / 录像 / 导入 ---------- */
-function compose(src,sw,sh,mirror,date){
+function compose(src,sw,sh,mirror,date,look){
   const cv=document.createElement('canvas');cv.width=sw;cv.height=sh;
   const c=cv.getContext('2d');
   if(mirror){c.translate(sw,0);c.scale(-1,1)}c.drawImage(src,0,0,sw,sh);c.setTransform(1,0,0,1,0,0);
+  /* 先调色再盖水印（水印文字保持干净） */
+  if(look&&look!=='off'){try{const e=enhance(cv,sw,sh,look);if(e)c.drawImage(e,0,0)}catch(e){}}
   mark(c,sw,sh,date);
   return new Promise(res=>cv.toBlob(b=>res(b),'image/jpeg',+S.q));
 }
@@ -480,7 +611,8 @@ function setMode(m){
   if(rec)return;mode=m;
   for(const b of $('modes').children)b.classList.toggle('on',b.dataset.m===m);
   $('bShot').classList.toggle('vmode',m==='video');
-  $('bShot').setAttribute('aria-label',m==='video'?'开始录像':'拍照');drawLive();
+  $('bShot').setAttribute('aria-label',m==='video'?'开始录像':m==='night'?'夜景拍照':'拍照');drawLive();
+  if(m==='night')toast('🌙 夜景：连拍 8 帧合成降噪，按下后拿稳 1 秒');
 }
 $('modes').onclick=e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)};
 /* 安卓上（App 内置浏览器 / Chrome）硬件 MP4 编码在部分机型会卡住第一帧或花屏，默认用 WebM；电脑上用 MP4 */
@@ -547,13 +679,15 @@ async function grabStill(){
 }
 $('bShot').onclick=async()=>{
   if(mode==='video'){rec?stopRec():startRec();return}
+  if(mode==='night'){nightShot();return}
   if(S.shootBy==='system'||!vid.videoWidth){$('cap').click();return}
   if(busy)return;busy=true;
   const f=$('flash');f.style.opacity=.8;setTimeout(()=>f.style.opacity=0,120);
   const d=new Date();
   try{
     const still=await grabStill();
-    const b=still?await compose(still,still.width,still.height,facing==='user',d):await compose(vid,vid.videoWidth,vid.videoHeight,facing==='user',d);
+    const lk=S.look||'pixel';
+    const b=still?await compose(still,still.width,still.height,facing==='user',d,lk):await compose(vid,vid.videoWidth,vid.videoHeight,facing==='user',d,lk);
     const px=still?`${still.width}×${still.height}`:`${vid.videoWidth}×${vid.videoHeight}`;
     addShot(b,d);if(S.auto===false)toast(`✨ 已拍下 · ${px}`);
     $('pxTxt').textContent='上一张：'+px;
@@ -662,10 +796,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';$('sLook').value=S.look||'pixel';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,look:$('sLook').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
   save();drawLive();
 };
 
