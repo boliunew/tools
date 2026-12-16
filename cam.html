@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2f4a3a">
+<title>印时 · 水印相机</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1e8;--ink:#2b2a26;--sage:#2f4a3a;--leaf:#6d8f6a;--soft:#e6e1d2;--accent:#e0a63b;--card:#fffdf7}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+header{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 10px) 16px 8px}
+header h1{font:700 20px/1.1 "Noto Serif SC",serif;margin:0;color:var(--sage)}
+header small{color:#8a8677;font-size:12px}
+header .sp{flex:1}
+.stage{position:relative;flex:1;min-height:0;margin:0 12px;border-radius:18px;overflow:hidden;background:#1d221e}
+video,#still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#still{object-fit:contain;background:#1d221e}
+#live{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.msg{position:absolute;inset:0;cursor:pointer;display:grid;place-items:center;text-align:center;color:#e9e5d6;padding:24px}
+.msg b{font:700 18px "Noto Serif SC",serif;display:block;margin-bottom:6px}
+.bar{display:flex;align-items:center;justify-content:space-around;padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 12px)}
+button,.btn{font:inherit;border:0;border-radius:14px;background:var(--card);color:var(--ink);min-height:44px;padding:8px 14px;box-shadow:0 1px 0 #d8d2bf;cursor:pointer;display:inline-flex;align-items:center;gap:6px;justify-content:center}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.shoot b{font-weight:400}.shoot.vmode b{display:none}
+.shoot{padding:0;flex:none;width:74px;height:74px;border-radius:50%;background:var(--sage);border:5px solid #cfdccb;box-shadow:0 4px 14px #2f4a3a55;font-size:26px;color:#fff}
+.shoot:active{transform:scale(.94)}
+.thumb{width:52px;height:52px;border-radius:12px;background:#d9d3c2 center/cover;padding:0;font-size:20px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 12px 0;scrollbar-width:none}
+.chips button{flex:none;min-height:36px;padding:4px 12px;font-size:13px}
+.chips button.on{background:var(--sage);color:#fff}
+dialog{border:0;border-radius:20px;padding:0;width:min(520px,94vw);max-height:88vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#1d221e99}
+.sheet{padding:18px}
+.sheet h2{font:700 18px "Noto Serif SC",serif;margin:0 0 12px;color:var(--sage)}
+label{display:block;font-size:13px;color:#6f6b5e;margin:10px 0 4px}
+input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.row>*{flex:1}
+.gps{font-size:12px;color:#6f6b5e;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.grid .gi{position:relative;cursor:pointer}
+.grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;background:#d9d3c2}
+.grid .gi span{position:absolute;left:6px;bottom:6px;background:#000a;color:#fff;font-size:12px;border-radius:8px;padding:1px 6px;pointer-events:none}
+.modes{display:flex;justify-content:center;gap:6px;padding-top:10px}
+.modes button{min-height:34px;padding:2px 14px;font-size:14px;background:transparent;box-shadow:none;color:#6f6b5e}
+.modes button.on{background:var(--soft);color:var(--sage);font-weight:600}
+.shoot i{display:none}
+.shoot.vmode{background:#fffdf7;border-color:#e8c9c2;font-size:0}
+.shoot.vmode i{display:block;width:44px;height:44px;border-radius:50%;background:#c8473a;transition:all .2s}
+.shoot.rec{animation:pulse 1.2s infinite}
+.shoot.rec i{width:26px;height:26px;border-radius:6px}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #b4473a33}}
+.recb{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:#b4473a;color:#fff;font:600 14px system-ui;padding:4px 12px;border-radius:14px}
+#vVid{width:100%;border-radius:12px;background:#000}
+.empty{color:#8a8677;text-align:center;padding:24px 0}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 110px);transform:translateX(-50%);background:var(--sage);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.show{opacity:1}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .2s}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>📷 印时</h1><small>时间 · 地点 · 备注 水印相机</small></div>
+  <span class="sp"></span>
+  <button id="bSet" aria-label="设置">⚙️ 设置</button>
+</header>
+
+<div class="chips" id="chips"></div>
+
+<div class="stage" id="stage">
+  <video id="vid" playsinline muted autoplay></video>
+  <img id="still" alt="" hidden>
+  <canvas id="live"></canvas>
+  <div class="msg" id="msg"><div><b>🌿 正在打开相机…</b>若浏览器没弹出授权，请用 https 地址或 localhost 打开本页；<br>也可以点下方「🖼️ 导入」给已有照片加水印。</div></div>
+  <div class="flash" id="flash"></div>
+  <div class="recb" id="recb" hidden>🔴 00:00</div>
+</div>
+
+<div class="modes" id="modes"><button data-m="photo" class="on">📷 照片</button><button data-m="video">🎥 视频</button></div>
+<div class="bar">
+  <button class="thumb" id="bGal" aria-label="相册">🗂️</button>
+  <button id="bImp">🖼️ 导入</button>
+  <button class="shoot" id="bShot" aria-label="拍照"><b>📸</b><i></i></button>
+  <button id="bFlip">🔄 翻转</button>
+  <button id="bTorch" aria-label="闪光灯">🔦</button>
+</div>
+<input type="file" id="file" accept="image/*" hidden multiple>
+<input type="file" id="cap" accept="image/*" capture="environment" hidden>
+
+<dialog id="dSet"><form class="sheet" method="dialog" id="fSet">
+  <h2>⚙️ 水印内容</h2>
+  <label for="sTitle">🏷️ 标题</label>
+  <input id="sTitle" placeholder="如：现场记录 / 堆场巡检">
+  <label for="sNote">📝 备注（集装箱号、车牌、事项…）</label>
+  <textarea id="sNote" rows="2" placeholder="如：MSKU 123456 7 · 3 号门"></textarea>
+  <label for="sPlace">📍 地点（自动定位，可手动改）</label>
+  <input id="sPlace" placeholder="定位中…">
+  <div class="gps" id="gpsTxt">—</div>
+  <label for="sName">👤 拍摄人（可留空）</label>
+  <input id="sName">
+  <label for="sQ">🖼️ 保存质量</label>
+  <select id="sQ"><option value="0.92">高（推荐）</option><option value="0.8">中（省空间）</option><option value="1">原画</option></select>
+  <div class="row">
+    <button type="button" id="bLoc">🛰️ 重新定位</button>
+    <button value="ok" style="background:var(--sage);color:#fff">✅ 完成</button>
+  </div>
+</form></dialog>
+
+<dialog id="dGal"><div class="sheet">
+  <h2>🗂️ 本次拍摄</h2>
+  <div class="grid" id="grid"></div>
+  <div class="row"><button id="bSaveAll">💾 全部保存</button><button id="bCloseG">✖️ 关闭</button></div>
+</div></dialog>
+
+<dialog id="dView"><div class="sheet">
+  <img id="vImg" alt="" style="width:100%;border-radius:12px">
+  <video id="vVid" controls playsinline hidden></video>
+  <div class="row"><button id="bSave">💾 保存</button><button id="bShare">📤 分享</button><button id="bDel">🗑️ 删除</button></div>
+  <div class="row"><button id="bCloseV">↩️ 返回</button></div>
+</div></dialog>
+
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const vid=$('vid'),live=$('live'),stage=$('stage');
+const STYLES=[
+  {k:'classic',n:'🟨 经典'},{k:'card',n:'🃏 卡片'},{k:'line',n:'➖ 简约'},{k:'poem',n:'🍃 文艺'}
+];
+const WEEK=['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+let S={title:'现场记录',note:'',place:'',name:'',q:'0.92',style:'classic'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('yinshi')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('yinshi',JSON.stringify(S))}catch(e){}};
+let mode='photo',rec=null,gps=null,facing='environment',stream=null,torch=false,shots=[],cur=-1;
+
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1800)}
+const p2=n=>String(n).padStart(2,'0');
+
+/* ---------- 样式选择 ---------- */
+function chips(){$('chips').innerHTML=STYLES.map(s=>`<button data-k="${s.k}" class="${S.style===s.k?'on':''}">${s.n}</button>`).join('')}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.style=b.dataset.k;save();chips();drawLive()};
+
+/* ---------- 相机 ---------- */
+/* 分辨率从高到低依次尝试；某些机型高分辨率会“开了相机但没画面” */
+const CAMS=f=>[
+  {facingMode:f,width:{ideal:1920},height:{ideal:1080}},
+  {facingMode:f,width:{ideal:1280},height:{ideal:720}},
+  {facingMode:f},
+  true
+];
+let camTry=0,watch=null;
+function camOK(){$('msg').hidden=true;clearTimeout(watch)}
+async function startCam(level=0){
+  clearTimeout(watch);
+  if(stream)stream.getTracks().forEach(t=>t.stop());
+  vid.srcObject=null;
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({video:CAMS(facing)[level],audio:false});
+    vid.srcObject=stream;
+    vid.onloadedmetadata=()=>vid.play().catch(()=>{});
+    vid.onplaying=()=>{if(vid.videoWidth)camOK()};
+    vid.play().catch(()=>{});
+    vid.style.transform=facing==='user'?'scaleX(-1)':'';
+    /* 3 秒还没有画面：降一档重试 */
+    watch=setTimeout(()=>{
+      if(vid.videoWidth&&!vid.paused){camOK();return}
+      if(level<CAMS(facing).length-1)startCam(level+1);
+      else{$('msg').hidden=false;$('msg').innerHTML='<div><b>🌫️ 相机开了但没有画面</b>点一下这里重试；<br>或关掉其它正在用相机的 App 后刷新页面。</div>'}
+    },3000);
+  }catch(e){
+    if(e&&(e.name==='OverconstrainedError'||e.name==='NotReadableError'||e.name==='AbortError')&&level<3){startCam(level+1);return}
+    $('msg').hidden=false;$('msg').innerHTML=!window.isSecureContext
+    ?'<div><b>🔒 浏览器不允许这个地址用相机</b>从文件管理器打开（content:// 或 file://）时，相机和定位都会被禁用。<br>请改用 <b style="display:inline;font-size:inherit">http://localhost</b> 或 https 地址打开。<br><br>📸 现在点快门会调用系统相机，拍完自动加水印。</div>'
+    :'<div><b>📵 无法打开相机</b>请在浏览器地址栏左侧的 ⓘ 里允许相机权限。<br><br>📸 现在点快门会调用系统相机，拍完自动加水印。</div>'}
+}
+/* 点画面：如果没出画面就重试（用户点击可以解除自动播放限制） */
+$('msg').onclick=()=>{if(!vid.videoWidth||vid.paused){$('msg').innerHTML='<div><b>🌿 正在重新打开相机…</b></div>';startCam(0)}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&stream&&vid.paused&&!rec)vid.play().catch(()=>{})});
+$('bFlip').onclick=()=>{facing=facing==='environment'?'user':'environment';torch=false;startCam()};
+$('bTorch').onclick=async()=>{
+  const t=stream&&stream.getVideoTracks()[0];
+  try{torch=!torch;await t.applyConstraints({advanced:[{torch}]});toast(torch?'🔦 补光已开':'补光已关')}catch(e){torch=false;toast('此设备不支持补光')}
+};
+
+/* ---------- 定位 ---------- */
+function locate(){
+  if(!navigator.geolocation){$('gpsTxt').textContent='此浏览器不支持定位';return}
+  $('gpsTxt').textContent='🛰️ 定位中…';
+  navigator.geolocation.getCurrentPosition(async p=>{
+    gps={lat:p.coords.latitude,lon:p.coords.longitude,acc:Math.round(p.coords.accuracy)};
+    $('gpsTxt').textContent=`${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)} · 精度 ±${gps.acc}m`;
+    try{
+      const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&lat=${gps.lat}&lon=${gps.lon}&accept-language=zh-CN,en`);
+      const j=await r.json(),a=j.address||{};
+      const road=[a.house_number,a.road].filter(Boolean).join(' ');
+      const city=a.city||a.town||a.village||a.county||'';
+      const place=[road,city,a.state].filter(Boolean).join(', ')||j.display_name||'';
+      if(place&&!S.placeLock){S.place=place;$('sPlace').value=place;save()}
+    }catch(e){}
+    drawLive();
+  },()=>{$('gpsTxt').textContent='⚠️ 定位失败，可手动填写地点'},{enableHighAccuracy:true,timeout:15000,maximumAge:30000});
+}
+$('bLoc').onclick=()=>{S.placeLock=false;locate()};
+
+/* ---------- 水印绘制 ---------- */
+function info(d,sec){
+  return{
+    time:`${p2(d.getHours())}:${p2(d.getMinutes())}`+(sec?`:${p2(d.getSeconds())}`:''),
+    date:`${d.getFullYear()}.${p2(d.getMonth()+1)}.${p2(d.getDate())}`,
+    week:WEEK[d.getDay()],
+    sec:p2(d.getSeconds()),
+    place:S.place||(gps?`${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)}`:'未定位'),
+    coord:gps&&S.place?`${gps.lat.toFixed(5)}°, ${gps.lon.toFixed(5)}°`:'',
+    title:S.title,note:S.note,name:S.name
+  }
+}
+function wrap(ctx,text,max){
+  const out=[];let line='';
+  for(const ch of text){if(ctx.measureText(line+ch).width>max&&line){out.push(line);line=ch}else line+=ch}
+  if(line)out.push(line);return out.slice(0,3);
+}
+const SERIF='"Noto Serif SC","Songti SC",serif',SANS='system-ui,"PingFang SC","Microsoft YaHei",sans-serif';
+function mark(ctx,W,H,d,sec){
+  const u=Math.min(W,H)/100,i=info(d,sec),pad=4*u,maxW=W-pad*2;
+  ctx.save();ctx.textBaseline='alphabetic';
+  const shadow=()=>{ctx.shadowColor='rgba(0,0,0,.55)';ctx.shadowBlur=u*.8;ctx.shadowOffsetY=u*.15};
+  const sub=[i.place,i.note,[i.coord,i.name&&'👤 '+i.name].filter(Boolean).join('  ')].filter(Boolean);
+
+  if(S.style==='classic'){
+    ctx.font=`700 ${9*u}px ${SANS}`;shadow();
+    const y0=H-pad-(sub.length*4.4*u)-3*u;
+    ctx.fillStyle='#fff';ctx.fillText(i.time,pad,y0);
+    const tw=ctx.measureText(i.time).width;
+    ctx.shadowColor='transparent';ctx.fillStyle='#f2c230';ctx.fillRect(pad+tw+2*u,y0-8.2*u,.7*u,8.6*u);
+    shadow();ctx.fillStyle='#fff';ctx.font=`600 ${3.4*u}px ${SANS}`;
+    ctx.fillText(i.date,pad+tw+4.2*u,y0-4.6*u);ctx.font=`${3.1*u}px ${SANS}`;ctx.fillText(i.week,pad+tw+4.2*u,y0-.3*u);
+    if(i.title){ctx.font=`600 ${3*u}px ${SANS}`;const w=ctx.measureText(i.title).width+3*u;ctx.shadowColor='transparent';ctx.fillStyle='#f2c230';ctx.fillRect(pad,y0-15*u,w,4.6*u);ctx.fillStyle='#2b2a26';ctx.fillText(i.title,pad+1.5*u,y0-11.6*u)}
+    shadow();ctx.fillStyle='#fff';ctx.font=`${3.2*u}px ${SANS}`;
+    let y=y0+5*u;for(const s of sub){ctx.fillText(wrap(ctx,s,maxW)[0],pad,y);y+=4.4*u}
+  }
+  else if(S.style==='card'){
+    ctx.font=`${3.1*u}px ${SANS}`;
+    const lines=sub.flatMap(s=>wrap(ctx,s,maxW*.78-6*u));
+    const ch=(13+lines.length*4.3+(i.title?5:0))*u,cw=Math.min(maxW,70*u),x=pad,y=H-pad-ch;
+    ctx.fillStyle='rgba(255,253,247,.92)';ctx.beginPath();ctx.roundRect(x,y,cw,ch,2.4*u);ctx.fill();
+    ctx.fillStyle='#2f4a3a';ctx.fillRect(x,y,cw,i.title?5*u:1.2*u);
+    let yy=y+(i.title?5:1.2)*u;
+    if(i.title){ctx.fillStyle='#fff';ctx.font=`600 ${3*u}px ${SANS}`;ctx.fillText(i.title,x+3*u,y+3.6*u)}
+    ctx.fillStyle='#2b2a26';ctx.font=`700 ${7.5*u}px ${SANS}`;ctx.fillText(i.time,x+3*u,yy+8*u);
+    const tw=ctx.measureText(i.time).width;ctx.font=`${3*u}px ${SANS}`;ctx.fillStyle='#6f6b5e';
+    ctx.fillText(`${i.date}  ${i.week}`,x+5*u+tw,yy+8*u);
+    ctx.fillStyle='#2b2a26';ctx.font=`${3.1*u}px ${SANS}`;yy+=13*u;
+    for(const l of lines){ctx.fillText(l,x+3*u,yy);yy+=4.3*u}
+  }
+  else if(S.style==='line'){
+    const t=[`${i.date} ${i.time}:${i.sec}`,i.place,i.note,i.title].filter(Boolean).join('  ·  ');
+    ctx.font=`${2.8*u}px ${SANS}`;const ls=wrap(ctx,t,maxW-4*u);
+    const h=(ls.length*3.8+2.4)*u;ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(0,H-h,W,h);
+    ctx.fillStyle='#fff';let y=H-h+3.6*u;for(const l of ls){ctx.fillText(l,pad,y);y+=3.8*u}
+  }
+  else{ // poem 文艺
+    shadow();ctx.fillStyle='#fffdf2';ctx.textAlign='right';
+    ctx.font=`700 ${11*u}px ${SERIF}`;ctx.fillText(i.time,W-pad,H-pad-(sub.length*4.2+7)*u);
+    ctx.font=`500 ${3.4*u}px ${SERIF}`;ctx.fillText(`${i.date} · ${i.week}`+(i.title?` · ${i.title}`:''),W-pad,H-pad-(sub.length*4.2+1.6)*u);
+    ctx.font=`${3*u}px ${SERIF}`;let y=H-pad-(sub.length-1)*4.2*u;
+    for(const s of sub){ctx.fillText(wrap(ctx,s,maxW)[0],W-pad,y);y+=4.2*u}
+    ctx.textAlign='left';
+  }
+  ctx.restore();
+}
+
+/* ---------- 实时预览叠加 ---------- */
+function drawLive(){
+  const r=stage.getBoundingClientRect(),dpr=devicePixelRatio||1;
+  live.width=r.width*dpr;live.height=r.height*dpr;
+  const c=live.getContext('2d');c.clearRect(0,0,live.width,live.height);
+  mark(c,live.width,live.height,new Date(),mode==='video');
+}
+new ResizeObserver(drawLive).observe(stage);
+setInterval(drawLive,1000);
+
+/* ---------- 拍照 / 录像 / 导入 ---------- */
+function compose(src,sw,sh,mirror,date){
+  const cv=document.createElement('canvas');cv.width=sw;cv.height=sh;
+  const c=cv.getContext('2d');
+  if(mirror){c.translate(sw,0);c.scale(-1,1)}c.drawImage(src,0,0,sw,sh);c.setTransform(1,0,0,1,0,0);
+  mark(c,sw,sh,date);
+  return new Promise(res=>cv.toBlob(b=>res(b),'image/jpeg',+S.q));
+}
+function addShot(blob,d,kind='photo',poster=null,ext='jpg'){
+  const url=URL.createObjectURL(blob);shots.unshift({blob,url,d,kind,poster:poster||url,ext});
+  const g=$('bGal');g.style.backgroundImage=`url(${poster||url})`;g.textContent=kind==='video'?'🎬':'';
+}
+function setMode(m){
+  if(rec)return;mode=m;
+  for(const b of $('modes').children)b.classList.toggle('on',b.dataset.m===m);
+  $('bShot').classList.toggle('vmode',m==='video');
+  $('bShot').setAttribute('aria-label',m==='video'?'开始录像':'拍照');drawLive();
+}
+$('modes').onclick=e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)};
+const MIMES=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
+async function startRec(){
+  if(!vid.videoWidth||!window.MediaRecorder){toast(vid.videoWidth?'此浏览器不支持录像':'🔒 相机未打开，录像需要 localhost 或 https 地址');return}
+  const vw=vid.videoWidth,vh=vid.videoHeight,k=Math.min(1,1920/Math.max(vw,vh));
+  const w=Math.round(vw*k/2)*2,h=Math.round(vh*k/2)*2,mirror=facing==='user';
+  const cv=document.createElement('canvas');cv.width=w;cv.height=h;const c=cv.getContext('2d');
+  const draw=()=>{if(mirror){c.setTransform(-1,0,0,1,w,0)}c.drawImage(vid,0,0,w,h);c.setTransform(1,0,0,1,0,0);mark(c,w,h,new Date(),true)};
+  draw();
+  const poster=cv.toDataURL('image/jpeg',.6);
+  const out=cv.captureStream(30);
+  let mic=null;
+  try{mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true}});mic.getAudioTracks().forEach(t=>out.addTrack(t))}catch(e){toast('🔇 未获得麦克风，录制无声视频')}
+  const mime=MIMES.find(m=>MediaRecorder.isTypeSupported(m))||'';
+  const mr=new MediaRecorder(out,mime?{mimeType:mime,videoBitsPerSecond:8e6}:{});
+  const chunks=[],d=new Date(),t0=Date.now();
+  mr.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  mr.onstop=()=>{
+    const type=mr.mimeType||mime||'video/webm',ext=type.includes('mp4')?'mp4':'webm';
+    addShot(new Blob(chunks,{type}),d,'video',poster,ext);
+    mic&&mic.getTracks().forEach(t=>t.stop());out.getTracks().forEach(t=>t.stop());
+    toast(`🎬 已录好（${ext.toUpperCase()}），点左下角保存`);
+  };
+  rec={mr,draw,t0,timer:setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('recb').textContent=`🔴 ${p2(Math.floor(s/60))}:${p2(s%60)}`},500)};
+  const loop=()=>{if(!rec)return;draw();rec.raf=requestAnimationFrame(loop)};loop();
+  /* 页面在后台时 rAF 停止，用定时器兜底 */
+  rec.bg=setInterval(()=>{if(document.hidden&&rec)draw()},66);
+  mr.start(1000);
+  $('recb').textContent='🔴 00:00';$('recb').hidden=false;$('bShot').classList.add('rec');$('bShot').setAttribute('aria-label','停止录像');
+  $('bFlip').disabled=true;
+}
+function stopRec(){
+  if(!rec)return;cancelAnimationFrame(rec.raf);clearInterval(rec.timer);clearInterval(rec.bg);
+  rec.mr.stop();rec=null;
+  $('recb').hidden=true;$('bShot').classList.remove('rec');$('bShot').setAttribute('aria-label','开始录像');$('bFlip').disabled=false;
+}
+$('bShot').onclick=async()=>{
+  if(mode==='video'){rec?stopRec():startRec();return}
+  if(!vid.videoWidth){$('cap').click();return}
+  const f=$('flash');f.style.opacity=.8;setTimeout(()=>f.style.opacity=0,120);
+  const d=new Date(),b=await compose(vid,vid.videoWidth,vid.videoHeight,facing==='user',d);
+  addShot(b,d);toast('✨ 已拍下，点左下角保存');
+};
+$('bImp').onclick=()=>$('file').click();
+/* ---------- 快捷键 ---------- */
+document.addEventListener('keydown',e=>{
+  if(document.querySelector('dialog[open]')||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+  const k=e.key.toLowerCase(),A={' ':'bShot',enter:'bShot',f:'bFlip',l:'bTorch',s:'bSet',g:'bGal',i:'bImp'};
+  if(A[k]){e.preventDefault();$(A[k]).click()}
+  else if(k==='v'){setMode(mode==='video'?'photo':'video')}
+  else if('1234'.includes(k)&&k){S.style=STYLES[+k-1].k;save();chips();drawLive()}
+});
+$('cap').onchange=$('file').onchange=async e=>{
+  for(const f of e.target.files){
+    const img=await createImageBitmap(f).catch(()=>null);if(!img)continue;
+    const d=new Date(f.lastModified||Date.now());
+    addShot(await compose(img,img.width,img.height,false,d),d);
+  }
+  e.target.value='';toast('🖼️ 已加水印（时间取照片修改时间）');
+};
+
+/* ---------- 相册 / 保存 / 分享 ---------- */
+const fname=s=>{const d=s.d;return`${s.kind==='video'?'VID':'IMG'}_${d.getFullYear()}${p2(d.getMonth()+1)}${p2(d.getDate())}_${p2(d.getHours())}${p2(d.getMinutes())}${p2(d.getSeconds())}.${s.ext}`};
+function dl(s){const a=document.createElement('a');a.href=s.url;a.download=fname(s);document.body.appendChild(a);a.click();a.remove()}
+function grid(){$('grid').innerHTML=shots.length?shots.map((s,k)=>`<div class="gi" data-k="${k}"><img src="${s.poster}" alt="${s.kind==='video'?'视频':'照片'} ${k+1}">${s.kind==='video'?'<span>🎬 视频</span>':''}</div>`).join(''):'<div class="empty" style="grid-column:1/-1">🍃 还没有照片或视频</div>'}
+function resetThumb(){const g=$('bGal'),s=shots[0];if(s){g.style.backgroundImage=`url(${s.poster})`;g.textContent=s.kind==='video'?'🎬':''}else{g.style.backgroundImage='';g.textContent='🗂️'}}
+$('bGal').onclick=()=>{grid();$('dGal').showModal()};
+$('bCloseG').onclick=()=>$('dGal').close();
+$('grid').onclick=e=>{const it=e.target.closest('.gi');if(!it)return;cur=+it.dataset.k;const s=shots[cur],v=s.kind==='video';
+  $('vImg').hidden=v;$('vVid').hidden=!v;if(v){$('vVid').src=s.url}else{$('vImg').src=s.url}$('dView').showModal()};
+$('dView').onclose=()=>{$('vVid').pause()};
+$('bCloseV').onclick=()=>$('dView').close();
+$('bSave').onclick=()=>{dl(shots[cur]);toast('💾 已保存')};
+$('bSaveAll').onclick=()=>{shots.forEach((s,k)=>setTimeout(()=>dl(s),k*400));toast(`💾 正在保存 ${shots.length} 个文件`)};
+$('bDel').onclick=()=>{URL.revokeObjectURL(shots[cur].url);shots.splice(cur,1);$('dView').close();grid();resetThumb()};
+$('bShare').onclick=async()=>{
+  const s=shots[cur],file=new File([s.blob],fname(s),{type:s.blob.type||'image/jpeg'});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]}))await navigator.share({files:[file],title:S.title});else{dl(s);toast('此浏览器不支持分享，已改为保存')}}catch(e){}
+};
+
+/* ---------- 设置 ---------- */
+$('bSet').onclick=()=>{$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('dSet').showModal()};
+$('dSet').onclose=()=>{
+  const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value});
+  save();drawLive();
+};
+
+chips();drawLive();startCam();locate();
+document.fonts&&document.fonts.ready.then(drawLive);
+}
+</script>
+</body>
+</html>
