@@ -149,8 +149,8 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
     <button id="bMan">✏️ 手动</button>
   </div>
   <div class="man" id="man" hidden>
-    <div class="row"><input id="manIn" placeholder="例如 192.168.1.23:8080" inputmode="url" autocomplete="off"><button id="bManGo" style="flex:none">连接</button></div>
-    <div class="tip">在 Ubuntu 上打开晴窗时，浏览器地址栏里的「IP:端口」就是它。</div>
+    <div class="row"><input id="manIn" placeholder="电脑 IP，例如 192.168.1.23" inputmode="url" autocomplete="off"><button id="bManGo" style="flex:none">连接</button></div>
+    <div class="tip">只填电脑的 IP 就行，端口自动用手机遥控的 8793。电脑 IP 在晴窗「🎨 设置 → 📱 手机遥控」里能看到，或者在 Ubuntu 终端运行 hostname -I。</div>
   </div>
   <div class="pair" id="pair" hidden>
     <b>🔑 第一次连接，需要配对</b>
@@ -263,7 +263,7 @@ let hubN=0;const HP={};
 window.qcHub=(id,code,txt)=>{const r=HP[id];if(!r)return;delete HP[id];let j=null;try{j=JSON.parse(txt)}catch(e){}r({code,j,txt})};
 const key=()=>hub&&S.keys[hub]||'';
 function hubReq(method,path,body,noKey){return new Promise(res=>{if(!N||!N.hub||!hub)return res({code:0,j:null});const id='h'+(++hubN);HP[id]=res;N.hub(id,hub,noKey?'':key(),method,path,body?JSON.stringify(body):'')})}
-async function found(addr){
+async function found(addr,retried){
   $('deepRow').hidden=true;$('svc').hidden=true;
   hub=addr;S.hub=addr;save();scanning=false;$('bar').hidden=true;$('hubTip').hidden=true;
   setSt('已找到 · '+addr+'，正在确认…','busy');
@@ -274,9 +274,20 @@ async function found(addr){
     setSt('找到 '+(r.j.host||'电脑')+' · 还没配对');$('pair').hidden=false;$('bOpen').disabled=true;$('pcCard').hidden=true;
     setTimeout(()=>$('pairIn').focus(),200);return;
   }
-  // 老版本晴窗 / 别的网页：只能直接打开
-  setSt('已找到 · '+addr,'ok');$('bOpen').disabled=false;$('pcCard').hidden=true;
-  $('hubTip').hidden=false;$('hubTip').textContent='这不是晴窗的「📱 手机遥控」端口。把 ubuntu_hub.py 换成 v1.12，在「🎨 设置 → 📱 手机遥控」里开启，App 就能配对、用全部功能。';
+  // 不是遥控端口：先试同一台电脑的 8793（填成了互传 8791 / 本机 8790 / 备份 8792 也能自动纠正）
+  const [ip,port]=addr.split(':');
+  if(!retried&&port!=='8793'){setSt('这个端口不是手机遥控，试试 '+ip+':8793…','busy');return found(ip+':8793',true)}
+  $('pcCard').hidden=true;$('hubTip').hidden=false;
+  if(retried){
+    // 8793 也没有：电脑上的晴窗还没开「手机遥控」（或者还是旧版本）
+    hub=null;S.hub='';save();$('bOpen').disabled=true;
+    setSt(ip+' 上没有开「📱 手机遥控」');
+    $('hubTip').textContent='在电脑上：把 ubuntu_hub.py 换成 v1.12 → 打开晴窗「🎨 设置 → 📱 手机遥控」→ 点「▶️ 开启」（防火墙开着的话再点「🛡️ 防火墙放行」）。然后这里点「🔍 重新扫描」。注意：8791 是「📲 手机互传」的端口，要扫码才能进，不能手动填。';
+    return;
+  }
+  // 用户自己填的 8793 也不是晴窗：别的网页服务，允许直接打开
+  setSt('已找到 · '+addr+'（不是晴窗）','ok');$('bOpen').disabled=false;
+  $('hubTip').textContent='这个地址上不是晴窗的「📱 手机遥控」，只能当普通网页打开。';
 }
 function paired(info){
   $('pair').hidden=true;$('bOpen').disabled=false;
@@ -355,7 +366,7 @@ window.qcScanResult=addr=>{
   else{scanning=false;$('bar').hidden=true;hub=null;$('bOpen').disabled=true;setSt('没找到 Ubuntu 上的晴窗');$('hubTip').hidden=false;$('deepRow').hidden=false;
     $('hubTip').textContent='请确认：Ubuntu 开着、晴窗在运行、和手机是同一个 Wi‑Fi。还找不到就点「🔬 深度扫描」，或「✏️ 手动」填地址（Ubuntu 终端运行 hostname -I 可以看到 IP）。'}
 };
-window.qcCheckResult=(addr,ok)=>{if(ok)found(addr);else{setSt(addr+' 连不上','');toast('⚠️ '+addr+' 连不上，看看地址对不对')}};
+window.qcCheckResult=(addr,ok)=>{if(ok)found(addr);else{setSt(addr+' 连不上','');$('hubTip').hidden=false;$('hubTip').textContent='连不上：看看 IP 对不对、电脑上晴窗的「📱 手机遥控」开了没有（防火墙开着的话要点「🛡️ 防火墙放行」）。';toast('⚠️ '+addr+' 连不上')}};
 function scan(deep){
   if(!N||!N.scan){setSt('（网页预览里不能扫描局域网，装 App 才行）');return}
   if(scanning)return;scanning=true;
@@ -371,7 +382,7 @@ $('bMan').onclick=()=>{$('man').hidden=!$('man').hidden;if(!$('man').hidden){$('
 $('bManGo').onclick=()=>{
   let v=$('manIn').value.trim().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
   if(!/^[\w.-]+(:\d{2,5})?$/.test(v)){toast('格式：IP:端口，例如 192.168.1.23:8080');return}
-  if(!/:\d+$/.test(v))v+=':8080';
+  if(!/:\d+$/.test(v))v+=':8793';   // 只填 IP 就用手机遥控端口
   S.port=v.split(':')[1];save();
   if(N&&N.check){setSt('正在连接 '+v+'…','busy');N.check(v)}else found(v);
 };
