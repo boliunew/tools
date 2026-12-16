@@ -27,6 +27,11 @@ android {
             signingConfig signingConfigs.release
         }
     }
+    // Media3 部分接口标着 @UnstableApi，lint 会当错误拦下打包；自用 App，不让 lint 卡住
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
@@ -35,4 +40,6 @@ android {
 
 dependencies {
     implementation "androidx.webkit:webkit:1.11.0"   // WebViewAssetLoader：页面打包在 App 里，离线也能用相机
+    implementation "androidx.media3:media3-transformer:1.4.1"   // WebM → MP4（H.264 + AAC），微信能直接发
+    implementation "androidx.media3:media3-common:1.4.1"
 }

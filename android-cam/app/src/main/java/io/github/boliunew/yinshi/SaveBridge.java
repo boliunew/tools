@@ -1,15 +1,29 @@
 package io.github.boliunew.yinshi;
 
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
 import android.content.ContentResolver;
 import android.content.ContentValues;
+import android.content.Intent;
 import android.media.MediaScannerConnection;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Environment;
+import android.os.Handler;
+import android.os.Looper;
 import android.provider.MediaStore;
 import android.util.Base64;
 import android.webkit.JavascriptInterface;
+import android.webkit.WebView;
+
+import androidx.media3.common.MediaItem;
+import androidx.media3.common.MimeTypes;
+import androidx.media3.transformer.Composition;
+import androidx.media3.transformer.ExportException;
+import androidx.media3.transformer.ExportResult;
+import androidx.media3.transformer.Transformer;
+
+import org.json.JSONObject;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -18,26 +32,33 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 /**
- * 页面拍好的照片 / 视频分块交给这里，存进相册 DCIM/印时（和系统相机的照片在一起，相册里是单独的「印时」相簿）。
- * 页面端用法见 index.html 里的 nativeSave()（window.YinshiNative）。
+ * 页面拍好的照片 / 视频分块交给这里，存进相册 DCIM/印时。
+ * 视频：网页录的是 WebM（安卓网页的 MP4 编码会卡帧），这里用 Media3 Transformer 转成 H.264 + AAC 的 MP4，
+ * 微信等 App 都能直接发。转完通过 window.yinshiDone(id, ok, msg, uri, name) 告诉页面。
+ * 分享：share(uri, mime) 打开系统分享（微信、Telegram…）。
  */
 public class SaveBridge {
     private static final String FOLDER = "印时";
     private final Activity act;
+    private final WebView web;
     private final Map<String, Part> parts = new HashMap<>();
+    private final Handler main = new Handler(Looper.getMainLooper());
+    private final ExecutorService io = Executors.newSingleThreadExecutor();
 
     private static class Part { File file; FileOutputStream out; String name; String mime; }
 
-    SaveBridge(Activity act) { this.act = act; }
+    SaveBridge(Activity act, WebView web) { this.act = act; this.web = web; }
 
     @JavascriptInterface
     public String saveStart(String name, String mime) {
         try {
             Part p = new Part();
             p.name = cleanName(name);
-            p.mime = (mime == null || mime.isEmpty()) ? guess(p.name) : mime.split(";")[0];
+            p.mime = (mime == null || mime.isEmpty()) ? guess(p.name) : mime.split(";")[0].trim();
             File dir = new File(act.getCacheDir(), "saving");
             dir.mkdirs();
             p.file = File.createTempFile("part_", ".bin", dir);
@@ -64,7 +85,10 @@ public class SaveBridge {
         }
     }
 
-    /** 以「✅」开头表示存好了，否则是出错原因。 */
+    /**
+     * 照片：立刻存好，返回「✅ 位置\nuri\n文件名」。
+     * WebM 视频：返回「⏳」，后台转成 MP4，完成后调用页面的 window.yinshiDone。
+     */
     @JavascriptInterface
     public String saveEnd(String id) {
         Part p;
@@ -72,7 +96,17 @@ public class SaveBridge {
         if (p == null) return "保存失败：数据没传完整";
         try {
             p.out.close();
-            return "✅ " + store(p);
+        } catch (Exception e) {
+            p.file.delete();
+            return "保存失败：" + e.getMessage();
+        }
+        if (p.mime.equals("video/webm")) {
+            toMp4(id, p);
+            return "⏳";
+        }
+        try {
+            String[] r = store(p.file, p.name, p.mime);
+            return "✅ " + r[0] + "\n" + r[1] + "\n" + p.name;
         } catch (Exception e) {
             return "保存失败：" + e.getMessage();
         } finally {
@@ -89,19 +123,84 @@ public class SaveBridge {
         p.file.delete();
     }
 
-    private String store(Part p) throws Exception {
-        boolean video = p.mime.startsWith("video/");
+    /** 打开系统分享面板（微信、Telegram、短信…） */
+    @JavascriptInterface
+    public boolean share(String uri, String mime) {
+        if (uri == null || uri.isEmpty()) return false;
+        Intent i = new Intent(Intent.ACTION_SEND);
+        i.setType(mime == null || mime.isEmpty() ? "*/*" : mime);
+        i.putExtra(Intent.EXTRA_STREAM, Uri.parse(uri));
+        i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        try {
+            act.runOnUiThread(() -> act.startActivity(Intent.createChooser(i, "分享到")));
+            return true;
+        } catch (ActivityNotFoundException e) {
+            return false;
+        }
+    }
+
+    // ---------- WebM → MP4 ----------
+    private void toMp4(String id, Part p) {
+        File mp4 = new File(p.file.getParentFile(), "out_" + id + ".mp4");
+        String name = p.name.replaceAll("(?i)\\.webm$", "") + ".mp4";
+        main.post(() -> {
+            try {
+                Transformer t = new Transformer.Builder(act)
+                        .setVideoMimeType(MimeTypes.VIDEO_H264)
+                        .setAudioMimeType(MimeTypes.AUDIO_AAC)
+                        .addListener(new Transformer.Listener() {
+                            @Override
+                            public void onCompleted(Composition c, ExportResult r) {
+                                io.execute(() -> finish(id, mp4, name, "video/mp4", p.file, null));
+                            }
+
+                            @Override
+                            public void onError(Composition c, ExportResult r, ExportException e) {
+                                io.execute(() -> finish(id, p.file, p.name, "video/webm", mp4, "转 MP4 失败，已存为 WebM"));
+                            }
+                        })
+                        .build();
+                t.start(MediaItem.fromUri(Uri.fromFile(p.file)), mp4.getAbsolutePath());
+            } catch (Exception e) {
+                io.execute(() -> finish(id, p.file, p.name, "video/webm", mp4, "转 MP4 失败，已存为 WebM"));
+            }
+        });
+    }
+
+    private void finish(String id, File f, String name, String mime, File cleanup, String warn) {
+        String js;
+        try {
+            String[] r = store(f, name, mime);
+            js = call(id, true, (warn == null ? "" : "⚠️ " + warn + " · ") + r[0], r[1], name);
+        } catch (Exception e) {
+            js = call(id, false, "保存失败：" + e.getMessage(), "", "");
+        } finally {
+            f.delete();
+            if (cleanup != null) cleanup.delete();
+        }
+        final String code = js;
+        act.runOnUiThread(() -> web.evaluateJavascript(code, null));
+    }
+
+    private static String call(String id, boolean ok, String msg, String uri, String name) {
+        return "window.yinshiDone&&window.yinshiDone(" + JSONObject.quote(id) + "," + ok + ","
+                + JSONObject.quote(msg) + "," + JSONObject.quote(uri) + "," + JSONObject.quote(name) + ")";
+    }
+
+    /** 存进相册 DCIM/印时，返回 {显示位置, content:// 地址} */
+    private String[] store(File src, String name, String mime) throws Exception {
+        boolean video = mime.startsWith("video/");
         if (Build.VERSION.SDK_INT >= 29) {
             Uri col = video ? MediaStore.Video.Media.EXTERNAL_CONTENT_URI : MediaStore.Images.Media.EXTERNAL_CONTENT_URI;
             ContentResolver cr = act.getContentResolver();
             ContentValues v = new ContentValues();
-            v.put(MediaStore.MediaColumns.DISPLAY_NAME, p.name);
-            v.put(MediaStore.MediaColumns.MIME_TYPE, p.mime);
+            v.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
+            v.put(MediaStore.MediaColumns.MIME_TYPE, mime);
             v.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DCIM + "/" + FOLDER);
             v.put(MediaStore.MediaColumns.IS_PENDING, 1);
             Uri u = cr.insert(col, v);
             if (u == null) throw new Exception("系统不让存");
-            try (InputStream in = new FileInputStream(p.file); OutputStream out = cr.openOutputStream(u)) {
+            try (InputStream in = new FileInputStream(src); OutputStream out = cr.openOutputStream(u)) {
                 copy(in, out);
             } catch (Exception e) {
                 cr.delete(u, null, null);
@@ -110,17 +209,17 @@ public class SaveBridge {
             v.clear();
             v.put(MediaStore.MediaColumns.IS_PENDING, 0);
             cr.update(u, v, null, null);
-            return "DCIM/" + FOLDER + "/" + p.name;
+            return new String[]{"DCIM/" + FOLDER + "/" + name, u.toString()};
         }
         // 安卓 9 及以下
         File dir = new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DCIM), FOLDER);
         dir.mkdirs();
-        File dst = new File(dir, p.name);
-        try (InputStream in = new FileInputStream(p.file); OutputStream out = new FileOutputStream(dst)) {
+        File dst = new File(dir, name);
+        try (InputStream in = new FileInputStream(src); OutputStream out = new FileOutputStream(dst)) {
             copy(in, out);
         }
-        MediaScannerConnection.scanFile(act, new String[]{dst.getAbsolutePath()}, new String[]{p.mime}, null);
-        return "DCIM/" + FOLDER + "/" + p.name;
+        MediaScannerConnection.scanFile(act, new String[]{dst.getAbsolutePath()}, new String[]{mime}, null);
+        return new String[]{"DCIM/" + FOLDER + "/" + name, ""};
     }
 
     private static String guess(String n) {

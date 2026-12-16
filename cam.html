@@ -17,7 +17,7 @@ header h1{font:700 20px/1.1 "Noto Serif SC",serif;margin:0;color:var(--sage)}
 header small{color:#8a8677;font-size:12px}
 header .sp{flex:1}
 .stage{position:relative;flex:1;min-height:0;margin:0 12px;border-radius:18px;overflow:hidden;background:#1d221e}
-video,#still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage video,#still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #still{object-fit:contain;background:#1d221e}
 #live{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .msg{position:absolute;inset:0;cursor:pointer;display:grid;place-items:center;text-align:center;color:#e9e5d6;padding:24px}
@@ -55,7 +55,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
 .shoot.rec i{width:26px;height:26px;border-radius:6px}
 @keyframes pulse{50%{box-shadow:0 0 0 10px #b4473a33}}
 .recb{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:#b4473a;color:#fff;font:600 14px system-ui;padding:4px 12px;border-radius:14px}
-#vVid{width:100%;border-radius:12px;background:#000}
+#vVid,#vImg{display:block;width:100%;max-height:58vh;object-fit:contain;border-radius:12px;background:#1d221e}
+#dView .sheet{overflow-y:auto;max-height:88vh}
 .empty{color:#8a8677;text-align:center;padding:24px 0}
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 110px);transform:translateX(-50%);background:var(--sage);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.show{opacity:1}
@@ -122,7 +123,7 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
 </div></dialog>
 
 <dialog id="dView"><div class="sheet">
-  <img id="vImg" alt="" style="width:100%;border-radius:12px">
+  <img id="vImg" alt="">
   <video id="vVid" controls playsinline hidden></video>
   <div class="row"><button id="bSave">💾 保存</button><button id="bShare">📤 分享</button><button id="bDel">🗑️ 删除</button></div>
   <div class="row"><button id="bCloseV">↩️ 返回</button></div>
@@ -313,24 +314,35 @@ if(window.YinshiNative)setTimeout(()=>{$('saveHint').textContent='📥 App：拍
 window.yinshiShutter=()=>{if(!document.querySelector('dialog[open]'))$('bShot').click()};
 fetch('api/ping').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok){LOCAL=j;$('saveHint').textContent='📥 本地版：拍完直接存进相册 '+j.dir}}).catch(()=>{});
 /* 保存一个文件：App 里直接存相册 → 本地 Termux 服务存相册 → 网页下载 */
+/* App 里：照片立刻存好；WebM 视频由 App 转成 MP4 再存（微信能直接发），转完回调 yinshiDone */
+const PEND={};
+window.yinshiDone=(id,ok,msg,uri,name)=>{const f=PEND[id];if(!f)return;delete PEND[id];ok?f.ok({msg,uri,name}):f.bad(new Error(msg))};
 function nativeSave(s){
-  return new Promise((ok,bad)=>{
+  if(s.saving)return s.saving;
+  return s.saving=new Promise((ok,bad)=>{
     const N=window.YinshiNative,b=s.blob,id=N.saveStart(fname(s),b.type||'');
     if(!id)return bad(new Error('App 不能保存'));
     const CH=786432;let i=0;
     const next=()=>{
-      if(i>=b.size){const r=N.saveEnd(id);return r.indexOf('✅')===0?ok(r.slice(2)):bad(new Error(r))}
+      if(i>=b.size){
+        const r=N.saveEnd(id);
+        if(r==='⏳'){PEND[id]={ok,bad};toast('⏳ 正在转成 MP4…');return}
+        if(r.indexOf('✅')===0){const [msg,uri,name]=r.slice(2).split('\n');return ok({msg,uri,name})}
+        return bad(new Error(r));
+      }
       const fr=new FileReader();
       fr.onload=()=>{const t=String(fr.result);if(!N.saveChunk(id,t.slice(t.indexOf(',')+1)))return bad(new Error('保存失败'));i+=CH;setTimeout(next,0)};
       fr.onerror=()=>{N.saveCancel(id);bad(new Error('读取失败'))};
       fr.readAsDataURL(b.slice(i,i+CH));
     };next();
-  });
+  }).then(r=>{s.saved=true;s.uri=r.uri;s.savedName=r.name;s.mime=/\.mp4$/i.test(r.name)?'video/mp4':(s.kind==='video'?'video/webm':'image/jpeg');return r})
+    .catch(e=>{s.saving=null;throw e});
 }
 function saveOne(s){
   const later=t=>setTimeout(()=>toast(t),60);
   if(window.YinshiNative){
-    nativeSave(s).then(w=>{s.saved=true;later('📥 已存入相册 · DCIM/印时')}).catch(e=>later('⚠️ '+e.message));
+    if(s.uri){later('📥 已在相册 · '+(s.savedName||''));return}
+    nativeSave(s).then(r=>later(r.msg.indexOf('⚠️')===0?r.msg:'📥 已存入相册 · '+r.msg)).catch(e=>later('⚠️ '+e.message));
   }else if(LOCAL){
     fetch('api/save?name='+encodeURIComponent(fname(s)),{method:'POST',body:s.blob})
       .then(r=>r.ok?r.json():Promise.reject()).then(j=>{s.saved=true;later(`📥 已存入相册 · ${j.dir}`)})
@@ -429,7 +441,13 @@ $('bSave').onclick=()=>saveOne(shots[cur]);
 $('bSaveAll').onclick=()=>{shots.forEach((s,k)=>setTimeout(()=>saveOne(s),k*400));toast(`💾 正在保存 ${shots.length} 个文件`)};
 $('bDel').onclick=()=>{URL.revokeObjectURL(shots[cur].url);shots.splice(cur,1);$('dView').close();grid();resetThumb()};
 $('bShare').onclick=async()=>{
-  const s=shots[cur],file=new File([s.blob],fname(s),{type:s.blob.type||'image/jpeg'});
+  const s=shots[cur];
+  if(window.YinshiNative){
+    /* 先存进相册（视频会先转 MP4），再打开系统分享 → 选微信 */
+    try{await nativeSave(s);if(!s.uri||!window.YinshiNative.share(s.uri,s.mime))toast('⚠️ 分享失败，可以去相册里分享')}catch(e){toast('⚠️ '+e.message)}
+    return;
+  }
+  const file=new File([s.blob],fname(s),{type:s.blob.type||'image/jpeg'});
   try{if(navigator.canShare&&navigator.canShare({files:[file]}))await navigator.share({files:[file],title:S.title});else{dl(s);toast('此浏览器不支持分享，已改为保存')}}catch(e){}
 };
 

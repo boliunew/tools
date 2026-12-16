@@ -62,7 +62,7 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(true);
 
-        web.addJavascriptInterface(new SaveBridge(this), "YinshiNative");
+        web.addJavascriptInterface(new SaveBridge(this, web), "YinshiNative");
 
         web.setWebViewClient(new WebViewClient() {
             @Override
