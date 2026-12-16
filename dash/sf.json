@@ -1,71 +1,86 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-14T12:45:51.257264Z",
+ "eventsUpdatedAt": "2026-12-16T12:05:26.612043Z",
  "ranges": {
-  "today": "2026-12-14",
+  "today": "2026-12-16",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
-   "bucket": "today",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
+   "title": "San Francisco Ballet: The Nutcracker",
+   "startTime": "2:00 PM",
    "endTime": null,
-   "note": "Holiday concert at Davies Symphony Hall.",
-   "price": null,
-   "sourceUrl": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "startTime": "7:30 PM",
-   "title": "Home for the Holidays: All-4-One, Sheena Easton, Ruben Studdard & Lindsey Webster",
-   "venue": "Davies Symphony Hall"
+   "venue": "War Memorial Opera House, 301 Van Ness Avenue",
+   "category": "Ballet",
+   "price": "Tickets",
+   "note": "Matinee and 7:00 PM performances.",
+   "sourceUrl": "https://theemberlist.com/san-francisco-ca/things-to-do",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Francisco"
   },
   {
+   "title": "Unsilent Night SF",
+   "startTime": "6:00 PM",
+   "endTime": "7:00 PM",
+   "venue": "Golden Gate Valley Branch Library, 1801 Green St",
+   "category": "Community",
+   "price": "Free",
+   "note": "Phil Kline's participatory boombox carol walk through the Marina.",
+   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-11-to-17-2026/",
    "bucket": "today",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "Rapper Hunxho live at August Hall.",
-   "price": "$44.95",
-   "sourceUrl": "https://kpcr.org/concerts/sf-bay-area",
-   "startTime": "8:00 PM",
-   "title": "Hunxho",
-   "venue": "August Hall, 420 Mason St"
+   "dayLabel": "周三",
+   "city": "San Francisco"
   },
   {
-   "bucket": "today",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "Folk singer-songwriter Willi Carlisle with Amelia Day.",
-   "price": "$34.01",
-   "sourceUrl": "https://kpcr.org/concerts/sf-bay-area",
-   "startTime": "8:00 PM",
-   "title": "Willi Carlisle with Amelia Day",
-   "venue": "The Independent"
-  },
-  {
-   "bucket": "today",
-   "category": "Performance",
-   "city": "San Francisco",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "Live show with Criminal podcast host Phoebe Judge.",
-   "price": "$60",
-   "sourceUrl": "https://kpcr.org/concerts/sf-bay-area",
+   "title": "Elf the Musical",
    "startTime": "7:00 PM",
-   "title": "Criminal Presents: Don't Worry with Phoebe Judge",
-   "venue": "Bimbo's 365 Club"
+   "endTime": null,
+   "venue": "Golden Gate Theater",
+   "category": "Theatre",
+   "price": "Tickets",
+   "note": "Touring production of Elf the Musical.",
+   "sourceUrl": "https://www.agilis.dating/events/us/san-francisco?when=7d",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Francisco"
+  },
+  {
+   "title": "Yung Gravy: The Joyrider Tour",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "The Fillmore, 1805 Geary Boulevard",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Yung Gravy live at The Fillmore.",
+   "sourceUrl": "https://theemberlist.com/san-francisco-ca/things-to-do",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Francisco"
+  },
+  {
+   "title": "Kim Petras: De-Tour",
+   "startTime": "9:00 PM",
+   "endTime": null,
+   "venue": "The Midway, 900 Marin St",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Kim Petras De-Tour at The Midway.",
+   "sourceUrl": "https://theemberlist.com/bay-area/live-music",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Francisco"
   }
  ],
  "events": [
@@ -177,67 +192,67 @@
  ],
  "weather": {
   "current": {
-   "temp": 43,
-   "feelsLike": 37,
-   "high": 61,
-   "low": 42,
-   "description": "Clear",
+   "temp": 44,
+   "feelsLike": 40,
+   "high": 60,
+   "low": 43,
+   "description": "Mainly clear",
    "precipChance": 0,
-   "humidity": 69,
-   "wind": "5 mph",
+   "humidity": 80,
+   "wind": "2 mph",
    "uvIndex": 3,
-   "airQualityIndex": 58,
+   "airQualityIndex": 64,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-14",
-   "high": 61,
-   "low": 42,
+   "date": "2026-12-16",
+   "high": 60,
+   "low": 43,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 61 and lows around 42."
+   "summary": "Overcast. Highs around 60 and lows around 43."
   },
   "daily": [
    {
-    "date": "2026-12-14",
-    "high": 61,
-    "low": 42,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-15",
-    "high": 60,
-    "low": 46,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-16",
-    "high": 59,
-    "low": 52,
-    "precipChance": 16
+    "high": 60,
+    "low": 43,
+    "precipChance": 0
    },
    {
     "date": "2026-12-17",
     "high": 58,
-    "low": 51,
-    "precipChance": 16
+    "low": 46,
+    "precipChance": 1
    },
    {
     "date": "2026-12-18",
-    "high": 61,
-    "low": 51,
+    "high": 63,
+    "low": 52,
     "precipChance": 0
    },
    {
     "date": "2026-12-19",
     "high": 63,
     "low": 52,
-    "precipChance": 1
+    "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 60,
-    "low": 51,
-    "precipChance": 33
+    "high": 61,
+    "low": 50,
+    "precipChance": 61
+   },
+   {
+    "date": "2026-12-21",
+    "high": 51,
+    "low": 46,
+    "precipChance": 37
+   },
+   {
+    "date": "2026-12-22",
+    "high": 51,
+    "low": 46,
+    "precipChance": 6
    }
   ],
   "weekend": [
@@ -246,7 +261,7 @@
     "day": "sat",
     "high": 63,
     "low": 52,
-    "precipChance": 1,
+    "precipChance": 0,
     "summary": "Overcast. Highs around 63 and lows around 52.",
     "wind": "5 mph",
     "hourly": []
@@ -254,15 +269,15 @@
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 60,
-    "low": 51,
-    "precipChance": 33,
-    "summary": "Light drizzle. Highs around 60 and lows around 51.",
-    "wind": "27 mph",
+    "high": 61,
+    "low": 50,
+    "precipChance": 61,
+    "summary": "Drizzle. Highs around 61 and lows around 50.",
+    "wind": "25 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-14T12:44:22.820223Z",
+  "fetchedAt": "2026-12-16T12:01:38.804049Z",
   "location": "San Francisco, CA"
  }
 }

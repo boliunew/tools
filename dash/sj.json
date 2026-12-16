@@ -1,86 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-14T12:45:51.258504Z",
+ "eventsUpdatedAt": "2026-12-16T12:05:26.613321Z",
  "ranges": {
-  "today": "2026-12-14",
+  "today": "2026-12-16",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
-   "bucket": "today",
-   "category": "Sports",
-   "city": "San Jose",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "NHL game at SAP Center.",
-   "price": "From $25",
-   "sourceUrl": "https://www.ticketmaster.com/venue/229393",
-   "startTime": "7:00 PM",
-   "title": "San Jose Sharks vs. Vancouver Canucks",
-   "venue": "SAP Center at San Jose, 525 W Santa Clara St"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "San Jose",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": "8:30 PM",
-   "note": "Free Christmas concert benefiting Catholic Charities' Cathedral Social Ministries.",
+   "title": "Light The World Giving Machine Silicon Valley",
+   "startTime": "11:00 AM",
+   "endTime": "2:00 PM",
+   "venue": "377 Santana Row",
+   "category": "Community",
    "price": "Free",
-   "sourceUrl": "https://www.ccscc.org/events",
-   "startTime": "7:30 PM",
-   "title": "Season of Hope: San Jose Symphonic Choir",
-   "venue": "Cathedral Basilica of St. Joseph, 80 S Market St"
-  },
-  {
+   "note": "Giving Machine at Santana Row, Dec 14-Jan 3.",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/16/",
    "bucket": "today",
-   "category": "Family",
-   "city": "San Jose",
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "day": "today",
-   "dayLabel": "周一",
-   "endTime": "9:00 PM",
-   "note": "Holiday night train and carousel, Dec 14-23.",
-   "price": "Train $10 / carousel $6",
-   "sourceUrl": "https://lenwoodgazette.com/christmas-events.html",
-   "startTime": "6:00 PM",
-   "title": "Holiday Night Train & Carousel",
-   "venue": "Billy Jones Wildcat Railroad, Oak Meadow Park, Los Gatos"
+   "dayLabel": "周三",
+   "city": "San Jose"
   },
   {
-   "bucket": "today",
+   "title": "Poor House Bistro Blues Jam",
+   "startTime": "5:00 PM",
+   "endTime": "8:00 PM",
+   "venue": "Poor House Bistro",
    "category": "Music",
-   "city": "San Jose",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "Weekly Monday-night jazz downtown.",
    "price": null,
-   "sourceUrl": "https://web.vibemap.com/list/downtown-san-jose-events",
-   "startTime": "7:00 PM",
-   "title": "Jazz Up Your Monday Night",
-   "venue": "Five Points"
+   "note": "Wednesday blues jam.",
+   "sourceUrl": "https://caldiscovery.com/san-jose-ca/this-week.html",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Jose"
   },
   {
-   "bucket": "today",
-   "category": "Festival",
-   "city": "San Jose",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
+   "title": "Frosty's Christmas Bar",
+   "startTime": "5:00 PM",
    "endTime": null,
-   "note": "Downtown holiday display running through Dec 31.",
-   "price": null,
-   "sourceUrl": "https://web.vibemap.com/list/downtown-san-jose-events",
-   "startTime": null,
-   "title": "Christmas in the Park",
-   "venue": "Plaza de Cesar Chavez"
+   "venue": "The Continental Bar - Lounge and Patio",
+   "category": "Nightlife",
+   "price": "Tickets",
+   "note": "Holiday pop-up bar in downtown San Jose.",
+   "sourceUrl": "https://www.agilis.dating/events/us/san-jose",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Jose"
+  },
+  {
+   "title": "A Magical Cirque Christmas",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "San Jose Center for the Performing Arts, 255 Almaden Boulevard",
+   "category": "Performance",
+   "price": "From $83.69",
+   "note": "Holiday variety show with acrobatics, comedy and magic.",
+   "sourceUrl": "https://www.findtick.com/cities/events-in-san-jose",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Jose"
+  },
+  {
+   "title": "Ato Walker",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "San Jose Improv",
+   "category": "Comedy",
+   "price": "Tickets",
+   "note": "Stand-up comedy at San Jose Improv.",
+   "sourceUrl": "https://www.findtick.com/cities/events-in-san-jose",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "San Jose"
   }
  ],
  "events": [
@@ -177,53 +177,41 @@
  ],
  "weather": {
   "current": {
-   "temp": 39,
-   "feelsLike": 32,
-   "high": 64,
-   "low": 37,
-   "description": "Clear",
+   "temp": 37,
+   "feelsLike": 34,
+   "high": 57,
+   "low": 36,
+   "description": "Fog",
    "precipChance": 0,
-   "humidity": 65,
-   "wind": "5 mph",
+   "humidity": 100,
+   "wind": "1 mph",
    "uvIndex": 3,
-   "airQualityIndex": 56,
+   "airQualityIndex": 59,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-14",
-   "high": 64,
-   "low": 37,
+   "date": "2026-12-16",
+   "high": 57,
+   "low": 36,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 64 and lows around 37."
+   "summary": "Foggy. Highs around 57 and lows around 36."
   },
   "daily": [
    {
-    "date": "2026-12-14",
-    "high": 64,
-    "low": 37,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-15",
-    "high": 62,
-    "low": 43,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-16",
-    "high": 61,
-    "low": 49,
+    "high": 57,
+    "low": 36,
     "precipChance": 0
    },
    {
     "date": "2026-12-17",
-    "high": 60,
-    "low": 48,
+    "high": 59,
+    "low": 41,
     "precipChance": 1
    },
    {
     "date": "2026-12-18",
-    "high": 63,
+    "high": 64,
     "low": 48,
     "precipChance": 0
    },
@@ -235,9 +223,21 @@
    },
    {
     "date": "2026-12-20",
-    "high": 64,
-    "low": 51,
-    "precipChance": 25
+    "high": 66,
+    "low": 47,
+    "precipChance": 59
+   },
+   {
+    "date": "2026-12-21",
+    "high": 51,
+    "low": 43,
+    "precipChance": 38
+   },
+   {
+    "date": "2026-12-22",
+    "high": 51,
+    "low": 40,
+    "precipChance": 3
    }
   ],
   "weekend": [
@@ -247,22 +247,22 @@
     "high": 65,
     "low": 49,
     "precipChance": 0,
-    "summary": "Partly cloudy. Highs around 65 and lows around 49.",
+    "summary": "Overcast. Highs around 65 and lows around 49.",
     "wind": "4 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 64,
-    "low": 51,
-    "precipChance": 25,
-    "summary": "Light drizzle. Highs around 64 and lows around 51.",
-    "wind": "14 mph",
+    "high": 66,
+    "low": 47,
+    "precipChance": 59,
+    "summary": "Light showers. Highs around 66 and lows around 47.",
+    "wind": "15 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-14T12:44:24.751303Z",
+  "fetchedAt": "2026-12-16T12:01:41.052948Z",
   "location": "San Jose, CA"
  }
 }

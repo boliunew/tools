@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-14T12:45:51.259107Z",
+ "eventsUpdatedAt": "2026-12-16T12:05:26.614237Z",
  "ranges": {
-  "today": "2026-12-14",
+  "today": "2026-12-16",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
-   "bucket": "today",
-   "category": "Sports",
-   "city": "Los Angeles",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "NBA game; Norm Nixon bobblehead night.",
-   "price": null,
-   "sourceUrl": "https://www.agilis.dating/events/us/los-angeles?when=7d",
+   "title": "Wang Leehom - The Best Place II World Tour",
    "startTime": "7:00 PM",
-   "title": "Los Angeles Lakers vs. New Orleans Pelicans",
-   "venue": "Crypto.com Arena"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "Los Angeles",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": "11:00 PM",
-   "note": "Gracie Abrams live with special guest Rachel Chinouriri.",
-   "price": "From $102.60",
-   "sourceUrl": "https://partiful.com/e/pl9DAn6CRTiDxY8D0vZr",
-   "startTime": "8:00 PM",
-   "title": "Gracie Abrams with Rachel Chinouriri",
-   "venue": "Kia Forum, 3900 W. Manchester Blvd., Inglewood"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "Los Angeles",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
    "endTime": null,
-   "note": "Jazz vocalist Gretchen Parlato; second set 9:30 PM.",
-   "price": null,
-   "sourceUrl": "https://crowdmate.app/concerts/los-angeles",
+   "venue": "Kia Forum, Inglewood",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Wang Leehom live at Kia Forum.",
+   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "Los Angeles"
+  },
+  {
+   "title": "Syd: Beard Tour",
    "startTime": "7:00 PM",
-   "title": "Gretchen Parlato",
-   "venue": "Blue Note Los Angeles"
-  },
-  {
-   "bucket": "today",
+   "endTime": null,
+   "venue": "The Wiltern",
    "category": "Music",
-   "city": "Los Angeles",
-   "date": "2026-12-14",
+   "price": "Tickets",
+   "note": "Syd live at The Wiltern.",
+   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
+   "bucket": "today",
+   "date": "2026-12-16",
    "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "Japanese girl group f5ve live at the Fonda.",
-   "price": null,
-   "sourceUrl": "https://crowdmate.app/concerts/los-angeles",
-   "startTime": "8:00 PM",
-   "title": "f5ve",
-   "venue": "The Fonda Theatre"
+   "dayLabel": "周三",
+   "city": "Los Angeles"
   },
   {
-   "bucket": "today",
-   "category": "Comedy",
-   "city": "Los Angeles",
-   "date": "2026-12-14",
-   "day": "today",
-   "dayLabel": "周一",
-   "endTime": null,
-   "note": "Stand-up in the Main Room; 21+, two-item minimum.",
-   "price": "$20",
-   "sourceUrl": "https://events.leapevents.com/event/demetri-martin-2026-december14th",
+   "title": "TYLA - The A*POP World Tour",
    "startTime": "8:00 PM",
-   "title": "Demetri Martin",
-   "venue": "The Comedy Store - Main Room, 8433 Sunset Blvd"
+   "endTime": null,
+   "venue": "YouTube Theater, Inglewood",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Tyla world tour stop in Inglewood.",
+   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "Los Angeles"
+  },
+  {
+   "title": "Chanticleer",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "Walt Disney Concert Hall",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Chanticleer holiday concert at Walt Disney Concert Hall.",
+   "sourceUrl": "https://thescenestar.com/los-angeles-show-list-by-the-scenestar/",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "Los Angeles"
+  },
+  {
+   "title": "David Archuleta",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "El Rey Theatre",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "David Archuleta live at El Rey Theatre.",
+   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
+   "bucket": "today",
+   "date": "2026-12-16",
+   "day": "today",
+   "dayLabel": "周三",
+   "city": "Los Angeles"
   }
  ],
  "events": [
@@ -177,92 +177,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 47,
-   "feelsLike": 39,
-   "high": 73,
-   "low": 46,
+   "temp": 51,
+   "feelsLike": 45,
+   "high": 77,
+   "low": 49,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 31,
+   "humidity": 45,
    "wind": "6 mph",
    "uvIndex": 4,
-   "airQualityIndex": 52,
+   "airQualityIndex": 65,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-14",
-   "high": 73,
-   "low": 46,
+   "date": "2026-12-16",
+   "high": 77,
+   "low": 49,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 73 and lows around 46."
+   "summary": "Overcast. Highs around 77 and lows around 49."
   },
   "daily": [
    {
-    "date": "2026-12-14",
-    "high": 73,
-    "low": 46,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-15",
-    "high": 76,
-    "low": 50,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-16",
-    "high": 73,
-    "low": 61,
+    "high": 77,
+    "low": 49,
     "precipChance": 0
    },
    {
     "date": "2026-12-17",
-    "high": 73,
-    "low": 60,
-    "precipChance": 1
+    "high": 77,
+    "low": 52,
+    "precipChance": 0
    },
    {
     "date": "2026-12-18",
-    "high": 75,
-    "low": 60,
+    "high": 77,
+    "low": 61,
     "precipChance": 0
    },
    {
     "date": "2026-12-19",
-    "high": 76,
-    "low": 62,
+    "high": 77,
+    "low": 63,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 73,
-    "low": 62,
-    "precipChance": 7
+    "high": 71,
+    "low": 61,
+    "precipChance": 40
+   },
+   {
+    "date": "2026-12-21",
+    "high": 62,
+    "low": 51,
+    "precipChance": 45
+   },
+   {
+    "date": "2026-12-22",
+    "high": 57,
+    "low": 47,
+    "precipChance": 5
    }
   ],
   "weekend": [
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 76,
-    "low": 62,
+    "high": 77,
+    "low": 63,
     "precipChance": 0,
-    "summary": "Mainly sunny. Highs around 76 and lows around 62.",
+    "summary": "Clear skies. Highs around 77 and lows around 63.",
     "wind": "6 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 73,
-    "low": 62,
-    "precipChance": 7,
-    "summary": "Clear skies. Highs around 73 and lows around 62.",
-    "wind": "7 mph",
+    "high": 71,
+    "low": 61,
+    "precipChance": 40,
+    "summary": "Light drizzle. Highs around 71 and lows around 61.",
+    "wind": "9 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-14T12:44:26.800648Z",
+  "fetchedAt": "2026-12-16T12:01:43.129112Z",
   "location": "Los Angeles, CA"
  }
 }
