@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T22:15:22Z",
+ "generated": "2026-12-16T23:15:25Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "Google 将支付10亿美元和解儿童AI滥用指控",
-     "d": "美国联邦贸易委员会指控Google在未获父母同意的情况下强迫儿童使用AI工具，Google同意支付创纪录的10亿美元罚金，并提供可关闭AI功能的搜索版本供学校和家庭使用。此案标志着COPPA下最高罚款，凸显监管机构对AI在未成年人中的应用进行更严格审查的趋势。",
+     "t": "Google 将支付10亿美元和解儿童AI使用争议",
+     "d": "Google 同意向美国联邦贸易委员会支付创纪录的10亿美元，以解决其在未获父母同意的情况下强制儿童使用AI工具的指控，并将提供可关闭AI功能的搜索版本。此事凸显监管机构对AI在未成年人中的使用加强监管的趋势。",
      "src": [
       {
        "n": "BBC",
@@ -20,8 +20,8 @@
      "full": true
     },
     {
-     "t": "四州起诉多家AI巨头称其技术‘超危害’",
-     "d": "美国肯塔基、纽罕布什尔、新墨西哥和罗德岛四州检察长联合提起联邦诉讼，要求对包括OpenAI、Anthropic、Google、Meta等在内的多家公司实施独立监督并对高风险AI造成的损害承担严格责任。此诉讼反映出州政府对AI安全的担忧升级，可能推动更严格的监管框架。",
+     "t": "四州起诉多家AI公司称其技术“极端危险”",
+     "d": "美国肯塔基、纽罕布什尔、新墨西哥和罗德岛四州联合向联邦法院起诉包括Anthropic、Alphabet、Meta、OpenAI、SpaceX及多家中国公司在内的多家AI企业，要求实施独立监管并对高危AI模型承担严格责任。此诉讼标志着州级层面对AI安全监管的强化。",
      "src": [
       {
        "n": "BBC",
@@ -31,8 +31,8 @@
      "full": true
     },
     {
-     "t": "Anthropic创始人称奇点已于今年夏季出现",
-     "d": "Anthropic联合创始人Jack Clark在伦敦会议上表示，AI已进入奇点阶段，引用其模型Claude在解决黎曼猜想等数学难题的实例。此言论加剧了业界对AI自我改进潜在风险的争议，可能影响监管讨论和投资者对AI前景的评估。",
+     "t": "Anthropic 联合创始人称奇点已到来",
+     "d": "Anthropic 联合创始人Jack Clark 表示，AI已开始进入奇点阶段，并引用Claude模型解决黎曼猜想等突破作为证据。该言论加剧了业界对AI快速超越人类能力的担忧。",
      "src": [
       {
        "n": "BBC",
@@ -120,8 +120,23 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "以色列炮击误伤叙利亚戈兰高地四名联合国维和人员",
-     "d": "在叙利亚戈兰高地，以色列军方误将炮弹射向联合国观察队，导致四名尼泊尔维和官兵死亡、12人受伤。以色列表示遗憾并展开调查。此事件可能加剧中东地区紧张局势，并对联合国维和行动的安全保障提出质疑。",
+     "t": "明尼苏达检方起诉移民特工谋杀亚历克斯·佩蒂",
+     "d": "明尼苏达州检方对美国移民特工Jesus Ochoa提出两项二级谋杀指控，指其在2026年1月射杀护士亚历克斯·佩蒂。此案突显联邦与州司法管辖权的冲突与对执法部门使用致命武力的审查。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "以色列炮击误伤叙利亚 UN 维和部队致四名尼泊尔官兵死亡",
+     "d": "以色列军方承认炮弹误中位于叙利亚戈兰高地的联合国停战观察部队，导致四名尼泊尔维和人员死亡、12人受伤。事件加剧了中东地区冲突对国际和平行动的安全风险。",
      "src": [
       {
        "n": "BBC",
@@ -135,8 +150,8 @@
      "full": true
     },
     {
-     "t": "美四州指控AI巨头危害公共安全并提起诉讼",
-     "d": "美国罗德岛、肯塔基、纽罕布什尔和新墨西哥四州检察长对OpenAI、Meta、Anthropic、Google、SpaceX等以及多家中国AI公司提起联邦诉讼，要求在发布高风险AI前进行独立安全审查，并对潜在危害承担严格责任。诉讼体现出州层面对AI潜在灾难性风险的高度警惕，可能推动行业安全监管的立法。",
+     "t": "四州起诉 AI 巨头称其技术潜在灾难性风险",
+     "d": "美国四州再次对OpenAI、Meta、Anthropic、Google、SpaceX等公司提起诉讼，指控其研发“高风险”AI并要求独立安全审查与严格责任。此举显示州政府在AI潜在危害方面的法律行动日趋活跃。",
      "src": [
       {
        "n": "CBC",
@@ -150,30 +165,16 @@
      "full": true
     },
     {
-     "t": "北韩宣布修订核战略应对韩日军事合作",
-     "d": "北韩称将加速核武研发，以回应美、韩、日联合军演，增加东北亚安全不确定性。",
+     "t": "美最高法院将审理特朗普对卡罗尔诽谤判决",
+     "d": "最高法院受美国司法部请求，审查针对前总统特朗普的83万美元诽谤判决，争议焦点在于《西弗法案》是否免除联邦官员在职务行为中的个人责任。此案关系到高层官员在公开言论中的法律免疫范围。",
      "src": [
       {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
-      },
-      {
-       "n": "The Diplomat",
-       "u": "https://thediplomat.com/2026/12/why-the-differences-between-china-and-north-korea-matter/"
-      }
-     ]
-    },
-    {
-     "t": "特朗普主持G20峰会聚焦能源与AI，邀请普京引争议",
-     "d": "2026年G20峰会在特朗普位于佛罗里达的度假俱乐部举行，特朗普邀请俄罗斯总统普京线上发言，引发欧盟等成员国批评，同时讨论能源充裕、人工智能监管等议题。此次峰会凸显美国在全球治理中的独特姿态，并可能影响国际关系及AI政策合作的走向。",
-     "src": [
-      {
-       "n": "NPR",
-       "u": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
       },
       {
        "n": "半岛电视台",
-       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss"
+       "u": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
       }
      ],
      "full": true
@@ -182,8 +183,8 @@
   }
  ],
  "pick": {
-  "t": "美国州政府起诉OpenAI、Anthropic与谷歌",
-  "d": "此案可能成为美国首例针对AI安全的州级立法行动，若获胜将为全球AI监管设立重要先例。"
+  "t": "美州起诉OpenAI等指其AI构成“超危害”",
+  "d": "该诉讼是对生成式AI监管的首次大规模法律挑战，涉及责任归属和安全标准，可能重塑行业规则并影响相关公司股价。"
  },
  "week": []
 }
