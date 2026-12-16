@@ -41,6 +41,8 @@ import androidx.camera.core.MeteringPoint;
 import androidx.camera.core.Preview;
 import androidx.camera.core.UseCaseGroup;
 import androidx.camera.core.ZoomState;
+import androidx.camera.core.resolutionselector.AspectRatioStrategy;
+import androidx.camera.core.resolutionselector.ResolutionSelector;
 import androidx.camera.effects.OverlayEffect;
 import androidx.camera.lifecycle.ProcessCameraProvider;
 import androidx.camera.video.FallbackStrategy;
@@ -214,7 +216,9 @@ public class RecordActivity extends ComponentActivity {
                 if (stab) vb.setVideoStabilizationEnabled(true);
                 videoCapture = vb.build();
 
-                Preview.Builder pb = new Preview.Builder();
+                Preview.Builder pb = new Preview.Builder()
+                        .setResolutionSelector(new ResolutionSelector.Builder()
+                                .setAspectRatioStrategy(AspectRatioStrategy.RATIO_16_9_FALLBACK_AUTO_STRATEGY).build());
                 Preview preview = pb.build();
                 preview.setSurfaceProvider(view.getSurfaceProvider());
 
@@ -231,7 +235,14 @@ public class RecordActivity extends ComponentActivity {
                     else if (rot == 180) { c.translate(w, h); c.rotate(180); }
                     else if (rot == 270) { c.translate(w, 0); c.rotate(90); W = h; H = w; }
                     if (frame.isMirroring()) { c.translate(W, 0); c.scale(-1, 1); }
-                    wm.draw(c, W, H);
+                    // 视频是 9:16，相机给的画布可能是 3:4：只在最终视频看得到的中间那块里画，
+                    // 不然左右会被裁掉、字也会偏大
+                    float A = 9f / 16f, cw = W, ch = H, ox = 0, oy = 0;
+                    if ((float) W / H > A) { cw = H * A; ox = (W - cw) / 2f; }
+                    else { ch = W / A; oy = (H - ch) / 2f; }
+                    c.translate(ox, oy);
+                    c.clipRect(0, 0, cw, ch);
+                    wm.draw(c, Math.round(cw), Math.round(ch));
                     c.restore();
                     return true;
                 });

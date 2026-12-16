@@ -185,6 +185,7 @@ const WEEK=['星期日','星期一','星期二','星期三','星期四','星期�
 let S={title:'现场记录',note:'',place:'',name:'',q:'0.95',tpl:'record',fb:{},wx:true,unit:'c',wscale:'1',walpha:'1',style:'classic',auto:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem('yinshi')||'{}'))}catch(e){}
 if(!['0.95','0.85','1'].includes(String(S.q)))S.q='0.95';
+if(S.place)S.place=S.place.replace(/;[^,]*/g,'');
 const save=()=>{try{localStorage.setItem('yinshi',JSON.stringify(S))}catch(e){}};
 let mode='photo',rec=null,gps=null,facing='environment',stream=null,torch=false,shots=[],cur=-1;
 
@@ -277,9 +278,11 @@ function locate(){
     try{
       const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&lat=${gps.lat}&lon=${gps.lon}&accept-language=zh-CN,en`);
       const j=await r.json(),a=j.address||{};
-      const road=[a.house_number,a.road].filter(Boolean).join(' ');
-      const city=a.city||a.town||a.village||a.county||'';
-      const place=[road,city,a.state].filter(Boolean).join(', ')||j.display_name||'';
+      /* 有些地名同时给简体、繁体（用 ; 隔开），只取第一个 */
+      const one=x=>x?String(x).split(';')[0].trim():'';
+      const road=[one(a.house_number),one(a.road)].filter(Boolean).join(' ');
+      const city=one(a.city||a.town||a.village||a.county);
+      const place=[road,city,one(a.state)].filter(Boolean).join(', ')||j.display_name||'';
       if(place&&!S.placeLock){S.place=place;S.placeAt=[gps.lat,gps.lon];$('sPlace').value=place;save()}
     }catch(e){
       /* 离线查不到地址：离上次地址超过 300 米就不再沿用旧地址，改显示坐标 */
