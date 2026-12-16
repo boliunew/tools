@@ -201,8 +201,13 @@ function locate(){
       const road=[a.house_number,a.road].filter(Boolean).join(' ');
       const city=a.city||a.town||a.village||a.county||'';
       const place=[road,city,a.state].filter(Boolean).join(', ')||j.display_name||'';
-      if(place&&!S.placeLock){S.place=place;$('sPlace').value=place;save()}
-    }catch(e){}
+      if(place&&!S.placeLock){S.place=place;S.placeAt=[gps.lat,gps.lon];$('sPlace').value=place;save()}
+    }catch(e){
+      /* 离线查不到地址：离上次地址超过 300 米就不再沿用旧地址，改显示坐标 */
+      const o=S.placeAt;
+      if(!S.placeLock&&S.place&&(!o||Math.hypot((o[0]-gps.lat)*111e3,(o[1]-gps.lon)*111e3*Math.cos(gps.lat*Math.PI/180))>300)){S.place='';$('sPlace').value='';save()}
+      $('gpsTxt').textContent+=' · 离线，未查到地址';
+    }
     drawLive();
   },()=>{$('gpsTxt').textContent='⚠️ 定位失败，可手动填写地点'},{enableHighAccuracy:true,timeout:15000,maximumAge:30000});
 }
