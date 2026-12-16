@@ -64,6 +64,22 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
 .hub .man input{background:#ffffff18;border-color:#ffffff40;color:#fff}
 .hub .man input::placeholder{color:#ffffffa0}
 .hub .tip{font-size:12px;color:#cfe0c9;margin-top:8px}
+.pair{margin-top:12px;background:#ffffff1a;border-radius:16px;padding:12px}
+.pair b{display:block;font-size:15px;margin-bottom:6px}
+.pair input{font:700 24px monospace;letter-spacing:8px;text-align:center}
+.pc-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc-top>div{background:var(--bg);border-radius:14px;padding:10px 12px}
+.pc-top small{color:var(--muted);font-size:12px;display:block}
+.pc-top b{font-size:18px}
+.pc-host{color:var(--muted);font-size:13px;margin:-4px 0 10px}
+.go{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.go button{flex-direction:column;min-height:64px;font-size:12px;background:var(--bg);border-radius:14px;padding:6px 2px}
+.go button b{font-size:22px;font-weight:400;line-height:1.1}
+.acts h3{font:600 14px system-ui;color:var(--muted);margin:14px 0 6px}
+.acts .row button{flex:0 1 auto;min-height:38px;font-size:13px;padding:4px 12px;background:var(--bg)}
+#dJob pre{background:#1e2225;color:#e7e2d6;border-radius:12px;padding:10px;max-height:52vh;overflow:auto;font:12px/1.5 monospace;white-space:pre-wrap;word-break:break-all;margin:10px 0}
+#dJob{border:0;border-radius:20px;padding:16px;width:min(560px,94vw);background:var(--card);color:var(--ink)}
+#dJob::backdrop{background:#0008}
 .svc{margin-top:12px}
 .svc>div{font-size:13px;color:#e6efe2;margin-bottom:2px}
 .svc button{width:100%;flex-direction:column;align-items:flex-start;text-align:left;margin-top:6px;background:#ffffff1f;min-height:48px}
@@ -136,10 +152,24 @@ input{font:16px system-ui;width:100%;border:1px solid var(--soft);border-radius:
     <div class="row"><input id="manIn" placeholder="例如 192.168.1.23:8080" inputmode="url" autocomplete="off"><button id="bManGo" style="flex:none">连接</button></div>
     <div class="tip">在 Ubuntu 上打开晴窗时，浏览器地址栏里的「IP:端口」就是它。</div>
   </div>
+  <div class="pair" id="pair" hidden>
+    <b>🔑 第一次连接，需要配对</b>
+    <div class="row"><input id="pairIn" inputmode="numeric" maxlength="6" placeholder="······" autocomplete="one-time-code"><button id="bPair" style="flex:none">🔗 配对</button></div>
+    <div class="tip">在电脑的晴窗里打开「🎨 设置 → 📱 手机遥控」，输入那里显示的 6 位配对码。</div>
+  </div>
   <div class="svc" id="svc" hidden></div>
   <div class="row" id="deepRow" hidden style="margin-top:10px"><button id="bDeep">🔬 深度扫描（约 1–3 分钟）</button></div>
   <div class="tip" id="hubTip">Ubuntu 和手机连同一个 Wi‑Fi，晴窗开着，就能自动找到。</div>
 </section>
+
+<section class="card" id="pcCard" hidden>
+  <h2>💻 电脑 <span class="r" id="pcT"></span></h2>
+  <div class="pc-host" id="pcHost"></div>
+  <div class="pc-top" id="pcTop"></div>
+  <div class="go" id="pcGo"></div>
+  <div class="acts" id="pcActs"></div>
+</section>
+<dialog id="dJob"><h2 style="margin:0;font:700 17px 'Noto Serif SC',serif" id="jobT">运行中</h2><div class="tip" id="jobS" style="color:var(--muted);font-size:13px"></div><pre id="jobO"></pre><div class="row"><button id="bJobClose">✅ 关闭</button></div></dialog>
 
 <section class="card" id="wxCard">
   <h2>🌤️ 天气 <span class="r" id="wxPlace">定位中…</span></h2>
@@ -227,11 +257,91 @@ tick();setInterval(tick,10000);
 /* ---------- Ubuntu 晴窗：查找 / 连接 ---------- */
 let hub=null,scanning=false;
 function setSt(t,cls){$('hubSt').textContent=t;$('dot').className='dot'+(cls?' '+cls:'')}
-function found(addr){
+/* 调电脑上晴窗「手机遥控」的接口（App 原生发请求，带遥控钥匙） */
+S.keys=S.keys||{};
+let hubN=0;const HP={};
+window.qcHub=(id,code,txt)=>{const r=HP[id];if(!r)return;delete HP[id];let j=null;try{j=JSON.parse(txt)}catch(e){}r({code,j,txt})};
+const key=()=>hub&&S.keys[hub]||'';
+function hubReq(method,path,body,noKey){return new Promise(res=>{if(!N||!N.hub||!hub)return res({code:0,j:null});const id='h'+(++hubN);HP[id]=res;N.hub(id,hub,noKey?'':key(),method,path,body?JSON.stringify(body):'')})}
+async function found(addr){
   $('deepRow').hidden=true;$('svc').hidden=true;
-  hub=addr;S.hub=addr;save();scanning=false;
-  setSt('已找到 · '+addr,'ok');$('bOpen').disabled=false;$('bar').hidden=true;$('hubTip').hidden=true;
+  hub=addr;S.hub=addr;save();scanning=false;$('bar').hidden=true;$('hubTip').hidden=true;
+  setSt('已找到 · '+addr+'，正在确认…','busy');
+  const r=await hubReq('GET','/api/ping');
+  if(r.j&&r.j.app==='ubuntu_hub'){
+    if(r.j.paired){paired(r.j);return}
+    if(key()){delete S.keys[hub];save()}   // 电脑上换过钥匙
+    setSt('找到 '+(r.j.host||'电脑')+' · 还没配对');$('pair').hidden=false;$('bOpen').disabled=true;$('pcCard').hidden=true;
+    setTimeout(()=>$('pairIn').focus(),200);return;
+  }
+  // 老版本晴窗 / 别的网页：只能直接打开
+  setSt('已找到 · '+addr,'ok');$('bOpen').disabled=false;$('pcCard').hidden=true;
+  $('hubTip').hidden=false;$('hubTip').textContent='这不是晴窗的「📱 手机遥控」端口。把 ubuntu_hub.py 换成 v1.12，在「🎨 设置 → 📱 手机遥控」里开启，App 就能配对、用全部功能。';
 }
+function paired(info){
+  $('pair').hidden=true;$('bOpen').disabled=false;
+  setSt('已连接 · '+(info.host||hub)+' · 晴窗 v'+(info.version||''),'ok');
+  pcStart();
+}
+$('bPair').onclick=async()=>{
+  const c=$('pairIn').value.replace(/\D/g,'');if(c.length!==6){toast('配对码是 6 位数字');return}
+  $('bPair').disabled=true;const r=await hubReq('GET','/pair?code='+c,null,true);$('bPair').disabled=false;
+  if(r.j&&r.j.ok&&r.j.key){S.keys[hub]=r.j.key;save();$('pairIn').value='';toast('✅ 配对成功');found(hub)}
+  else toast('⚠️ '+((r.j&&r.j.error)||'配对失败，连不上电脑'));
+};
+$('pairIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('bPair').click()});
+
+/* ---------- 💻 电脑：状态 + 一键操作 + 跳到晴窗各页 ---------- */
+let PCT=null,ACTS=null;
+const fmtB=b=>b>=1e12?(b/1e12).toFixed(1)+' TB':b>=1e9?(b/1e9).toFixed(1)+' GB':b>=1e6?(b/1e6).toFixed(b>=1e8?0:1)+' MB':Math.round(b/1e3)+' KB';
+const fmtUp=s=>{const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+' 天 ':'')+(h?h+' 小时 ':'')+(d?'':m+' 分')};
+const GO=[['store','🛍️','应用库'],['drop','📲','互传'],['backup','💾','备份'],['procs','⚙️','进程'],['actions','🧹','系统处理'],['services','🛎️','服务'],['tools','🧰','我的工具'],['power','⏻','定时关机']];
+function pcStart(){
+  $('pcCard').hidden=false;
+  $('pcGo').innerHTML=GO.map(([t,i,n])=>`<button data-t="${t}"><b>${i}</b>${n}</button>`).join('');
+  clearInterval(PCT);pcPoll();PCT=setInterval(()=>{if(!document.hidden&&hub&&key())pcPoll()},5000);
+  if(!ACTS)hubReq('GET','/api/actions').then(r=>{if(Array.isArray(r.j)){ACTS=r.j;renderActs()}});
+}
+async function pcPoll(){
+  const r=await hubReq('GET','/api/sys');
+  if(r.code===403){clearInterval(PCT);delete S.keys[hub];save();$('pcCard').hidden=true;setSt('电脑上换过钥匙 · 请重新配对');$('pair').hidden=false;$('bOpen').disabled=true;return}
+  const d=r.j;if(!d||!d.mem){$('pcT').textContent='⚠️ 连不上';return}
+  const root=(d.disks||[]).find(x=>x.mount==='/')||(d.disks||[])[0];
+  const t=(d.temps||[]).reduce((m,x)=>Math.max(m,x.temp||x.t||x.value||0),0);
+  $('pcHost').textContent=`${d.host} · ${d.os} · 已开机 ${fmtUp(d.uptime||0)}`;
+  $('pcT').textContent='每 5 秒刷新';
+  const cell=(k,v,pct,s)=>`<div><small>${k}</small><b>${v}</b>${s?`<small>${s}</small>`:''}${pct!=null?`<div class="meter"><i style="width:${Math.min(100,pct)}%;${pct>85?'background:#c0674f':''}"></i></div>`:''}</div>`;
+  $('pcTop').innerHTML=[
+    cell('🧠 CPU',Math.round(d.cpu)+'%',d.cpu,`${d.ncpu} 核 · 负载 ${(d.load||[])[0]||'—'}`),
+    cell('💾 内存',Math.round(d.mem.pct)+'%',d.mem.pct,`可用 ${fmtB(d.mem.avail)} / ${fmtB(d.mem.total)}`),
+    root?cell('🗄️ 磁盘 '+root.mount,Math.round(root.pct)+'%',root.pct,`剩 ${fmtB(root.free)}`):'',
+    cell('🌐 网速',`↓ ${fmtB(d.net.rx)}/s`,null,`↑ ${fmtB(d.net.tx)}/s`+(t?` · 🌡️ ${Math.round(t)}°C`:''))
+  ].join('');
+}
+function renderActs(){
+  $('pcActs').innerHTML=ACTS.filter(g=>!/本工具/.test(g.name)).map(g=>`<h3>${esc(g.name)}</h3><div class="row">${g.items.filter(x=>x.avail).map(x=>`<button data-k="${esc(x.key)}" title="${esc(x.desc)}">${esc(x.icon)} ${esc(x.title)}${x.root?' 🔒':''}</button>`).join('')}</div>`).join('')+'<div class="tip" style="color:var(--muted);font-size:12px;margin-top:8px">🔒 = 要管理员密码，会在电脑屏幕上弹出密码框</div>';
+}
+$('pcGo').onclick=e=>{const b=e.target.closest('button');if(b)openHub(b.dataset.t)};
+$('pcActs').onclick=async e=>{
+  const b=e.target.closest('button[data-k]');if(!b)return;
+  const it=ACTS.flatMap(g=>g.items).find(x=>x.key===b.dataset.k);if(!it)return;
+  if(it.confirm&&!confirm(it.confirm))return;
+  const r=await hubReq('POST','/api/run',{key:it.key});
+  if(!r.j||!r.j.id){toast('⚠️ '+((r.j&&r.j.error)||'没运行起来'));return}
+  if(it.root)toast('🔒 请在电脑上输入管理员密码');
+  jobWatch(r.j.id,it.icon+' '+it.title);
+};
+let JT=null;
+function jobWatch(id,title){
+  $('jobT').textContent=title;$('jobS').textContent='运行中…';$('jobO').textContent='';$('dJob').showModal();
+  let since=0;clearInterval(JT);
+  JT=setInterval(async()=>{
+    const r=await hubReq('GET','/api/job?id='+encodeURIComponent(id)+'&since='+since);const j=r.j;if(!j)return;
+    if(j.lines&&j.lines.length){since+=j.lines.length;const o=$('jobO');o.textContent+=j.lines.join('\n')+'\n';o.scrollTop=1e9}
+    if(j.done){clearInterval(JT);$('jobS').textContent=j.rc===0?'✅ 完成':'⚠️ 结束（返回码 '+j.rc+'）'}
+  },1000);
+}
+$('bJobClose').onclick=()=>{clearInterval(JT);$('dJob').close()};
 window.qcScanProgress=(p,t)=>{$('barI').style.width=Math.round(p*100)+'%';if(t)setSt(t,'busy')};
 /* 认不出晴窗时：把局域网里找到的网页服务列出来，点一下就设为晴窗 */
 window.qcScanServices=list=>{
@@ -265,8 +375,10 @@ $('bManGo').onclick=()=>{
   S.port=v.split(':')[1];save();
   if(N&&N.check){setSt('正在连接 '+v+'…','busy');N.check(v)}else found(v);
 };
-const openHub=()=>{if(!hub){toast('还没找到晴窗，先扫描或手动填地址');return}if(N&&N.openHub)N.openHub('http://'+hub+'/');else location.href='http://'+hub+'/'};
-$('bOpen').onclick=openHub;$('qHub').onclick=openHub;
+const openHub=tab=>{if(!hub){toast('还没找到晴窗，先扫描或手动填地址');return}
+  const k=key(),u='http://'+hub+'/'+(k?'?rk='+encodeURIComponent(k)+(typeof tab==='string'?'&tab='+tab:''):(typeof tab==='string'?'#'+tab:''));
+  if(N&&N.openHub)N.openHub(u);else location.href=u};
+$('bOpen').onclick=()=>openHub();$('qHub').onclick=()=>openHub();
 
 /* ---------- 天气（Open-Meteo，免费） ---------- */
 const WMO=c=>c===0?['☀️','晴']:c<=2?['🌤️','少云']:c===3?['☁️','阴']:c<=48?['🌫️','雾']:c<=57?['🌦️','毛毛雨']:c<=67?['🌧️','雨']:c<=77?['🌨️','雪']:c<=82?['🌦️','阵雨']:c<=86?['🌨️','阵雪']:['⛈️','雷雨'];
@@ -348,7 +460,7 @@ $('qCam').onclick=()=>{
 $('qTools').onclick=()=>openOut('https://boliunew.github.io/tools/');
 
 /* ---------- 启动 ---------- */
-if(S.hub){setSt('上次：'+S.hub);$('bOpen').disabled=false;hub=S.hub}
+if(S.hub){setSt('上次：'+S.hub);hub=S.hub}
 scan();locate();news();stat();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){stat();tick()}});
 }

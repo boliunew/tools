@@ -60,7 +60,8 @@ import java.util.regex.Pattern;
  * 回调：qcScanProgress(进度, 文字) / qcScanServices(列表) / qcScanResult(地址或空)。
  */
 public class QcBridge {
-    private static final int[] PORTS = {8080, 8000, 8888, 5000, 8765, 7860, 9000, 8090, 8081, 8001, 5050, 3000,
+    // 8793 = 晴窗「📱 手机遥控」端口（v1.12 起），最先试；8790/8791/8792 是晴窗自己的其他端口
+    private static final int[] PORTS = {8793, 8790, 8791, 8792, 8080, 8000, 8888, 5000, 8765, 7860, 9000, 8090, 8081, 8001, 5050, 3000,
             8501, 8866, 8899, 6060, 7000, 8088, 9090, 8008, 8686, 8787, 8800, 9999, 80, 8082, 8083, 8084, 8085,
             8086, 8087, 8089, 8100, 8123, 8181, 8200, 8282, 8383, 8443, 8484, 8585, 8880, 8881, 8889, 8890, 9001,
             9080, 9100, 9200, 5001, 5005, 5500, 5555, 6000, 6080, 6789, 7070, 7777, 8010, 8020, 8050, 8060, 8070,
@@ -193,12 +194,36 @@ public class QcBridge {
         js("window.qcScanServices&&window.qcScanServices(" + a + ")");
     }
 
-    /** 试一个地址：是晴窗就记下并返回 true；是别的网页服务也记下来 */
+    /** 晴窗手机遥控的 /api/ping：{"app":"ubuntu_hub","remote":true,...} */
+    private static JSONObject ping(String host, int port, int timeout) {
+        HttpURLConnection c = null;
+        try {
+            c = (HttpURLConnection) new URL("http://" + host + ":" + port + "/api/ping").openConnection();
+            c.setConnectTimeout(timeout);
+            c.setReadTimeout(timeout * 2);
+            if (c.getResponseCode() != 200) return null;
+            try (InputStream in = c.getInputStream()) {
+                byte[] buf = new byte[4096];
+                int n = 0, r;
+                while (n < buf.length && (r = in.read(buf, n, buf.length - n)) > 0) n += r;
+                JSONObject o = new JSONObject(new String(buf, 0, n, StandardCharsets.UTF_8));
+                return "ubuntu_hub".equals(o.optString("app")) ? o : null;
+            }
+        } catch (Exception e) {
+            return null;
+        } finally {
+            if (c != null) c.disconnect();
+        }
+    }
+
+    /** 试一个地址：是晴窗手机遥控就记下并返回 true；是别的网页服务（包括晴窗的互传页）也记下来 */
     private boolean tryAddr(String host, int port, int timeout) {
+        JSONObject pg0 = ping(host, port, timeout);
+        if (pg0 != null && pg0.optBoolean("remote")) { hit.compareAndSet(null, host + ":" + port); return true; }
         Object[] pg = page(host, port, timeout);
         if (pg == null) return false;
-        if ((Boolean) pg[0]) { hit.compareAndSet(null, host + ":" + port); return true; }
-        services.put(host + ":" + port, (String) pg[1]);
+        // 认出是晴窗、但不是手机遥控端口（比如互传 8791）：记成服务，提示去开手机遥控
+        services.put(host + ":" + port, ((Boolean) pg[0] ? "🪟 晴窗（不是遥控端口）· " : "") + pg[1]);
         return false;
     }
 
@@ -489,6 +514,50 @@ public class QcBridge {
         }
         final String m = msg;
         act.runOnUiThread(() -> android.widget.Toast.makeText(act, m, android.widget.Toast.LENGTH_SHORT).show());
+    }
+
+    /**
+     * 调晴窗手机遥控的接口（带遥控钥匙），结果回 window.qcHub(id, 状态码, 文本)。
+     * 配对：hub(id, addr, "", "GET", "/pair?code=123456", "")
+     */
+    @JavascriptInterface
+    public void hub(String id, String addr, String key, String method, String path, String body) {
+        new Thread(() -> {
+            int code = 0;
+            String txt = "";
+            HttpURLConnection c = null;
+            try {
+                String host = addr.split(":")[0];
+                if (!isLan(host) || path == null || !path.startsWith("/")) throw new Exception("地址不对");
+                c = (HttpURLConnection) new URL("http://" + addr + path).openConnection();
+                c.setConnectTimeout(3000);
+                c.setReadTimeout(20000);
+                c.setRequestMethod("POST".equals(method) ? "POST" : "GET");
+                if (key != null && !key.isEmpty()) c.setRequestProperty("X-Remote-Key", key);
+                if ("POST".equals(method)) {
+                    c.setDoOutput(true);
+                    c.setRequestProperty("Content-Type", "application/json");
+                    byte[] b = (body == null || body.isEmpty() ? "{}" : body).getBytes(StandardCharsets.UTF_8);
+                    c.setFixedLengthStreamingMode(b.length);   // 晴窗按 Content-Length 读请求体
+                    try (java.io.OutputStream o = c.getOutputStream()) { o.write(b); }
+                }
+                code = c.getResponseCode();
+                InputStream in = code >= 400 ? c.getErrorStream() : c.getInputStream();
+                if (in != null) {
+                    try (InputStream i2 = in; java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream()) {
+                        byte[] buf = new byte[16384];
+                        int r;
+                        while ((r = i2.read(buf)) > 0 && bo.size() < 4 * 1024 * 1024) bo.write(buf, 0, r);
+                        txt = bo.toString("UTF-8");
+                    }
+                }
+            } catch (Exception e) {
+                txt = String.valueOf(e.getMessage());
+            } finally {
+                if (c != null) c.disconnect();
+            }
+            js("window.qcHub&&window.qcHub(" + q(id) + "," + code + "," + q(txt) + ")");
+        }, "qc-hub").start();
     }
 
     /** 电量、存储、内存、网络 */
