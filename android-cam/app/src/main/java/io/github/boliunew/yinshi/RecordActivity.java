@@ -193,6 +193,12 @@ public class RecordActivity extends ComponentActivity {
 
     private String res() { String r = getIntent().getStringExtra(EXTRA_RES); return r == null ? "1080" : r; }
 
+    /** 防抖档位：std 标准 / strong 增强（预览防抖，Android 13+）/ wide 超稳（超广角 + 增强防抖） */
+    private String stab() {
+        try { return new org.json.JSONObject(getIntent().getStringExtra(EXTRA_CFG)).optString("stab", "strong"); }
+        catch (Exception e) { return "strong"; }
+    }
+
     private void startCamera() {
         ListenableFuture<ProcessCameraProvider> f = ProcessCameraProvider.getInstance(this);
         f.addListener(() -> {
@@ -201,64 +207,85 @@ public class RecordActivity extends ComponentActivity {
                 CameraSelector sel = CameraSelector.DEFAULT_BACK_CAMERA;
                 List<CameraInfo> infos = sel.filter(provider.getAvailableCameraInfos());
                 if (infos.isEmpty()) { fail("找不到后置摄像头"); return; }
-                CameraInfo info = infos.get(0);
-
-                String r = res();
-                Quality q = "2160".equals(r) ? Quality.UHD : "720".equals(r) ? Quality.HD : Quality.FHD;
-                int bps = "2160".equals(r) ? 45_000_000 : "720".equals(r) ? 8_000_000 : 18_000_000;
-                Recorder recorder = new Recorder.Builder()
-                        .setQualitySelector(QualitySelector.from(q, FallbackStrategy.lowerQualityOrHigherThan(q)))
-                        .setTargetVideoEncodingBitRate(bps)
-                        .build();
-                VideoCapabilities caps = Recorder.getVideoCapabilities(info);
-                boolean stab = caps.isStabilizationSupported();
-                VideoCapture.Builder<Recorder> vb = new VideoCapture.Builder<>(recorder);
-                if (stab) vb.setVideoStabilizationEnabled(true);
-                videoCapture = vb.build();
-
-                Preview.Builder pb = new Preview.Builder()
-                        .setResolutionSelector(new ResolutionSelector.Builder()
-                                .setAspectRatioStrategy(AspectRatioStrategy.RATIO_16_9_FALLBACK_AUTO_STRATEGY).build());
-                Preview preview = pb.build();
-                preview.setSurfaceProvider(view.getSurfaceProvider());
-
-                // 水印：画进预览和视频（每一帧都画，时间带秒）
-                effect = new OverlayEffect(CameraEffect.PREVIEW | CameraEffect.VIDEO_CAPTURE, 0, main, t -> { });
-                effect.setOnDrawListener(frame -> {
-                    Canvas c = frame.getOverlayCanvas();
-                    c.drawColor(Color.TRANSPARENT, PorterDuff.Mode.CLEAR);
-                    int w = frame.getSize().getWidth(), h = frame.getSize().getHeight(), rot = frame.getRotationDegrees();
-                    c.save();
-                    // 缓冲区是传感器方向，把画布转成「正着拿手机看到的方向」再画字
-                    int W = w, H = h;
-                    if (rot == 90) { c.translate(0, h); c.rotate(-90); W = h; H = w; }
-                    else if (rot == 180) { c.translate(w, h); c.rotate(180); }
-                    else if (rot == 270) { c.translate(w, 0); c.rotate(90); W = h; H = w; }
-                    if (frame.isMirroring()) { c.translate(W, 0); c.scale(-1, 1); }
-                    // 视频是 9:16，相机给的画布可能是 3:4：只在最终视频看得到的中间那块里画，
-                    // 不然左右会被裁掉、字也会偏大
-                    float A = 9f / 16f, cw = W, ch = H, ox = 0, oy = 0;
-                    if ((float) W / H > A) { cw = H * A; ox = (W - cw) / 2f; }
-                    else { ch = W / A; oy = (H - ch) / 2f; }
-                    c.translate(ox, oy);
-                    c.clipRect(0, 0, cw, ch);
-                    wm.draw(c, Math.round(cw), Math.round(ch));
-                    c.restore();
-                    return true;
-                });
-
-                UseCaseGroup group = new UseCaseGroup.Builder()
-                        .addUseCase(preview)
-                        .addUseCase(videoCapture)
-                        .addEffect(effect)
-                        .build();
-                provider.unbindAll();
-                camera = provider.bindToLifecycle(this, sel, group);
-                timer.setText("🎬 原生录像 · " + label(r) + (stab ? " · 防抖已开" : ""));
+                String mode = stab();
+                try {
+                    bind(provider, sel, infos.get(0), !"std".equals(mode), mode);
+                } catch (Exception first) {
+                    // 有的手机「增强防抖 + 水印」组合绑不上：退回标准防抖再试一次
+                    bind(provider, sel, infos.get(0), false, mode);
+                }
             } catch (Exception e) {
                 fail("原生相机打不开：" + e.getMessage());
             }
         }, ContextCompat.getMainExecutor(this));
+    }
+
+    private void bind(ProcessCameraProvider provider, CameraSelector sel, CameraInfo info, boolean wantPreviewStab, String mode) {
+        String r = res();
+        Quality q = "2160".equals(r) ? Quality.UHD : "720".equals(r) ? Quality.HD : Quality.FHD;
+        int bps = "2160".equals(r) ? 45_000_000 : "720".equals(r) ? 8_000_000 : 18_000_000;
+        Recorder recorder = new Recorder.Builder()
+                .setQualitySelector(QualitySelector.from(q, FallbackStrategy.lowerQualityOrHigherThan(q)))
+                .setTargetVideoEncodingBitRate(bps)
+                .build();
+        boolean vStab = Recorder.getVideoCapabilities(info).isStabilizationSupported();
+        boolean pStab = wantPreviewStab && Preview.getPreviewCapabilities(info).isStabilizationSupported();
+        VideoCapture.Builder<Recorder> vb = new VideoCapture.Builder<>(recorder);
+        if (vStab || pStab) vb.setVideoStabilizationEnabled(true);
+        videoCapture = vb.build();
+
+        Preview.Builder pb = new Preview.Builder()
+                .setResolutionSelector(new ResolutionSelector.Builder()
+                        .setAspectRatioStrategy(AspectRatioStrategy.RATIO_16_9_FALLBACK_AUTO_STRATEGY).build());
+        // 增强防抖：预览防抖模式（PREVIEW_STABILIZATION），预览和视频一起稳，比标准电子防抖强
+        if (pStab) pb.setPreviewStabilizationEnabled(true);
+        Preview preview = pb.build();
+        preview.setSurfaceProvider(view.getSurfaceProvider());
+
+        // 水印：画进预览和视频（每一帧都画，时间带秒）
+        if (effect != null) effect.close();
+        effect = new OverlayEffect(CameraEffect.PREVIEW | CameraEffect.VIDEO_CAPTURE, 0, main, t -> { });
+        effect.setOnDrawListener(frame -> {
+            Canvas c = frame.getOverlayCanvas();
+            c.drawColor(Color.TRANSPARENT, PorterDuff.Mode.CLEAR);
+            int w = frame.getSize().getWidth(), h = frame.getSize().getHeight(), rot = frame.getRotationDegrees();
+            c.save();
+            // 缓冲区是传感器方向，把画布转成「正着拿手机看到的方向」再画字
+            int W = w, H = h;
+            if (rot == 90) { c.translate(0, h); c.rotate(-90); W = h; H = w; }
+            else if (rot == 180) { c.translate(w, h); c.rotate(180); }
+            else if (rot == 270) { c.translate(w, 0); c.rotate(90); W = h; H = w; }
+            if (frame.isMirroring()) { c.translate(W, 0); c.scale(-1, 1); }
+            // 视频是 9:16，相机给的画布可能是 3:4：只在最终视频看得到的中间那块里画，
+            // 不然左右会被裁掉、字也会偏大
+            float A = 9f / 16f, cw = W, ch = H, ox = 0, oy = 0;
+            if ((float) W / H > A) { cw = H * A; ox = (W - cw) / 2f; }
+            else { ch = W / A; oy = (H - ch) / 2f; }
+            c.translate(ox, oy);
+            c.clipRect(0, 0, cw, ch);
+            wm.draw(c, Math.round(cw), Math.round(ch));
+            c.restore();
+            return true;
+        });
+
+        UseCaseGroup group = new UseCaseGroup.Builder()
+                .addUseCase(preview)
+                .addUseCase(videoCapture)
+                .addEffect(effect)
+                .build();
+        provider.unbindAll();
+        camera = provider.bindToLifecycle(this, sel, group);
+
+        // 超稳：切到超广角（变焦 0.6× 左右），手抖在画面里显得小很多，再叠加防抖
+        String wideNote = "";
+        if ("wide".equals(mode)) {
+            ZoomState z = camera.getCameraInfo().getZoomState().getValue();
+            float min = z == null ? 1f : z.getMinZoomRatio();
+            if (min < 0.95f) { camera.getCameraControl().setZoomRatio(Math.max(min, 0.6f)); wideNote = "超广角 · "; }
+            else wideNote = "（此手机不开放超广角）";
+        }
+        String st = pStab ? "增强防抖" : (vStab ? "标准防抖" : "无防抖");
+        timer.setText("🎬 " + label(r) + " · " + ("wide".equals(mode) && wideNote.startsWith("超") ? wideNote + st : st + wideNote));
     }
 
     private static String label(String r) { return "2160".equals(r) ? "4K" : "720".equals(r) ? "720p" : "1080p"; }

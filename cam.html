@@ -148,6 +148,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <select id="sVres"><option value="2160">4K（仅 App 原生录像）</option><option value="1080">1080p 高清（推荐）</option><option value="720">720p（手机发热或卡顿时用）</option></select>
   <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sVnat" style="width:22px;height:22px;flex:none"> 🎬 原生录像（App 专用：防抖、硬件编码，画质最好）</label>
   <div class="gps">关掉就用网页录像（兼容性好，但画质一般）</div>
+  <label for="sStab">🛡️ 防抖（原生录像）</label>
+  <select id="sStab"><option value="strong">增强（推荐，更稳）</option><option value="wide">超稳（超广角 + 增强，视角变宽）</option><option value="std">标准</option></select>
   <label for="sFmt">🎞️ 视频格式</label>
   <select id="sFmt"><option value="auto">自动（安卓用 WebM，最稳）</option><option value="webm">WebM</option><option value="mp4">MP4（部分安卓手机会卡帧）</option></select>
   <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sAuto" style="width:22px;height:22px;flex:none"> 📥 拍完自动保存</label>
@@ -625,7 +627,7 @@ function nativeRec(){
   const N=window.YinshiNative;
   if(!N||!N.recNative||S.vnative===false)return false;
   const i=info(new Date());
-  const cfg={style:S.style,title:i.title||'',fields:i.fl,note:i.note||'',place:i.place,wx:i.wx||'',coord:i.coord||'',name:i.name||'',scale:+S.wscale||1,alpha:+S.walpha||1};
+  const cfg={stab:S.vstab||'strong',style:S.style,title:i.title||'',fields:i.fl,note:i.note||'',place:i.place,wx:i.wx||'',coord:i.coord||'',name:i.name||'',scale:+S.wscale||1,alpha:+S.walpha||1};
   /* 把相机让给原生录像（回来时 visibilitychange 会重新打开） */
   if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}
   vid.srcObject=null;
@@ -825,10 +827,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';$('sVnat').checked=S.vnative!==false;$('sLook').value=S.look||'pixel';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';$('sVnat').checked=S.vnative!==false;$('sStab').value=S.vstab||'strong';$('sLook').value=S.look||'pixel';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,vnative:$('sVnat').checked,look:$('sLook').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,vnative:$('sVnat').checked,vstab:$('sStab').value,look:$('sLook').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
   save();drawLive();
 };
 
