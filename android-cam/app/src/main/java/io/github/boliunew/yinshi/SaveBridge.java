@@ -19,6 +19,8 @@ import android.webkit.WebView;
 import androidx.media3.common.MediaItem;
 import androidx.media3.common.MimeTypes;
 import androidx.media3.transformer.Composition;
+import androidx.media3.transformer.DefaultEncoderFactory;
+import androidx.media3.transformer.VideoEncoderSettings;
 import androidx.media3.transformer.ExportException;
 import androidx.media3.transformer.ExportResult;
 import androidx.media3.transformer.Transformer;
@@ -48,6 +50,13 @@ public class SaveBridge {
     private final Map<String, Part> parts = new HashMap<>();
     private final Handler main = new Handler(Looper.getMainLooper());
     private final ExecutorService io = Executors.newSingleThreadExecutor();
+    /** 转 MP4 用的视频码率（页面按清晰度设置：1080p 12 Mbps，720p 8 Mbps） */
+    private volatile int bitrate = 12_000_000;
+
+    @JavascriptInterface
+    public void setBitrate(int bps) {
+        if (bps >= 1_000_000 && bps <= 40_000_000) bitrate = bps;
+    }
 
     private static class Part { File file; FileOutputStream out; String name; String mime; }
 
@@ -148,6 +157,11 @@ public class SaveBridge {
                 Transformer t = new Transformer.Builder(act)
                         .setVideoMimeType(MimeTypes.VIDEO_H264)
                         .setAudioMimeType(MimeTypes.AUDIO_AAC)
+                        // 指定高码率（默认只有约 3 Mbps，转完会糊）；手机编码器不支持时自动退回能用的设置
+                        .setEncoderFactory(new DefaultEncoderFactory.Builder(act)
+                                .setRequestedVideoEncoderSettings(new VideoEncoderSettings.Builder().setBitrate(bitrate).build())
+                                .setEnableFallback(true)
+                                .build())
                         .addListener(new Transformer.Listener() {
                             @Override
                             public void onCompleted(Composition c, ExportResult r) {

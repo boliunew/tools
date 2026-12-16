@@ -142,6 +142,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <label for="sShoot">📷 拍照方式</label>
   <select id="sShoot"><option value="fast">App 内快拍（全分辨率，速度快）</option><option value="system">用手机相机拍（三星 HDR / 夜景，画质最好）</option></select>
   <div class="gps" id="pxTxt">还没拍照</div>
+  <label for="sVres">🎞️ 视频清晰度</label>
+  <select id="sVres"><option value="1080">1080p 高清（推荐）</option><option value="720">720p（手机发热或卡顿时用）</option></select>
   <label for="sFmt">🎞️ 视频格式</label>
   <select id="sFmt"><option value="auto">自动（安卓用 WebM，最稳）</option><option value="webm">WebM</option><option value="mp4">MP4（部分安卓手机会卡帧）</option></select>
   <label style="display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-top:14px"><input type="checkbox" id="sAuto" style="width:22px;height:22px;flex:none"> 📥 拍完自动保存</label>
@@ -192,13 +194,20 @@ $('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.data
 /* ---------- 相机 ---------- */
 /* 分辨率从高到低依次尝试；某些机型高分辨率会“开了相机但没画面” */
 const CAMS=f=>[
-  {facingMode:f,width:{ideal:1920},height:{ideal:1080}},
+  {facingMode:f,width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},
   {facingMode:f,width:{ideal:1280},height:{ideal:720}},
   {facingMode:f},
   true
 ];
 let camTry=0,watch=null;
-function camOK(){$('msg').hidden=true;clearTimeout(watch);setupZoom()}
+function camOK(){$('msg').hidden=true;clearTimeout(watch);setupZoom();autoModes()}
+/* 连续自动对焦 / 曝光 / 白平衡（手机支持才生效） */
+function autoModes(){
+  const t=stream&&stream.getVideoTracks()[0],c=t&&t.getCapabilities&&t.getCapabilities();if(!c)return;
+  const adv=[];
+  for(const k of ['focusMode','exposureMode','whiteBalanceMode'])if(c[k]&&c[k].includes('continuous'))adv.push({[k]:'continuous'});
+  if(adv.length)t.applyConstraints({advanced:adv}).catch(()=>{});
+}
 /* ---------- 变焦 · 网格 ---------- */
 function setupZoom(){
   const t=stream&&stream.getVideoTracks()[0],c=t&&t.getCapabilities&&t.getCapabilities();
@@ -483,13 +492,13 @@ function pickMime(){
 }
 async function startRec(){
   if(!vid.videoWidth||!window.MediaRecorder){toast(vid.videoWidth?'此浏览器不支持录像':'🔒 相机未打开，录像需要 localhost 或 https 地址');return}
-  const vw=vid.videoWidth,vh=vid.videoHeight,k=Math.min(1,(ANDROID?1280:1920)/Math.max(vw,vh));
+  const vw=vid.videoWidth,vh=vid.videoHeight,LONG=S.vres==='720'?1280:1920,k=Math.min(1,LONG/Math.max(vw,vh));
   const w=Math.round(vw*k/2)*2,h=Math.round(vh*k/2)*2,mirror=facing==='user';
   /* 画布挂在页面上（看不见），部分安卓浏览器对游离的画布不出新帧 */
   const cv=document.createElement('canvas');cv.width=w;cv.height=h;
   cv.style.cssText='position:fixed;left:0;top:0;width:2px;height:2px;opacity:0.01;pointer-events:none;z-index:-1';
   document.body.appendChild(cv);
-  const c=cv.getContext('2d',{alpha:false});
+  const c=cv.getContext('2d',{alpha:false});c.imageSmoothingQuality='high';
   const out=cv.captureStream(30),vt=out.getVideoTracks()[0];
   const draw=()=>{if(mirror){c.setTransform(-1,0,0,1,w,0)}c.drawImage(vid,0,0,w,h);c.setTransform(1,0,0,1,0,0);mark(c,w,h,new Date(),true);vt&&vt.requestFrame&&vt.requestFrame()};
   draw();
@@ -497,7 +506,10 @@ async function startRec(){
   let mic=null;
   try{mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true}});mic.getAudioTracks().forEach(t=>out.addTrack(t))}catch(e){toast('🔇 未获得麦克风，录制无声视频')}
   const mime=pickMime();
-  const mr=new MediaRecorder(out,mime?{mimeType:mime,videoBitsPerSecond:ANDROID?5e6:8e6}:{});
+  /* 码率：1080p 10 Mbps，720p 6 Mbps；App 转 MP4 时再用 12 / 8 Mbps，尽量不再损失画质 */
+  const vbr=S.vres==='720'?6e6:10e6;
+  try{window.YinshiNative&&window.YinshiNative.setBitrate&&window.YinshiNative.setBitrate(S.vres==='720'?8000000:12000000)}catch(e){}
+  const mr=new MediaRecorder(out,mime?{mimeType:mime,videoBitsPerSecond:vbr,audioBitsPerSecond:128000}:{});
   const chunks=[],d=new Date(),t0=Date.now();
   mr.ondataavailable=e=>e.data.size&&chunks.push(e.data);
   mr.onstop=()=>{
@@ -650,10 +662,10 @@ $('bShare').onclick=async()=>{
 };
 
 /* ---------- 设置 ---------- */
-$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
+$('bSet').onclick=()=>{$('sTpl').value=S.tpl;rows();$('sWx').checked=S.wx!==false;$('sUnit').value=S.unit||'c';$('sScale').value=S.wscale||'1';$('sAlpha').value=S.walpha||'1';$('wxTxt').textContent=wxLine()||(gps?'正在获取天气…':'等定位后获取');$('sTitle').value=S.title;$('sNote').value=S.note;$('sPlace').value=S.place;$('sName').value=S.name;$('sQ').value=S.q;$('sAuto').checked=S.auto!==false;$('sFmt').value=S.vfmt||'auto';$('sShoot').value=S.shootBy||'fast';$('sVres').value=S.vres||'1080';if(![...$('sQ').options].some(o=>o.value===S.q))S.q='0.95';$('sQ').value=S.q;$('dSet').showModal()};
 $('dSet').onclose=()=>{
   const np=$('sPlace').value.trim();if(np!==S.place)S.placeLock=true;
-  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
+  Object.assign(S,{title:$('sTitle').value.trim(),note:$('sNote').value.trim(),place:np,name:$('sName').value.trim(),q:$('sQ').value,auto:$('sAuto').checked,vfmt:$('sFmt').value,shootBy:$('sShoot').value,vres:$('sVres').value,wx:$('sWx').checked,unit:$('sUnit').value,wscale:$('sScale').value,walpha:$('sAlpha').value});chips();
   save();drawLive();
 };
 
