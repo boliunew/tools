@@ -80,6 +80,25 @@ public class QcBridge {
         return "";
     }
 
+    /** 换皮肤时状态栏、导航栏跟着变色（darkIcons：浅色背景用深色图标） */
+    @JavascriptInterface
+    public void setBars(String color, boolean darkIcons) {
+        act.runOnUiThread(() -> {
+            try {
+                int c = android.graphics.Color.parseColor(color);
+                android.view.Window w = act.getWindow();
+                w.setStatusBarColor(c);
+                w.setNavigationBarColor(c);
+                android.view.View d = w.getDecorView();
+                int f = d.getSystemUiVisibility();
+                f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+                if (android.os.Build.VERSION.SDK_INT >= 26)
+                    f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+                d.setSystemUiVisibility(f);
+            } catch (Exception ignored) { }
+        });
+    }
+
     @JavascriptInterface
     public String lanIp() { return localIp(); }
 

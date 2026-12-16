@@ -53,6 +53,25 @@ public class SaveBridge {
     /** 转 MP4 用的视频码率（页面按清晰度设置：1080p 12 Mbps，720p 8 Mbps） */
     private volatile int bitrate = 12_000_000;
 
+    /** 换皮肤时状态栏、导航栏跟着变色（darkIcons：浅色背景用深色图标） */
+    @JavascriptInterface
+    public void setBars(String color, boolean darkIcons) {
+        act.runOnUiThread(() -> {
+            try {
+                int c = android.graphics.Color.parseColor(color);
+                android.view.Window w = act.getWindow();
+                w.setStatusBarColor(c);
+                w.setNavigationBarColor(c);
+                android.view.View d = w.getDecorView();
+                int f = d.getSystemUiVisibility();
+                f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+                if (android.os.Build.VERSION.SDK_INT >= 26)
+                    f = darkIcons ? (f | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR) : (f & ~android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+                d.setSystemUiVisibility(f);
+            } catch (Exception ignored) { }
+        });
+    }
+
     @JavascriptInterface
     public void setBitrate(int bps) {
         if (bps >= 1_000_000 && bps <= 40_000_000) bitrate = bps;

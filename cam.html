@@ -9,12 +9,32 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f1e8;--ink:#2b2a26;--sage:#2f4a3a;--leaf:#6d8f6a;--soft:#e6e1d2;--accent:#e0a63b;--card:#fffdf7}
+/* ---------- 🎨 皮肤 ---------- */
+:root{--muted:#7a766a;--hub1:#2f4a3a;--hub2:#3f6650;--field:#fff;--on:#fff;--line:#ddd6c2}
+:root[data-skin=night]{color-scheme:dark;--bg:#141a17;--ink:#e8e4d8;--sage:#9cc59a;--leaf:#7fa07c;--soft:#2a332e;--accent:#e0a63b;--card:#1d2420;--muted:#9a968a;--hub1:#1f3a2b;--hub2:#2d5541;--field:#232b27;--on:#141a17;--line:#0a0d0b}
+:root[data-skin=lake]{--bg:#eef3f4;--ink:#1f2a30;--sage:#2d5866;--leaf:#5f8f9c;--soft:#d8e3e6;--accent:#d9a441;--card:#fff;--muted:#6b7b80;--hub1:#2d5866;--hub2:#4a7f8c;--line:#cfdadd}
+:root[data-skin=sakura]{--bg:#fbf1f1;--ink:#3a2a2c;--sage:#a0525e;--leaf:#d4949c;--soft:#f0dcdc;--accent:#e7a23b;--card:#fffafa;--muted:#8c7476;--hub1:#a0525e;--hub2:#c27782;--line:#ecd3d3}
+:root[data-skin=autumn]{--bg:#f6efe4;--ink:#33261b;--sage:#7a4a24;--leaf:#b07a3c;--soft:#eadcc6;--accent:#c8642c;--card:#fffaf2;--muted:#85725e;--hub1:#7a4a24;--hub2:#a0652f;--line:#e3d2b8}
+:root[data-skin=ink]{--bg:#f2f2ef;--ink:#1e1e1e;--sage:#2b2b2b;--leaf:#777;--soft:#e2e2dd;--accent:#b33a2e;--card:#fbfbf8;--muted:#777;--hub1:#2b2b2b;--hub2:#4a4a4a;--line:#dcdcd6}
+:root[data-skin=photo]{--bg:transparent;--card:rgba(255,253,247,.80);--soft:rgba(230,225,210,.78);--field:rgba(255,255,255,.88);--line:transparent}
+:root[data-skin=photo] body{background:#2b2a26}
+:root[data-skin=photo] body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo) center/cover no-repeat}
+:root[data-skin=photo] .glass{background:var(--card);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2)}
+:root[data-skin=photo] header h1,:root[data-skin=photo] header .sub,:root[data-skin=photo] header small,:root[data-skin=photo] #clock{color:#fff;text-shadow:0 1px 6px #0009}
+.skins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.skins button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:74px;font-size:12px;background:var(--bg);border:2px solid transparent;border-radius:14px;padding:6px 2px;box-shadow:none;color:var(--ink)}
+.skins button.on{border-color:var(--accent)}
+.skins i{width:30px;height:30px;border-radius:50%;display:block;border:1px solid #0002;background-size:cover;background-position:center}
+:root[data-skin=photo] header button,:root[data-skin=photo] .chips button:not(.on),:root[data-skin=photo] .bar button:not(.shoot),:root[data-skin=photo] .modes button,:root[data-skin=photo] dialog{background:var(--card);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+:root[data-skin=photo] .modes button.on{background:var(--accent);color:#2b2a26}
+:root[data-skin=photo] .thumb{background-color:var(--soft)}
+
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;flex-direction:column;overflow-x:clip}
 header{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 10px) 16px 8px}
 header h1{font:700 20px/1.1 "Noto Serif SC",serif;margin:0;color:var(--sage)}
-header small{color:#8a8677;font-size:12px}
+header small{color:var(--muted);font-size:12px}
 header .sp{flex:1}
 .stage{position:relative;flex:1;min-height:0;margin:0 12px;border-radius:18px;overflow:hidden;background:#1d221e}
 .stage video,#still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -23,30 +43,30 @@ header .sp{flex:1}
 .msg{position:absolute;inset:0;cursor:pointer;display:grid;place-items:center;text-align:center;color:#e9e5d6;padding:24px}
 .msg b{font:700 18px "Noto Serif SC",serif;display:block;margin-bottom:6px}
 .bar{display:flex;align-items:center;justify-content:space-around;padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 12px)}
-button,.btn{font:inherit;border:0;border-radius:14px;background:var(--card);color:var(--ink);min-height:44px;padding:8px 14px;box-shadow:0 1px 0 #d8d2bf;cursor:pointer;display:inline-flex;align-items:center;gap:6px;justify-content:center}
+button,.btn{font:inherit;border:0;border-radius:14px;background:var(--card);color:var(--ink);min-height:44px;padding:8px 14px;box-shadow:0 1px 0 var(--line);cursor:pointer;display:inline-flex;align-items:center;gap:6px;justify-content:center}
 button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .shoot b{font-weight:400}.shoot.vmode b{display:none}
 .shoot{padding:0;flex:none;width:74px;height:74px;border-radius:50%;background:var(--sage);border:5px solid #cfdccb;box-shadow:0 4px 14px #2f4a3a55;font-size:26px;color:#fff}
 .shoot:active{transform:scale(.94)}
-.thumb{width:52px;height:52px;border-radius:12px;background:#d9d3c2 center/cover;padding:0;font-size:20px}
+.thumb{width:52px;height:52px;border-radius:12px;background:var(--soft) center/cover;padding:0;font-size:20px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:8px 12px 0;scrollbar-width:none}
 .chips button{flex:none;min-height:36px;padding:4px 12px;font-size:13px}
-.chips button.on{background:var(--sage);color:#fff}
+.chips button.on{background:var(--sage);color:var(--on)}
 dialog{border:0;border-radius:20px;padding:0;width:min(520px,94vw);max-height:88vh;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:#1d221e99}
 .sheet{padding:18px}
 .sheet h2{font:700 18px "Noto Serif SC",serif;margin:0 0 12px;color:var(--sage)}
-label{display:block;font-size:13px;color:#6f6b5e;margin:10px 0 4px}
-input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);border-radius:12px;padding:10px 12px;background:var(--field);color:var(--ink)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .row>*{flex:1}
-.gps{font-size:12px;color:#6f6b5e;margin-top:4px}
+.gps{font-size:12px;color:var(--muted);margin-top:4px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .grid .gi{position:relative;cursor:pointer}
-.grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;background:#d9d3c2}
+.grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;background:var(--soft)}
 .grid .gi span{position:absolute;left:6px;bottom:6px;background:#000a;color:#fff;font-size:12px;border-radius:8px;padding:1px 6px;pointer-events:none}
 .modes{display:flex;justify-content:center;gap:6px;padding-top:10px}
-.modes button{min-height:34px;padding:2px 14px;font-size:14px;background:transparent;box-shadow:none;color:#6f6b5e}
+.modes button{min-height:34px;padding:2px 14px;font-size:14px;background:transparent;box-shadow:none;color:var(--muted)}
 .modes button.on{background:var(--soft);color:var(--sage);font-weight:600}
 .shoot i{display:none}
 .shoot.vmode{background:#fffdf7;border-color:#e8c9c2;font-size:0}
@@ -57,8 +77,8 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
 .recb{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:#b4473a;color:#fff;font:600 14px system-ui;padding:4px 12px;border-radius:14px}
 #vVid,#vImg{display:block;width:100%;max-height:58vh;object-fit:contain;border-radius:12px;background:#1d221e}
 #dView .sheet{overflow-y:auto;max-height:88vh}
-.empty{color:#8a8677;text-align:center;padding:24px 0}
-.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 110px);transform:translateX(-50%);background:var(--sage);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 110px);transform:translateX(-50%);background:var(--sage);color:var(--on);padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.show{opacity:1}
 .ztools{position:absolute;top:10px;left:10px;display:flex;gap:6px;z-index:2}
 .ztools button{min-height:36px;padding:4px 10px;font-size:13px;background:#1d221e99;color:#fff;box-shadow:none;border-radius:18px}
@@ -131,6 +151,9 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <div class="gps" id="wxTxt">—</div>
   <label for="sUnit">🌡️ 温度单位</label>
   <select id="sUnit"><option value="c">摄氏 °C</option><option value="f">华氏 °F</option></select>
+  <div class="sec">🖌️ 界面皮肤</div>
+  <div class="skins" id="skins" style="margin-top:8px"></div>
+  <input type="file" id="skinPhoto" accept="image/*" hidden>
   <div class="sec">🎨 水印样式</div>
   <label for="sScale">🔍 水印大小</label>
   <select id="sScale"><option value="0.8">小</option><option value="1">中</option><option value="1.25">大</option><option value="1.5">特大</option></select>
@@ -156,7 +179,7 @@ input,textarea,select{font:16px inherit;width:100%;border:1px solid var(--soft);
   <div class="gps" id="saveHint">网页版保存在「下载」文件夹，相册的「Download」相簿里能看到</div>
   <div class="row">
     <button type="button" id="bLoc">🛰️ 重新定位</button>
-    <button value="ok" style="background:var(--sage);color:#fff">✅ 完成</button>
+    <button value="ok" style="background:var(--sage);color:var(--on)">✅ 完成</button>
   </div>
 </form></dialog>
 
@@ -193,6 +216,44 @@ let mode='photo',rec=null,gps=null,facing='environment',stream=null,torch=false,
 
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1800)}
 const p2=n=>String(n).padStart(2,'0');
+
+/* ---------- 🎨 皮肤：6 套配色 + 自己的照片当背景；状态栏跟着变色 ---------- */
+const SKINS=[['qing','🌿 清新','#f4f1e8','#2f4a3a'],['night','🌙 夜色','#141a17','#9cc59a'],['lake','🌊 湖光','#eef3f4','#2d5866'],['sakura','🌸 樱粉','#fbf1f1','#a0525e'],['autumn','🍂 秋叶','#f6efe4','#7a4a24'],['ink','🖋️ 水墨','#f2f2ef','#2b2b2b'],['photo','🖼️ 我的照片','#2b2a26','#e0a63b']];
+const skinGet=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}};
+const skinSet=(k,v)=>{try{localStorage.setItem(k,v);return true}catch(e){return false}};
+function applySkin(k){
+  const root=document.documentElement,ph=skinGet('skin_photo','');
+  if(k==='photo'&&!ph)k='qing';
+  if(k==='qing')delete root.dataset.skin;else root.dataset.skin=k;
+  if(k==='photo')root.style.setProperty('--photo',`url("${ph}")`);else root.style.removeProperty('--photo');
+  skinSet('skin',k);
+  const s=SKINS.find(x=>x[0]===k)||SKINS[0];
+  const bridge=window.QcNative||window.YinshiNative;
+  try{bridge&&bridge.setBars&&bridge.setBars(s[2],!(k==='night'||k==='photo'))}catch(e){}
+  const box=document.getElementById('skins');
+  if(box)box.innerHTML=SKINS.map(([key,n,bg,fg])=>`<button type="button" data-skin="${key}" class="${key===k?'on':''}"><i style="${key==='photo'&&ph?`background-image:url('${ph}')`:`background:linear-gradient(135deg,${bg} 50%,${fg} 50%)`}"></i>${n}</button>`).join('');
+}
+function skinPicker(){
+  const box=document.getElementById('skins'),inp=document.getElementById('skinPhoto');if(!box)return;
+  box.onclick=e=>{const b=e.target.closest('[data-skin]');if(!b)return;
+    if(b.dataset.skin==='photo'&&(!skinGet('skin_photo','')||document.documentElement.dataset.skin==='photo')){inp.click();return}
+    applySkin(b.dataset.skin)};
+  inp.onchange=async e=>{
+    const f=e.target.files[0];e.target.value='';if(!f)return;
+    try{
+      const im=await createImageBitmap(f),k=Math.min(1,1280/Math.max(im.width,im.height));
+      const cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);
+      cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);
+      let q=.82,url=cv.toDataURL('image/jpeg',q);
+      while(url.length>900000&&q>.4){q-=.12;url=cv.toDataURL('image/jpeg',q)}
+      if(!skinSet('skin_photo',url)){toast('照片太大，存不下');return}
+      applySkin('photo');
+    }catch(err){}
+  };
+}
+applySkin(skinGet('skin','qing'));
+
+skinPicker();
 
 /* ---------- 样式选择 ---------- */
 function chips(){$('chips').innerHTML=STYLES.map(s=>`<button data-k="${s.k}" class="${S.style===s.k?'on':''}">${s.n}</button>`).join('')+`<button data-k="__tpl">${TPL[S.tpl].n} ✏️</button>`}
