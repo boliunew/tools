@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T22:15:22Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Google 将支付10亿美元和解儿童AI滥用指控",
+     "d": "美国联邦贸易委员会指控Google在未获父母同意的情况下强迫儿童使用AI工具，Google同意支付创纪录的10亿美元罚金，并提供可关闭AI功能的搜索版本供学校和家庭使用。此案标志着COPPA下最高罚款，凸显监管机构对AI在未成年人中的应用进行更严格审查的趋势。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "四州起诉多家AI巨头称其技术‘超危害’",
+     "d": "美国肯塔基、纽罕布什尔、新墨西哥和罗德岛四州检察长联合提起联邦诉讼，要求对包括OpenAI、Anthropic、Google、Meta等在内的多家公司实施独立监督并对高风险AI造成的损害承担严格责任。此诉讼反映出州政府对AI安全的担忧升级，可能推动更严格的监管框架。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Anthropic创始人称奇点已于今年夏季出现",
+     "d": "Anthropic联合创始人Jack Clark在伦敦会议上表示，AI已进入奇点阶段，引用其模型Claude在解决黎曼猜想等数学难题的实例。此言论加剧了业界对AI自我改进潜在风险的争议，可能影响监管讨论和投资者对AI前景的评估。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/16 周三 收盘：标普500 ETF（SPY）+1.10%，纳指100 ETF（QQQ）+1.98%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.8；29% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：JBL +21.0%、CIEN +13.7%、P +11.9%；跌幅最大：LVS -6.1%、CMG -4.4%、COIN -4.1%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术、可选消费 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "今天的重要财报：JBL（盘前）、LEN（盘后）",
+     "d": "按市值挑出最大的几家，共 2 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": [
+    {
+     "t": "最近公布：PPI 生产者物价（12/16 周三）",
+     "d": "Core PPI 实际 0.4%（预期 0.2%，前值 0.0%）；Core PPI 实际 4.9%（预期 5.1%，前值 4.7%）。上游通胀的先行信号，大幅超预期会放大市场对 CPI 的担忧。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/16 周三 07:00：美联储官员讲话 / 会议纪要（重要性：低）",
+     "d": "留意对降息节奏的表态；鲍威尔本人或纪要中的意外措辞可能引起短线波动。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    },
+    {
+     "t": "12/18 周五 08:30：首次申领失业金人数（重要性：低）",
+     "d": "每周四公布。连续大幅上升是就业转弱的早期信号。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "以色列炮击误伤叙利亚戈兰高地四名联合国维和人员",
+     "d": "在叙利亚戈兰高地，以色列军方误将炮弹射向联合国观察队，导致四名尼泊尔维和官兵死亡、12人受伤。以色列表示遗憾并展开调查。此事件可能加剧中东地区紧张局势，并对联合国维和行动的安全保障提出质疑。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "美四州指控AI巨头危害公共安全并提起诉讼",
+     "d": "美国罗德岛、肯塔基、纽罕布什尔和新墨西哥四州检察长对OpenAI、Meta、Anthropic、Google、SpaceX等以及多家中国AI公司提起联邦诉讼，要求在发布高风险AI前进行独立安全审查，并对潜在危害承担严格责任。诉讼体现出州层面对AI潜在灾难性风险的高度警惕，可能推动行业安全监管的立法。",
+     "src": [
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647?cmp=rss"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "北韩宣布修订核战略应对韩日军事合作",
+     "d": "北韩称将加速核武研发，以回应美、韩、日联合军演，增加东北亚安全不确定性。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+      },
+      {
+       "n": "The Diplomat",
+       "u": "https://thediplomat.com/2026/12/why-the-differences-between-china-and-north-korea-matter/"
+      }
+     ]
+    },
+    {
+     "t": "特朗普主持G20峰会聚焦能源与AI，邀请普京引争议",
+     "d": "2026年G20峰会在特朗普位于佛罗里达的度假俱乐部举行，特朗普邀请俄罗斯总统普京线上发言，引发欧盟等成员国批评，同时讨论能源充裕、人工智能监管等议题。此次峰会凸显美国在全球治理中的独特姿态，并可能影响国际关系及AI政策合作的走向。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "美国州政府起诉OpenAI、Anthropic与谷歌",
+  "d": "此案可能成为美国首例针对AI安全的州级立法行动，若获胜将为全球AI监管设立重要先例。"
+ },
+ "week": []
+}
