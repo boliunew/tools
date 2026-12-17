@@ -1,8 +1,8 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-16T23:57:04.589121Z",
+ "eventsUpdatedAt": "2026-12-17T05:55:59.668074Z",
  "ranges": {
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
@@ -10,9 +10,9 @@
   {
    "bucket": "today",
    "title": "George Balanchine's The Nutcracker",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周四",
    "startTime": "7:00 PM",
    "endTime": null,
    "venue": "David H. Koch Theater",
@@ -20,67 +20,67 @@
    "category": "Ballet",
    "price": null,
    "note": "New York City Ballet's holiday Nutcracker at Lincoln Center.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/16.htm"
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/17.htm"
   },
   {
    "bucket": "today",
-   "title": "2026 ONEUS World Tour: Full Moon",
-   "date": "2026-12-16",
+   "title": "Hamilton",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Richard Rodgers Theatre",
+   "city": "New York",
+   "category": "Theatre",
+   "price": "Tickets",
+   "note": "Hamilton on Broadway at the Richard Rodgers Theatre.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?date=thismonth&page=23"
+  },
+  {
+   "bucket": "today",
+   "title": "New York Philharmonic: Harry Potter and the Sorcerer's Stone in Concert",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
    "startTime": "7:30 PM",
    "endTime": null,
-   "venue": "Palladium Times Square, 1515 Broadway",
+   "venue": "David Geffen Hall",
    "city": "New York",
    "category": "Music",
-   "price": "From $79",
-   "note": "ONEUS world tour stop in New York City.",
-   "sourceUrl": "https://seatgeek.com/cities/nyc/concerts"
-  },
-  {
-   "bucket": "today",
-   "title": "Brooklyn Nets vs. Dallas Mavericks",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "7:30 PM",
-   "endTime": null,
-   "venue": "Barclays Center, Brooklyn",
-   "city": "New York",
-   "category": "Sports",
    "price": "Tickets",
-   "note": "NBA game: Brooklyn Nets host the Dallas Mavericks.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/16.htm"
+   "note": "New York Philharmonic plays the film score live to Harry Potter and the Sorcerer's Stone.",
+   "sourceUrl": "https://nyc-events.com/day/2026-12-17/"
   },
   {
    "bucket": "today",
-   "title": "Andrea Bocelli: Romanza - 30th Anniversary World Tour",
-   "date": "2026-12-16",
+   "title": "Andrea Bocelli",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周四",
    "startTime": "8:00 PM",
    "endTime": null,
    "venue": "Madison Square Garden",
    "city": "New York",
    "category": "Music",
-   "price": "From $300",
+   "price": "Tickets",
    "note": "Andrea Bocelli live in concert at Madison Square Garden.",
-   "sourceUrl": "https://seatgeek.com/cities/nyc/concerts"
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/17.htm"
   },
   {
    "bucket": "today",
-   "title": "Chris Botti",
-   "date": "2026-12-16",
+   "title": "Ms. Lauryn Hill & Wyclef Jean: 30 Years of Fugees' The Score",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "9:30 PM",
+   "dayLabel": "周四",
+   "startTime": "8:00 PM",
    "endTime": null,
-   "venue": "Blue Note Jazz Club",
+   "venue": "Barclays Center, Brooklyn",
    "city": "New York",
    "category": "Music",
-   "price": "From $165",
-   "note": "Chris Botti late show at Blue Note.",
-   "sourceUrl": "https://seatgeek.com/cities/nyc/concerts"
+   "price": "Tickets",
+   "note": "Ms. Lauryn Hill and Wyclef Jean celebrate 30 years of The Score in Brooklyn.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?date=thismonth&page=23"
   }
  ],
  "events": [
@@ -193,31 +193,25 @@
  "weather": {
   "current": {
    "temp": 39,
-   "feelsLike": 29,
-   "high": 53,
-   "low": 36,
-   "description": "Cloudy and Windy",
-   "precipChance": 2,
-   "humidity": 56,
+   "feelsLike": 39,
+   "high": 45,
+   "low": 39,
+   "description": "Clear",
+   "precipChance": 0,
+   "humidity": 46,
    "wind": "22 mph",
    "uvIndex": 2,
-   "airQualityIndex": 52,
-   "airQualityDescription": "Moderate"
+   "airQualityIndex": 27,
+   "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-16",
-   "high": 53,
-   "low": 36,
-   "precipChance": 2,
-   "summary": "Mostly Clear. Highs around 53 and lows around 36."
+   "date": "2026-12-17",
+   "high": 45,
+   "low": 39,
+   "precipChance": 0,
+   "summary": "Sunny. Highs around 45 and lows around 39."
   },
   "daily": [
-   {
-    "date": "2026-12-16",
-    "high": 53,
-    "low": 36,
-    "precipChance": 2
-   },
    {
     "date": "2026-12-17",
     "high": 45,
@@ -253,6 +247,12 @@
     "high": 55,
     "low": 46,
     "precipChance": 1
+   },
+   {
+    "date": "2026-12-23",
+    "high": 62,
+    "low": null,
+    "precipChance": 45
    }
   ],
   "weekend": [
@@ -277,7 +277,7 @@
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-16T23:53:50.479861Z",
+  "fetchedAt": "2026-12-17T05:54:30.352841Z",
   "location": "New York, NY"
  }
 }

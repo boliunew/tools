@@ -1,6 +1,6 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-16T23:57:04.588008Z",
+ "eventsUpdatedAt": "2026-12-17T05:55:59.666958Z",
  "ranges": {
   "today": "2026-12-16",
   "sat": "2026-12-19",
@@ -177,14 +177,14 @@
  ],
  "weather": {
   "current": {
-   "temp": 61,
-   "feelsLike": 61,
+   "temp": 46,
+   "feelsLike": 46,
    "high": 64,
    "low": 37,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 51,
-   "wind": "8 mph",
+   "humidity": 87,
+   "wind": "0 mph",
    "uvIndex": 3,
    "airQualityIndex": 58,
    "airQualityDescription": "Moderate"
@@ -194,7 +194,7 @@
    "high": 64,
    "low": 37,
    "precipChance": 0,
-   "summary": "Mostly Sunny. Highs around 64 and lows around 37."
+   "summary": "Mostly Clear then Patchy Fog. Highs around 64 and lows around 37."
   },
   "daily": [
    {
@@ -248,7 +248,7 @@
     "low": 44,
     "precipChance": 0,
     "summary": "Sunny. Highs around 68 and lows around 44.",
-    "wind": "1 mph",
+    "wind": "2 mph",
     "hourly": []
    },
    {
@@ -258,11 +258,11 @@
     "low": 35,
     "precipChance": 71,
     "summary": "Light Rain Likely. Highs around 64 and lows around 35.",
-    "wind": "0 mph",
+    "wind": "1 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-16T23:53:44.859173Z",
+  "fetchedAt": "2026-12-17T05:54:20.320773Z",
   "location": "San Jose, CA"
  }
 }

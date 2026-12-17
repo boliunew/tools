@@ -1,6 +1,6 @@
 {
  "location": "Upland, CA（内陆帝国）",
- "eventsUpdatedAt": "2026-12-16T22:02:32.396Z",
+ "eventsUpdatedAt": "2026-12-17T04:02:13.677Z",
  "ranges": {
   "sat": "2026-12-19",
   "sun": "2026-12-20",
@@ -9,45 +9,29 @@
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Community",
-   "city": "Ontario",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "endTime": null,
-   "id": 2973,
-   "note": "Historic Nativity scenes along Euclid Avenue, on display through January 1.",
-   "price": "Free",
-   "sourceUrl": "https://www.rallytakesthetrain.com/california-events/inland-empire/best-christmas-activities",
-   "startTime": null,
-   "title": "Christmas on Euclid Experience",
-   "venue": "Historic Euclid Avenue"
-  },
-  {
-   "bucket": "today",
    "category": "Family",
    "city": "Pomona",
    "date": "2026-12-16",
    "day": "today",
    "dayLabel": "周三",
    "endTime": "4:30 PM",
-   "id": 2968,
+   "id": 2983,
    "note": "Free Harry Potter-themed holiday party at the library.",
    "price": "Free",
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
    "startTime": "2:30 PM",
-   "title": "Harry Potter-Themed Holiday Party",
+   "title": "A Very Merry Hogwarts — Harry Potter Holiday Party",
    "venue": "Pomona Public Library"
   },
   {
    "bucket": "today",
-   "category": "Family",
+   "category": "Community",
    "city": "Claremont",
    "date": "2026-12-16",
    "day": "today",
    "dayLabel": "周三",
    "endTime": null,
-   "id": 2969,
+   "id": 2984,
    "note": "Free winter holidays workshop at the Claremont library.",
    "price": "Free",
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
@@ -63,8 +47,8 @@
    "day": "today",
    "dayLabel": "周三",
    "endTime": "6:00 PM",
-   "id": 2970,
-   "note": "Free winter carnival open to the public at the library.",
+   "id": 2985,
+   "note": "Free, public winter carnival at the Lewis Family Branch Library.",
    "price": "Free",
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
    "startTime": "5:00 PM",
@@ -79,13 +63,13 @@
    "day": "today",
    "dayLabel": "周三",
    "endTime": "11:00 PM",
-   "id": 2971,
-   "note": "Famous neighborhood Christmas lights; drive-thru only, stay in your vehicle.",
+   "id": 2986,
+   "note": "Drive-thru only neighborhood light display; stay in your car.",
    "price": "Free",
-   "sourceUrl": "https://www.rallytakesthetrain.com/california-events/inland-empire/best-christmas-activities",
+   "sourceUrl": "https://festiveoutings.com/events/thoroughbred-street-holiday-lights-rancho-cucamonga",
    "startTime": "5:00 PM",
-   "title": "Thoroughbred Christmas Lights",
-   "venue": "Thoroughbred and Jennet Streets"
+   "title": "Thoroughbred Street Holiday Lights",
+   "venue": "Thoroughbred St & Jennet St"
   },
   {
    "bucket": "today",
@@ -95,13 +79,13 @@
    "day": "today",
    "dayLabel": "周三",
    "endTime": null,
-   "id": 2972,
-   "note": "Holiday light and music shows at 6:30 PM and 7:30 PM around the tree.",
-   "price": "Free",
-   "sourceUrl": "https://www.rallytakesthetrain.com/california-events/inland-empire/best-christmas-activities",
+   "id": 2987,
+   "note": "Light and music shows at 6:30 PM and 7:30 PM in Chaffey Town Square.",
+   "price": null,
+   "sourceUrl": "https://www.shopvictoriagardens.com/events",
    "startTime": "6:30 PM",
-   "title": "Nightly Holiday Light Show at Victoria Gardens",
-   "venue": "Chaffey Town Square, Victoria Gardens"
+   "title": "Nightly Holiday Light Shows at Victoria Gardens",
+   "venue": "Victoria Gardens, Chaffey Town Square"
   }
  ],
  "events": [
@@ -113,13 +97,29 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": null,
-   "id": 2976,
-   "note": "Performances at 12:00 PM and 4:00 PM Saturday, and again Sunday.",
+   "id": 2990,
+   "note": "Performances at 12:00 PM and 4:00 PM with guest artists from New York City Ballet.",
    "price": "From $46",
    "sourceUrl": "https://upland.macaronikid.com/articles/6b11bfaf5d10f556889f00ce/win-tickets-to-inland-pacific-ballets-the-nutcracker-in-claremont",
    "startTime": "12:00 PM",
-   "title": "Inland Pacific Ballet's The Nutcracker",
+   "title": "Inland Pacific Ballet: The Nutcracker",
    "venue": "Bridges Auditorium at Pomona College"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Outdoors",
+   "city": "Ontario",
+   "date": "2026-12-19",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": "9:00 PM",
+   "id": 2992,
+   "note": "Stroll holiday lights with cocoa and cider; Santa photos 6–9 PM.",
+   "price": "$15 per vehicle",
+   "sourceUrl": "https://main.sbcounty.gov/2026/12/10/things-to-do-in-san-bernardino-county-151/",
+   "startTime": "5:00 PM",
+   "title": "Holiday Walk of Lights at Cucamonga-Guasti",
+   "venue": "Cucamonga-Guasti Regional Park"
   },
   {
    "bucket": "weekend",
@@ -129,13 +129,29 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "9:00 PM",
-   "id": 2978,
-   "note": "Final night: luminarias, light art, live music and food trucks; buy tickets ahead.",
+   "id": 2993,
+   "note": "Final night: luminarias, light art, live music and food trucks; buy ahead.",
    "price": "$23 adult / $18 child, student, senior",
    "sourceUrl": "https://www.calbg.org/events-programs/luminaria-nights",
    "startTime": "6:00 PM",
    "title": "Luminaria Nights",
    "venue": "California Botanic Garden"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Music",
+   "city": "Rancho Cucamonga",
+   "date": "2026-12-19",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": "9:00 PM",
+   "id": 2994,
+   "note": "Free outdoor pop and R&B holiday concert in Chaffey Town Square.",
+   "price": "Free",
+   "sourceUrl": "https://www.shopvictoriagardens.com/events",
+   "startTime": "7:00 PM",
+   "title": "Holiday Music Series: Kennedy Rose Trio",
+   "venue": "Victoria Gardens, Chaffey Town Square"
   },
   {
    "bucket": "weekend",
@@ -145,13 +161,13 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "8:00 PM",
-   "id": 2977,
-   "note": "Interactive dinosaur exhibit, also open Sunday 9:00 AM to 5:00 PM.",
-   "price": "$26-$85",
-   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
+   "id": 2991,
+   "note": "Life-size dinosaurs plus Ancient Oceans and Frozen Frontier; pick an arrival time.",
+   "price": "From $26",
+   "sourceUrl": "https://www.jurassicquest.com/events/XVMLCR",
    "startTime": "8:00 AM",
    "title": "Jurassic Quest",
-   "venue": "Fairplex"
+   "venue": "Pomona Fairplex"
   },
   {
    "bucket": "weekend",
@@ -161,13 +177,13 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "2:00 PM",
-   "id": 2974,
-   "note": "Year-round Saturday farmers market in downtown Upland.",
+   "id": 2988,
+   "note": "Saturday farmers market in Historic Downtown Upland.",
    "price": null,
-   "sourceUrl": "https://www.patchworkave.com/farmers-markets/california/claremont",
+   "sourceUrl": "https://www.patchworkave.com/farmers-markets/california/ontario",
    "startTime": "9:00 AM",
    "title": "Upland Farmers Market",
-   "venue": "217 East A St at N. Second Ave"
+   "venue": "Historic Downtown Upland (E A St & N 2nd Ave)"
   },
   {
    "bucket": "weekend",
@@ -177,29 +193,29 @@
    "day": "sat",
    "dayLabel": "周六",
    "endTime": "2:00 PM",
-   "id": 2975,
-   "note": "Free-admission holiday craft fair supporting small businesses.",
+   "id": 2989,
+   "note": "All-ages holiday craft fair with free admission.",
    "price": "Free",
-   "sourceUrl": "https://socalhappeningsnow.com/events/scrape-eventbrite-health-riverside-mzien0",
+   "sourceUrl": "https://www.vaultofupland.com/",
    "startTime": "9:00 AM",
-   "title": "Hometown Holiday Craft Fair",
+   "title": "Holiday Craft Fair",
    "venue": "The Vintage Vault of Upland"
   },
   {
    "bucket": "weekend",
    "category": "Music",
-   "city": "Rancho Cucamonga",
+   "city": "Claremont",
    "date": "2026-12-20",
    "day": "sun",
    "dayLabel": "周日",
    "endTime": null,
-   "id": 2980,
-   "note": "Holiday concert matinee; lobby opens an hour before the show.",
-   "price": null,
-   "sourceUrl": "https://www.rallytakesthetrain.com/california-events/inland-empire/best-christmas-activities",
-   "startTime": "2:00 PM",
-   "title": "The Hot Sardines Holiday Stomp",
-   "venue": "Lewis Family Playhouse"
+   "id": 2996,
+   "note": "Performances at 12:00 PM and 4:00 PM with guest artists from New York City Ballet.",
+   "price": "From $46",
+   "sourceUrl": "https://upland.macaronikid.com/articles/6b11bfaf5d10f556889f00ce/win-tickets-to-inland-pacific-ballets-the-nutcracker-in-claremont",
+   "startTime": "12:00 PM",
+   "title": "Inland Pacific Ballet: The Nutcracker",
+   "venue": "Bridges Auditorium at Pomona College"
   },
   {
    "bucket": "weekend",
@@ -209,29 +225,13 @@
    "day": "sun",
    "dayLabel": "周日",
    "endTime": "9:30 PM",
-   "id": 2981,
-   "note": "Free living nativity with drama, dance, marketplace and s'mores; no tickets required.",
+   "id": 2997,
+   "note": "45-minute drama plus marketplace, animals, s'mores and Santa; no tickets required.",
    "price": "Free",
-   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-11-19-2026-91647/",
+   "sourceUrl": "https://www.rallytakesthetrain.com/christmas-events/the-living-nativity-at-granite-creek-community-church-claremont-ca",
    "startTime": "5:00 PM",
    "title": "25th Annual Living Nativity",
    "venue": "Granite Creek Community Church"
-  },
-  {
-   "bucket": "weekend",
-   "category": "Family",
-   "city": "Rancho Cucamonga",
-   "date": "2026-12-20",
-   "day": "sun",
-   "dayLabel": "周日",
-   "endTime": null,
-   "id": 2982,
-   "note": "Sunday light shows at 5:30 PM and 6:30 PM around the tree.",
-   "price": "Free",
-   "sourceUrl": "https://littlesweekly.com/inland-empire/events/holiday-light-shows-at-victoria-gardens/",
-   "startTime": "5:30 PM",
-   "title": "Holiday Light Shows at Victoria Gardens",
-   "venue": "Victoria Gardens, Chaffey Town Square"
   },
   {
    "bucket": "weekend",
@@ -241,35 +241,28 @@
    "day": "sun",
    "dayLabel": "周日",
    "endTime": "1:00 PM",
-   "id": 2979,
-   "note": "Year-round Sunday farmers and artisans market in the Village.",
+   "id": 2995,
+   "note": "Sunday farmers and artisans market in Claremont Village.",
    "price": null,
-   "sourceUrl": "https://www.patchworkave.com/farmers-markets/california/claremont",
+   "sourceUrl": "https://www.patchworkave.com/farmers-markets/california/ontario",
    "startTime": "8:00 AM",
    "title": "Claremont Farmers & Artisans Market",
-   "venue": "Harvard Avenue at 2nd Street"
+   "venue": "Harvard Ave at 2nd St, Claremont Village"
   }
  ],
  "weather": {
   "current": {
-   "temp": 73,
-   "feelsLike": 73,
-   "high": 75,
-   "low": 50,
+   "airQualityDescription": "Moderate",
+   "airQualityIndex": 54,
    "description": "Clear",
-   "precipChance": 0,
-   "humidity": 23,
-   "wind": "6 mph",
-   "uvIndex": 4,
-   "airQualityIndex": 53,
-   "airQualityDescription": "Moderate"
-  },
-  "today": {
-   "date": "2026-12-16",
+   "feelsLike": 57,
    "high": 75,
+   "humidity": 23,
    "low": 50,
    "precipChance": 0,
-   "summary": "Sunny. Highs around 75 and lows around 50."
+   "temp": 57,
+   "uvIndex": 4,
+   "wind": "5 mph"
   },
   "daily": [
    {
@@ -315,29 +308,36 @@
     "precipChance": 2
    }
   ],
+  "fetchedAt": "2026-12-17T05:54:35.498863Z",
+  "location": "Upland, CA",
+  "today": {
+   "date": "2026-12-16",
+   "high": 75,
+   "low": 50,
+   "precipChance": 0,
+   "summary": "Mostly Clear. Highs around 75 and lows around 50."
+  },
   "weekend": [
    {
     "date": "2026-12-19",
     "day": "sat",
     "high": 78,
+    "hourly": [],
     "low": 55,
     "precipChance": 0,
     "summary": "Sunny. Highs around 78 and lows around 55.",
-    "wind": "0 mph",
-    "hourly": []
+    "wind": "0 mph"
    },
    {
     "date": "2026-12-20",
     "day": "sun",
     "high": 74,
+    "hourly": [],
     "low": 51,
     "precipChance": 6,
     "summary": "Sunny. Highs around 74 and lows around 51.",
-    "wind": "0 mph",
-    "hourly": []
+    "wind": "0 mph"
    }
-  ],
-  "fetchedAt": "2026-12-16T23:53:54.607141Z",
-  "location": "Upland, CA"
+  ]
  }
 }
