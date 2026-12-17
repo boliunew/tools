@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-17T05:55:59.667549Z",
+ "eventsUpdatedAt": "2026-12-17T11:54:24.170134Z",
  "ranges": {
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
-   "title": "Wang Leehom - The Best Place II World Tour",
+   "bucket": "today",
+   "title": "Los Angeles Chargers v. San Francisco 49ers",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "5:15 PM",
+   "endTime": null,
+   "venue": "SoFi Stadium",
+   "city": "Los Angeles",
+   "category": "Sports",
+   "price": "Tickets",
+   "note": "Thursday night football: Chargers host the 49ers at SoFi Stadium.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=3"
+  },
+  {
+   "bucket": "today",
+   "title": "Disney On Ice presents Jump In!",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
    "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "Kia Forum, Inglewood",
-   "category": "Music",
+   "venue": "Crypto.com Arena",
+   "city": "Los Angeles",
+   "category": "Family",
    "price": "Tickets",
-   "note": "Wang Leehom live at Kia Forum.",
-   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
-   "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "Los Angeles"
+   "note": "Disney On Ice presents Jump In! at Crypto.com Arena.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=3"
   },
   {
-   "title": "Syd: Beard Tour",
+   "bucket": "today",
+   "title": "CeCe Winans",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
    "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "The Wiltern",
+   "venue": "Peacock Theater",
+   "city": "Los Angeles",
    "category": "Music",
    "price": "Tickets",
-   "note": "Syd live at The Wiltern.",
-   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
-   "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "Los Angeles"
+   "note": "CeCe Winans Christmas concert at the Peacock Theater.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=3"
   },
   {
-   "title": "TYLA - The A*POP World Tour",
-   "startTime": "8:00 PM",
+   "bucket": "today",
+   "title": "Kim Petras: De-Tour",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "YouTube Theater, Inglewood",
+   "venue": "Hollywood Palladium",
+   "city": "Los Angeles",
    "category": "Music",
    "price": "Tickets",
-   "note": "Tyla world tour stop in Inglewood.",
-   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
-   "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "Los Angeles"
+   "note": "Mixed Feelings presents Kim Petras: De-Tour at the Hollywood Palladium.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=3"
   },
   {
-   "title": "Chanticleer",
-   "startTime": "8:00 PM",
-   "endTime": null,
-   "venue": "Walt Disney Concert Hall",
-   "category": "Music",
-   "price": "Tickets",
-   "note": "Chanticleer holiday concert at Walt Disney Concert Hall.",
-   "sourceUrl": "https://thescenestar.com/los-angeles-show-list-by-the-scenestar/",
    "bucket": "today",
-   "date": "2026-12-16",
+   "title": "Disney Presents The Lion King",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
-   "city": "Los Angeles"
-  },
-  {
-   "title": "David Archuleta",
-   "startTime": "8:00 PM",
+   "dayLabel": "周四",
+   "startTime": "7:30 PM",
    "endTime": null,
-   "venue": "El Rey Theatre",
-   "category": "Music",
+   "venue": "Hollywood Pantages Theatre",
+   "city": "Los Angeles",
+   "category": "Theatre",
    "price": "Tickets",
-   "note": "David Archuleta live at El Rey Theatre.",
-   "sourceUrl": "https://nofomohere.com/things-to-do/los-angeles-ca",
-   "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "Los Angeles"
+   "note": "The Lion King touring production at the Hollywood Pantages Theatre.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=3"
   }
  ],
  "events": [
@@ -177,66 +177,66 @@
  ],
  "weather": {
   "current": {
-   "temp": 62,
-   "feelsLike": 62,
+   "temp": 52,
+   "feelsLike": 44,
    "high": 77,
-   "low": 51,
-   "description": "Mostly Clear",
+   "low": 50,
+   "description": "Clear",
    "precipChance": 0,
-   "humidity": 36,
-   "wind": "1 mph",
+   "humidity": 30,
+   "wind": "8 mph",
    "uvIndex": 4,
-   "airQualityIndex": 66,
+   "airQualityIndex": 63,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "high": 77,
-   "low": 51,
+   "low": 50,
    "precipChance": 0,
-   "summary": "Mostly Clear. Highs around 77 and lows around 51."
+   "summary": "Clear skies. Highs around 77 and lows around 50."
   },
   "daily": [
    {
-    "date": "2026-12-16",
-    "high": 77,
-    "low": 51,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-17",
-    "high": 75,
-    "low": 52,
+    "high": 77,
+    "low": 50,
     "precipChance": 0
    },
    {
     "date": "2026-12-18",
-    "high": 77,
+    "high": 82,
     "low": 53,
     "precipChance": 0
    },
    {
     "date": "2026-12-19",
-    "high": 79,
-    "low": 55,
+    "high": 76,
+    "low": 63,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 74,
-    "low": 52,
-    "precipChance": 3
+    "high": 71,
+    "low": 61,
+    "precipChance": 50
    },
    {
     "date": "2026-12-21",
-    "high": 66,
-    "low": 44,
-    "precipChance": 23
+    "high": 64,
+    "low": 50,
+    "precipChance": 50
    },
    {
     "date": "2026-12-22",
-    "high": 62,
-    "low": 40,
+    "high": 56,
+    "low": 48,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-23",
+    "high": 56,
+    "low": 46,
     "precipChance": 0
    }
   ],
@@ -244,25 +244,25 @@
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 79,
-    "low": 55,
+    "high": 76,
+    "low": 63,
     "precipChance": 0,
-    "summary": "Sunny. Highs around 79 and lows around 55.",
-    "wind": "0 mph",
+    "summary": "Clear skies. Highs around 76 and lows around 63.",
+    "wind": "5 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 74,
-    "low": 52,
-    "precipChance": 3,
-    "summary": "Sunny. Highs around 74 and lows around 52.",
-    "wind": "0 mph",
+    "high": 71,
+    "low": 61,
+    "precipChance": 50,
+    "summary": "Light drizzle. Highs around 71 and lows around 61.",
+    "wind": "11 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-17T05:54:25.767198Z",
+  "fetchedAt": "2026-12-17T11:53:09.724917Z",
   "location": "Los Angeles, CA"
  }
 }

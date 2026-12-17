@@ -1,86 +1,86 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-17T05:55:59.666083Z",
+ "eventsUpdatedAt": "2026-12-17T11:54:24.168589Z",
  "ranges": {
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
-   "title": "San Francisco Ballet: The Nutcracker",
-   "startTime": "2:00 PM",
-   "endTime": null,
-   "venue": "War Memorial Opera House, 301 Van Ness Avenue",
-   "category": "Ballet",
-   "price": "Tickets",
-   "note": "Matinee and 7:00 PM performances.",
-   "sourceUrl": "https://theemberlist.com/san-francisco-ca/things-to-do",
    "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "San Francisco"
-  },
-  {
-   "title": "Unsilent Night SF",
-   "startTime": "6:00 PM",
-   "endTime": "7:00 PM",
-   "venue": "Golden Gate Valley Branch Library, 1801 Green St",
-   "category": "Community",
-   "price": "Free",
-   "note": "Phil Kline's participatory boombox carol walk through the Marina.",
-   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-11-to-17-2026/",
-   "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "San Francisco"
-  },
-  {
    "title": "Elf the Musical",
-   "startTime": "7:00 PM",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "1:00 PM",
    "endTime": null,
    "venue": "Golden Gate Theater",
+   "city": "San Francisco",
    "category": "Theatre",
    "price": "Tickets",
-   "note": "Touring production of Elf the Musical.",
-   "sourceUrl": "https://www.agilis.dating/events/us/san-francisco?when=7d",
-   "bucket": "today",
-   "date": "2026-12-16",
-   "day": "today",
-   "dayLabel": "周三",
-   "city": "San Francisco"
+   "note": "Elf the Musical touring production at the Golden Gate Theater.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-francisco?ac_link=blog&page=32"
   },
   {
-   "title": "Yung Gravy: The Joyrider Tour",
-   "startTime": "8:00 PM",
-   "endTime": null,
-   "venue": "The Fillmore, 1805 Geary Boulevard",
-   "category": "Music",
-   "price": "Tickets",
-   "note": "Yung Gravy live at The Fillmore.",
-   "sourceUrl": "https://theemberlist.com/san-francisco-ca/things-to-do",
    "bucket": "today",
-   "date": "2026-12-16",
+   "title": "San Francisco Ballet: The Nutcracker",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
-   "city": "San Francisco"
+   "dayLabel": "周四",
+   "startTime": "2:00 PM",
+   "endTime": null,
+   "venue": "War Memorial Opera House",
+   "city": "San Francisco",
+   "category": "Ballet",
+   "price": "Tickets",
+   "note": "Matinee and 7:00 PM performances of SF Ballet's Nutcracker.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-francisco?ac_link=blog&page=32"
   },
   {
-   "title": "Kim Petras: De-Tour",
-   "startTime": "9:00 PM",
+   "bucket": "today",
+   "title": "The Bat Show",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "5:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "111 Minna Gallery",
+   "city": "San Francisco",
+   "category": "Art",
+   "price": null,
+   "note": "Winston Smith's bat logo for Alternative Tentacles, shown alongside new versions by other artists.",
+   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-11-to-17-2026/"
+  },
+  {
+   "bucket": "today",
+   "title": "Holiday Gaiety",
+   "date": "2026-12-17",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "7:30 PM",
    "endTime": null,
-   "venue": "The Midway, 900 Marin St",
+   "venue": "Davies Symphony Hall",
+   "city": "San Francisco",
    "category": "Music",
    "price": "Tickets",
-   "note": "Kim Petras De-Tour at The Midway.",
-   "sourceUrl": "https://theemberlist.com/bay-area/live-music",
+   "note": "SF Symphony's annual drag holiday show with Orville Peck, Edwin Outwater and Peaches Christ.",
+   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-11-to-17-2026/"
+  },
+  {
    "bucket": "today",
-   "date": "2026-12-16",
+   "title": "The Golden Girls Live: The Christmas Episodes",
+   "date": "2026-12-17",
    "day": "today",
-   "dayLabel": "周三",
-   "city": "San Francisco"
+   "dayLabel": "周四",
+   "startTime": "7:30 PM",
+   "endTime": null,
+   "venue": "Curran Theatre",
+   "city": "San Francisco",
+   "category": "Theatre",
+   "price": "Tickets",
+   "note": "The Golden Girls Live Christmas episodes at the Curran Theatre.",
+   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-11-to-17-2026/"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 54,
-   "feelsLike": 54,
-   "high": 59,
-   "low": 46,
-   "description": "Mostly Clear",
-   "precipChance": 1,
-   "humidity": 78,
-   "wind": "2 mph",
+   "temp": 45,
+   "feelsLike": 41,
+   "high": 58,
+   "low": 45,
+   "description": "Mainly clear",
+   "precipChance": 2,
+   "humidity": 80,
+   "wind": "4 mph",
    "uvIndex": 3,
-   "airQualityIndex": 61,
+   "airQualityIndex": 56,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-16",
-   "high": 59,
-   "low": 46,
-   "precipChance": 1,
-   "summary": "Mostly Clear. Highs around 59 and lows around 46."
+   "date": "2026-12-17",
+   "high": 58,
+   "low": 45,
+   "precipChance": 2,
+   "summary": "Overcast. Highs around 58 and lows around 45."
   },
   "daily": [
    {
-    "date": "2026-12-16",
-    "high": 59,
-    "low": 46,
-    "precipChance": 1
-   },
-   {
     "date": "2026-12-17",
     "high": 58,
-    "low": 47,
-    "precipChance": 1
+    "low": 45,
+    "precipChance": 2
    },
    {
     "date": "2026-12-18",
-    "high": 61,
+    "high": 62,
     "low": 47,
-    "precipChance": 0
+    "precipChance": 2
    },
    {
     "date": "2026-12-19",
-    "high": 62,
-    "low": 50,
+    "high": 63,
+    "low": 53,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 60,
-    "low": 46,
-    "precipChance": 73
+    "high": 61,
+    "low": 50,
+    "precipChance": 77
    },
    {
     "date": "2026-12-21",
-    "high": 54,
-    "low": 43,
-    "precipChance": 29
+    "high": 53,
+    "low": 48,
+    "precipChance": 39
    },
    {
     "date": "2026-12-22",
-    "high": 54,
-    "low": 42,
-    "precipChance": 4
+    "high": 52,
+    "low": 45,
+    "precipChance": 5
+   },
+   {
+    "date": "2026-12-23",
+    "high": 51,
+    "low": 44,
+    "precipChance": 1
    }
   ],
   "weekend": [
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 62,
-    "low": 50,
+    "high": 63,
+    "low": 53,
     "precipChance": 0,
-    "summary": "Mostly Sunny. Highs around 62 and lows around 50.",
-    "wind": "5 mph",
+    "summary": "Overcast. Highs around 63 and lows around 53.",
+    "wind": "4 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 60,
-    "low": 46,
-    "precipChance": 73,
-    "summary": "Light Rain Likely. Highs around 60 and lows around 46.",
-    "wind": "2 mph",
+    "high": 61,
+    "low": 50,
+    "precipChance": 77,
+    "summary": "Showers. Highs around 61 and lows around 50.",
+    "wind": "25 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-17T05:54:15.564171Z",
+  "fetchedAt": "2026-12-17T11:53:05.462612Z",
   "location": "San Francisco, CA"
  }
 }
