@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T19:10:24Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "四州起诉多家AI巨头 要求暂停高风险模型",
+     "d": "罗德岛、肯塔基、新墨西哥和新罕布什尔州检察长联合起诉Anthropic、OpenAI、Meta、SpaceX、Google/Alphabet以及阿里巴巴等公司，要求法院强制实施安全措施并在独立专家验证安全前停止开发高风险AI模型。此举标志着美国州政府首次以“异常危险活动”理论对AI进行严格监管，可能推动联邦层面AI立法。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "谷歌同意让家长和学校关闭搜索AI 功能",
+     "d": "作为与美国联邦贸易委员会（FTC）达成的创纪录10亿美元和解的一部分，谷歌将提供选项让家长在家庭账户以及学校使用的搜索引擎中关闭AI功能。此举回应对儿童隐私和AI使用的监管压力，可能影响搜索行业的产品设计与合规成本。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "谷歌因向儿童推送AI功能被罚10亿美元",
+     "d": "谷歌同意向FTC支付创纪录的10亿美元罚款，因其在未获父母同意的情况下将AI工具强制嵌入搜索中，并将提供不含AI功能的搜索版本供学校和家长选择。该案凸显监管机构对AI产品在儿童使用场景的严格审查，预示行业需强化合规与家长控制机制。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/16 周三 收盘：标普500 ETF（SPY）+1.10%，纳指100 ETF（QQQ）+1.98%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 23.8；29% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：JBL +21.0%、CIEN +13.7%、P +11.9%；跌幅最大：LVS -6.1%、CMG -4.4%、COIN -4.1%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术、可选消费 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "今天的重要财报：ACN（盘前）、CTAS（盘前）、FDS（盘前）、GIS（盘前）、MU（盘后）",
+     "d": "按市值挑出最大的几家，共 6 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "特朗普在截止前否决埃普斯坦文件透明法案",
+     "d": "该法案本欲强制公开更多关于埃普斯坦的文件，特朗普最后时刻否决，引发国会对执政透明度的争论。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline"
+      },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "t": "欧盟对TikTok开出19.1亿欧元罚单",
+     "d": "欧盟依据《数字服务法》对TikTok处以创纪录的19.1亿欧元罚款，并要求其禁用无限滚动、自动播放等上瘾设计，设置屏幕时间限制，以保护儿童和易受影响用户。此举显示监管机构对社交媒体上瘾机制的强硬态度，或促使全球平台进行功能整改。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "印美贸易协议：印度承诺5千亿美元采购 美在关税上受让步",
+     "d": "美国与印度签署价值5000亿美元的贸易协议，印度将在未来五年购买相应价值的美国产品，而美国则在额外关税上提供让步，但未降低常规关税。该协议可能加强两国经济联系，但也引发对美国是否对印度提供足够市场准入的担忧。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "中国对日台经济协议提出严正交涉",
+     "d": "中国外交部对日本与台湾签订的经济框架协议表示强烈不满，要求日方遵守一个中国原则并停止在台湾问题上的挑衅。此事加剧中日关系紧张，显示台湾参与国际经济合作仍是中日外交摩擦的热点。",
+     "src": [
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/east-asia/china-complains-japan-taiwan-economic-agreement-6722591"
+      },
+      {
+       "n": "南华早报",
+       "u": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "印美 5000 亿美元贸易协议正式公布",
+  "d": "该协议涉及关键技术和能源领域，可能重塑全球供应链并显著影响美股科技板块和亚太市场走势。"
+ },
+ "week": []
+}
