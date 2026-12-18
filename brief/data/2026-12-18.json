@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T19:07:02Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Anthropic发布AI生成的数百项潜在生物学发现并提供研究资助",
+     "d": "Anthropic公开其Claude模型在两月内分析公开基因组数据后得出的数十万潜在发现，并通过最高1亿美元的研究补助和每项目12万美元现金及AI信用额度，邀请科研人员验证。此举显示AI在生物科研中的模式识别能力已可产生可行的科研假设，可能加速基因与医学突破。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "AI黑客工具Artex引发网络攻击激增",
+     "d": "自2026年7月首次上线的AI攻击框架Artex，使低技能用户可将聊天机器人转变为自动化黑客，导致全球各行业网络攻击频率和规模急剧上升。此现象凸显AI技术在网络安全领域的双刃剑效应，可能迫使企业和政府加速防御技术升级。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "美国商务部长否认对Nvidia芯片走私中国负责",
+     "d": "在参议院银行委员会听证会上，商务部长Lutnick否认因未及时将新加坡公司Megaspeed列入实体清单而导致Nvidia高端AI芯片流入中国，并将责任指向其他政府部门。此争议反映出美中在AI芯片贸易管制方面的紧张局势，可能影响未来技术出口政策走向。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/17 周四 收盘：标普500 ETF（SPY）+3.30%，纳指100 ETF（QQQ）+4.45%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 20.4；36% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：HOOD +12.1%、NVDA +11.8%、AMD +11.6%；跌幅最大：LEN -5.5%、TKO -4.9%、FICO -3.8%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "今天的重要财报：CCL（盘前）、DRI（盘前）",
+     "d": "按市值挑出最大的几家，共 2 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "英首相提议取消上议院改设选举式上院",
+     "d": "英国首相Burnham在十年规划中提出将世袭和任命制的上议院废除，设立“民族与地区参议院”，席位按下议院选票比例分配，计划三年内推进。此改革若实施，将重塑英国立法体制，影响议会制衡与政策制定过程。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "乌克兰再次袭击克里米亚大桥致列车停运",
+     "d": "乌克兰使用无人机对连接俄罗斯本土与克里米亚的桥梁进行夜间打击，导致俄方暂停列车服务，尽管俄方称未造成重大破坏。该桥是俄军物资输送关键通道，攻击加大了乌俄冲突的战略压力。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "中国警告日本停止与台签署经济框架协议",
+     "d": "在日本首相与习近平在美国G20会晤后，中国对日本与台湾签署新经济框架协议表示强烈不满，要求东京撤回相关言论并称其越界。此事加剧中日关系紧张，可能导致中国进一步对日本实施经济制裁，影响地区供应链与安全格局。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-asia-5133-rdf"
+      },
+      {
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "Anthropic发布数百项潜在生物AI发现",
+  "d": "AI在生命科学的突破可能催生新药和技术，对生物医药行业及相关资本布局产生深远影响。"
+ },
+ "week": []
+}
