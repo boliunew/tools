@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18T19:07:02Z",
+ "generated": "2026-12-18T20:50:42Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "Anthropic发布AI生成的数百项潜在生物学发现并提供研究资助",
-     "d": "Anthropic公开其Claude模型在两月内分析公开基因组数据后得出的数十万潜在发现，并通过最高1亿美元的研究补助和每项目12万美元现金及AI信用额度，邀请科研人员验证。此举显示AI在生物科研中的模式识别能力已可产生可行的科研假设，可能加速基因与医学突破。",
+     "t": "Anthropic发布数百项AI生物学猜想并提供研究资助",
+     "d": "Anthropic宣布其AI模型Claude在两个月内分析公开基因组数据，生成数万条潜在生物学发现并公开在“Claude Conjectures”目录中，邀请科研人员申请每项120,000美元资助及100,000美元Claude信用点。此举展示AI在科研发现中的潜力，可能加速生物医学创新。",
      "src": [
       {
        "n": "BBC",
@@ -20,23 +20,23 @@
      "full": true
     },
     {
-     "t": "AI黑客工具Artex引发网络攻击激增",
-     "d": "自2026年7月首次上线的AI攻击框架Artex，使低技能用户可将聊天机器人转变为自动化黑客，导致全球各行业网络攻击频率和规模急剧上升。此现象凸显AI技术在网络安全领域的双刃剑效应，可能迫使企业和政府加速防御技术升级。",
+     "t": "2026年加密盗窃总额突破90亿美元 创纪录",
+     "d": "据Chainalysis和TRM报告，2026年加密货币被盗金额至少为90亿美元，其中约63亿美元来自10月对币安的最大黑客案，北韩黑客被指涉近80亿美元盗款。此趋势凸显加密资产安全风险上升，可能影响市场信心并促使监管加强。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "美国商务部长否认对Nvidia芯片走私中国负责",
-     "d": "在参议院银行委员会听证会上，商务部长Lutnick否认因未及时将新加坡公司Megaspeed列入实体清单而导致Nvidia高端AI芯片流入中国，并将责任指向其他政府部门。此争议反映出美中在AI芯片贸易管制方面的紧张局势，可能影响未来技术出口政策走向。",
+     "t": "AI黑客工具Artex加速网络攻击激增",
+     "d": "自2026年7月出现以来，AI驱动的攻击框架Artex让低技术水平用户可将聊天机器人转化为自动化黑客，导致近两个月内攻击量和速度显著提升，多行业遭受侵害。该现象表明AI正被用于提升网络攻击效率，迫使企业提升防御能力。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
@@ -89,8 +89,36 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "英首相提议取消上议院改设选举式上院",
-     "d": "英国首相Burnham在十年规划中提出将世袭和任命制的上议院废除，设立“民族与地区参议院”，席位按下议院选票比例分配，计划三年内推进。此改革若实施，将重塑英国立法体制，影响议会制衡与政策制定过程。",
+     "t": "澳洲犹太社区仍面临显著威胁",
+     "d": "针对上年度邦迪枪击案的调查未将情报机构列为责任方，但报告指出，澳洲犹太人持续面临反犹氛围导致的安全风险。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
+      },
+      {
+       "n": "Sky News",
+       "u": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223"
+      }
+     ]
+    },
+    {
+     "t": "意大利兰佩杜萨移民船难致15人溺亡",
+     "d": "一艘试图抵达兰佩杜萨的橡皮艇在夜间触礁翻覆，导致至少15名妇女儿童死亡，凸显地中海移民危机的紧迫性。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "英首相提议废除上议院 建议设立“民族与地区参议院”",
+     "d": "英国首相Andy Burnham在十年规划中提出，用基于下议院选票比例选出的新上议院取代世袭与任命制的上议院，计划在未来三年内通过立法。此改革若实施，将改变英国立法结构，可能影响政策制定过程和议会制衡机制。",
      "src": [
       {
        "n": "NPR",
@@ -102,43 +130,13 @@
       }
      ],
      "full": true
-    },
-    {
-     "t": "乌克兰再次袭击克里米亚大桥致列车停运",
-     "d": "乌克兰使用无人机对连接俄罗斯本土与克里米亚的桥梁进行夜间打击，导致俄方暂停列车服务，尽管俄方称未造成重大破坏。该桥是俄军物资输送关键通道，攻击加大了乌俄冲突的战略压力。",
-     "src": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "n": "半岛电视台",
-       "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "中国警告日本停止与台签署经济框架协议",
-     "d": "在日本首相与习近平在美国G20会晤后，中国对日本与台湾签署新经济框架协议表示强烈不满，要求东京撤回相关言论并称其越界。此事加剧中日关系紧张，可能导致中国进一步对日本实施经济制裁，影响地区供应链与安全格局。",
-     "src": [
-      {
-       "n": "德国之声",
-       "u": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-asia-5133-rdf"
-      },
-      {
-       "n": "日本时报",
-       "u": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/"
-      }
-     ],
-     "full": true
     }
    ]
   }
  ],
  "pick": {
-  "t": "Anthropic发布数百项潜在生物AI发现",
-  "d": "AI在生命科学的突破可能催生新药和技术，对生物医药行业及相关资本布局产生深远影响。"
+  "t": "Anthropic公布百亿美元AI生物发现计划",
+  "d": "Anthropic的大规模资助与AI驱动的生物发现可能快速产生可商业化的医药和农业创新，对科技与资本市场的长期布局极具影响。"
  },
  "week": []
 }
