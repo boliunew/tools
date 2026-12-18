@@ -1,33 +1,33 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-17T23:54:49.549027Z",
+ "eventsUpdatedAt": "2026-12-18T05:54:29.143708Z",
  "ranges": {
-  "today": "2026-12-17",
+  "today": "2026-12-18",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "George Balanchine's The Nutcracker",
-   "date": "2026-12-17",
+   "title": "Radio City Christmas Spectacular",
+   "date": "2026-12-18",
    "day": "today",
-   "dayLabel": "周四",
-   "startTime": "7:00 PM",
+   "dayLabel": "周五",
+   "startTime": "10:00 AM",
    "endTime": null,
-   "venue": "David H. Koch Theater",
+   "venue": "Radio City Music Hall",
    "city": "New York",
-   "category": "Ballet",
-   "price": null,
-   "note": "New York City Ballet's holiday Nutcracker at Lincoln Center.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/17.htm"
+   "category": "Family",
+   "price": "Tickets",
+   "note": "90-minute holiday spectacular featuring the Rockettes.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/18.htm"
   },
   {
    "bucket": "today",
    "title": "Hamilton",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "startTime": "7:00 PM",
    "endTime": null,
    "venue": "Richard Rodgers Theatre",
@@ -35,52 +35,52 @@
    "category": "Theatre",
    "price": "Tickets",
    "note": "Hamilton on Broadway at the Richard Rodgers Theatre.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?date=thismonth&page=23"
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/18.htm"
   },
   {
    "bucket": "today",
-   "title": "New York Philharmonic: Harry Potter and the Sorcerer's Stone in Concert",
-   "date": "2026-12-17",
+   "title": "New York Philharmonic: Harry Potter in Concert",
+   "date": "2026-12-18",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "startTime": "7:30 PM",
    "endTime": null,
    "venue": "David Geffen Hall",
    "city": "New York",
    "category": "Music",
    "price": "Tickets",
-   "note": "New York Philharmonic plays the film score live to Harry Potter and the Sorcerer's Stone.",
-   "sourceUrl": "https://nyc-events.com/day/2026-12-17/"
+   "note": "New York Philharmonic plays the Harry Potter film score live.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/18.htm"
   },
   {
    "bucket": "today",
-   "title": "Andrea Bocelli",
-   "date": "2026-12-17",
+   "title": "Lord Huron",
+   "date": "2026-12-18",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "startTime": "8:00 PM",
    "endTime": null,
-   "venue": "Madison Square Garden",
+   "venue": "Kings Theatre, Brooklyn",
    "city": "New York",
    "category": "Music",
    "price": "Tickets",
-   "note": "Andrea Bocelli live in concert at Madison Square Garden.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/17.htm"
+   "note": "Lord Huron live in concert in Brooklyn.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/18.htm"
   },
   {
    "bucket": "today",
-   "title": "Ms. Lauryn Hill & Wyclef Jean: 30 Years of Fugees' The Score",
-   "date": "2026-12-17",
+   "title": "George Balanchine's The Nutcracker",
+   "date": "2026-12-18",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "startTime": "8:00 PM",
    "endTime": null,
-   "venue": "Barclays Center, Brooklyn",
+   "venue": "David H. Koch Theater",
    "city": "New York",
-   "category": "Music",
+   "category": "Ballet",
    "price": "Tickets",
-   "note": "Ms. Lauryn Hill and Wyclef Jean celebrate 30 years of The Score in Brooklyn.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?date=thismonth&page=23"
+   "note": "New York City Ballet's holiday Nutcracker at Lincoln Center.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/18.htm"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 45,
-   "feelsLike": 45,
-   "high": 46,
-   "low": 35,
-   "description": "Mostly Clear",
-   "precipChance": 0,
-   "humidity": 45,
-   "wind": "7 mph",
+   "temp": 32,
+   "feelsLike": 26,
+   "high": 43,
+   "low": 32,
+   "description": "Clear",
+   "precipChance": 1,
+   "humidity": 71,
+   "wind": "3 mph",
    "uvIndex": 2,
-   "airQualityIndex": 34,
-   "airQualityDescription": "Good"
+   "airQualityIndex": 77,
+   "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-17",
-   "high": 46,
-   "low": 35,
-   "precipChance": 0,
-   "summary": "Sunny. Highs around 46 and lows around 35."
+   "date": "2026-12-18",
+   "high": 43,
+   "low": 32,
+   "precipChance": 1,
+   "summary": "Light drizzle. Highs around 43 and lows around 32."
   },
   "daily": [
    {
-    "date": "2026-12-17",
-    "high": 46,
-    "low": 35,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-18",
-    "high": 49,
-    "low": 36,
-    "precipChance": 4
+    "high": 43,
+    "low": 32,
+    "precipChance": 1
    },
    {
     "date": "2026-12-19",
-    "high": 42,
-    "low": 33,
+    "high": 38,
+    "low": 32,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 46,
-    "low": 39,
-    "precipChance": 2
+    "high": 45,
+    "low": 34,
+    "precipChance": 0
    },
    {
     "date": "2026-12-21",
-    "high": 50,
-    "low": 39,
+    "high": 48,
+    "low": 40,
     "precipChance": 0
    },
    {
     "date": "2026-12-22",
-    "high": 54,
-    "low": 46,
-    "precipChance": 13
+    "high": 47,
+    "low": 39,
+    "precipChance": 3
    },
    {
     "date": "2026-12-23",
-    "high": 63,
-    "low": 57,
-    "precipChance": 84
+    "high": 53,
+    "low": 47,
+    "precipChance": 72
+   },
+   {
+    "date": "2026-12-24",
+    "high": 58,
+    "low": 53,
+    "precipChance": 80
    }
   ],
   "weekend": [
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 42,
-    "low": 33,
+    "high": 38,
+    "low": 32,
     "precipChance": 0,
-    "summary": "Mostly Sunny. Highs around 42 and lows around 33.",
-    "wind": "9 mph",
+    "summary": "Overcast. Highs around 38 and lows around 32.",
+    "wind": "8 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 46,
-    "low": 39,
-    "precipChance": 2,
-    "summary": "Sunny. Highs around 46 and lows around 39.",
-    "wind": "10 mph",
+    "high": 45,
+    "low": 34,
+    "precipChance": 0,
+    "summary": "Overcast. Highs around 45 and lows around 34.",
+    "wind": "16 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-17T23:53:58.936701Z",
+  "fetchedAt": "2026-12-18T05:53:05.915815Z",
   "location": "New York, NY"
  }
 }
