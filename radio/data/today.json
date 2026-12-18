@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-17T16:39:34Z",
- "date": "2026-12-17",
+ "generated": "2026-12-18T16:18:19Z",
+ "date": "2026-12-18",
  "engine": "edge",
- "total": 446.1,
- "short": 276.0,
+ "total": 479.7,
+ "short": 269.1,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612170838",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612180817",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月17日 星期四",
-   "dur": 9.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612170838",
+   "sub": "12月18日 星期五",
+   "dur": 11.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "今天是12月17日，星期四。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "周五了，坚持一下就周末了！这里是你的通勤电台。今天是12月18日，星期五，方向盘上的下一首可以随时跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 73°/44°F",
-   "dur": 32.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612170838",
+   "sub": "Upland 晴 76°/46°F",
+   "dur": 28.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏50度，10摄氏度，体感42度。傍晚5点下班大约华氏63度，17摄氏度，体感56度。白天最高73度，约23摄氏度；最低44度。基本不会下雨。白天空气质量中等，指数最高51。今天日落时间是傍晚4点43分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天晴。早上7点出门大约华氏50度，10摄氏度，体感42度。傍晚5点下班大约华氏67度，19摄氏度，体感59度。白天最高76度，约24摄氏度；最低46度。基本不会下雨。白天空气质量良好，指数最高45。今天日落时间是傍晚4点43分。"
     }
    ]
   },
@@ -38,41 +38,41 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "防守",
-   "dur": 35.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612170838",
+   "dur": 35.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月16日收盘。标普500 ETF 上涨1.1%，纳指100 ETF 上涨2.0%。恐慌指数VIX 23.8，偏高，市场有点紧张。标普成分股里，站上50日均线的只占29%。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
+     "t": "先看大盘，数据截至美股12月17日收盘。标普500 ETF 上涨3.3%，纳指100 ETF 上涨4.5%。恐慌指数VIX 20.4，偏高，市场有点紧张。标普成分股里，站上50日均线的只占36%。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "36 个候选",
-   "dur": 63.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612170838",
+   "sub": "33 个候选",
+   "dur": 66.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天36个候选，评分最高的是Clorox，代码 C L X。不想听细节可以按下一首。"
+     "t": "股票池今天33个候选，评分最高的是Monolithic Power Systems，代码 M P W R。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了500只股票，其中RSI2 超跌反弹12个，血筹码12个，回踩金坑12个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中RSI2 超跌反弹12个，回踩金坑12个，血筹码8个，强势新高1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Clorox，代码 C L X，RSI2 超跌反弹信号，收盘价109.27美元，止损参考101.82。"
+     "t": "第1，Monolithic Power Systems，代码 M P W R，强势新高信号，收盘价1539.97美元，止损参考1347.97。"
     },
     {
      "lang": "zh",
-     "t": "第2，Royal Caribbean，代码 R C L，RSI2 超跌反弹信号，收盘价306.17美元，止损参考277.38。"
+     "t": "第2，Gilead Sciences，代码 G I L D，血筹码信号，收盘价154.56美元，止损参考142.20。"
     },
     {
      "lang": "zh",
-     "t": "第3，Walt Disney，代码 D I S，RSI2 超跌反弹信号，收盘价126.24美元，止损参考119.15。"
+     "t": "第3，Clorox，代码 C L X，RSI2 超跌反弹信号，收盘价108.75美元，止损参考101.36。"
     },
     {
      "lang": "zh",
@@ -83,30 +83,22 @@
   {
    "id": "calendar",
    "title": "🗓️ 财报与数据",
-   "sub": "2 件大事",
-   "dur": 27.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612170838",
+   "sub": "今明两天清静",
+   "dur": 6.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "今天，有2家大公司发财报。"
-    },
-    {
-     "lang": "zh",
-     "t": "Micron Technology，代码 M U，盘后发财报。期权定价波动正负8.5%。标签：大波动、利好出尽型、已提前炒作。"
-    },
-    {
-     "lang": "zh",
-     "t": "Accenture，代码 A C N，盘前发财报。期权定价波动正负8.8%。标签：利好出尽型。"
+     "t": "今明两天没有重要经济数据，也没有千亿市值以上的公司发财报。"
     }
    ]
   },
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · BBC · NPR",
-   "dur": 73.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612170838",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 80.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
@@ -114,48 +106,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：突尼斯再次爆发起义，但这一次有所不同。"
+     "t": "第1条，来自BBC，科学，难度B2。大意是：志愿者称保密措施正在拖慢塑料颗粒的清理工作。"
     },
     {
      "lang": "en",
-     "t": "Tunisia is in revolt again, but this time it is different"
+     "t": "Volunteers claim secrecy is slowing nurdle clean up"
     },
     {
      "lang": "en",
-     "t": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders."
+     "t": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，国际，难度B2。大意是：特朗普在截止日期前几分钟否决了爱泼斯坦档案法案。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：路易吉·曼焦内因杀害美国卫生官员而被判刑：预期情况。"
     },
     {
      "lang": "en",
-     "t": "Trump vetoes Epstein files bill minutes before deadline"
+     "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect"
     },
     {
      "lang": "en",
-     "t": "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
+     "t": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B1。大意是：特朗普否决第二项“爱泼斯坦透明法案”。"
+     "t": "第3条，来自NPR，科技，难度B2。大意是：欧盟因“成瘾性”设计对TikTok处以20亿美元罚款。"
     },
     {
      "lang": "en",
-     "t": "Trump vetoes second Epstein transparency bill"
+     "t": "EU fines TikTok $2 billion for 'addictive' design"
     },
     {
      "lang": "en",
-     "t": "The veto is only the president's third in his second term."
+     "t": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "sore · limpio",
-   "dur": 29.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612170838",
+   "sub": "identify · el abrigo",
+   "dur": 32.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
@@ -163,15 +155,15 @@
     },
     {
      "lang": "en",
-     "t": "sore"
+     "t": "identify"
     },
     {
      "lang": "zh",
-     "t": "意思是：疼痛的。拼写是："
+     "t": "意思是：识别，确定。拼写是："
     },
     {
      "lang": "en",
-     "t": "s, o, r, e"
+     "t": "i, d, e, n, t, i, f, y"
     },
     {
      "lang": "zh",
@@ -179,7 +171,7 @@
     },
     {
      "lang": "en",
-     "t": "sore"
+     "t": "identify"
     },
     {
      "lang": "zh",
@@ -187,40 +179,44 @@
     },
     {
      "lang": "es",
-     "t": "limpio"
+     "t": "el abrigo"
     },
     {
      "lang": "zh",
-     "t": "意思是：干净的。跟着读一遍。"
+     "t": "意思是：大衣。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "limpio"
+     "t": "el abrigo"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "口头禅",
-   "dur": 11.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612170838",
+   "sub": "易错",
+   "dur": 17.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一句口头禅。"
+     "t": "每日一句，今天说一个常见错误。不要说："
     },
     {
      "lang": "en",
-     "t": "Shut up!"
+     "t": "staffs"
     },
     {
      "lang": "zh",
-     "t": "意思是：闭嘴；不会吧！"
+     "t": "应该说："
     },
     {
      "lang": "en",
-     "t": "Shut up!"
+     "t": "staff"
+    },
+    {
+     "lang": "zh",
+     "t": "员工们。staff 是集合名词，不加 s"
     }
    ],
    "opt": true
@@ -228,61 +224,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "进出闸口",
-   "dur": 67.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612170838",
+   "sub": "报告柜子损坏",
+   "dur": 67.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：进出闸口。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：报告柜子损坏。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "柜子放行了吗？"
+     "t": "门变形了，关不上。"
     },
     {
      "lang": "en",
-     "t": "Is the container released?"
+     "t": "The door is bent and won't close."
     },
     {
      "lang": "en",
-     "t": "Is the container released?"
+     "t": "The door is bent and won't close."
     },
     {
      "lang": "zh",
-     "t": "系统显示这个柜子被扣了。"
+     "t": "封条断了。"
     },
     {
      "lang": "en",
-     "t": "The system shows a hold on this one."
+     "t": "The seal is broken."
     },
     {
      "lang": "en",
-     "t": "The system shows a hold on this one."
+     "t": "The seal is broken."
     },
     {
      "lang": "zh",
-     "t": "我该去哪一排？"
+     "t": "封条号和单据对不上。"
     },
     {
      "lang": "en",
-     "t": "Which row should I go to?"
+     "t": "The seal number doesn't match the paperwork."
     },
     {
      "lang": "en",
-     "t": "Which row should I go to?"
+     "t": "The seal number doesn't match the paperwork."
     },
     {
      "lang": "zh",
-     "t": "这个柜子我需要一个车架。"
+     "t": "门把手没了。"
     },
     {
      "lang": "en",
-     "t": "I need a chassis for this container."
+     "t": "The door handle is missing."
     },
     {
      "lang": "en",
-     "t": "I need a chassis for this container."
+     "t": "The door handle is missing."
     },
     {
      "lang": "zh",
@@ -294,13 +290,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "伊瓜苏瀑布（Iguazú，阿根廷/巴西）",
-   "dur": 17.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612170838",
+   "sub": "尼泊尔加德满都与安纳普尔纳",
+   "dur": 25.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：伊瓜苏瀑布（Iguazú，阿根廷/巴西）。世界最宽的瀑布群之一。做法：阿根廷侧：走栈道到「魔鬼咽喉」；巴西侧：全景视角更好，半天就够；两侧都看至少 2 天。"
+     "t": "今日一招：尼泊尔加德满都与安纳普尔纳。古老王城与世界级徒步，近距离看喜马拉雅。做法：加德满都杜巴广场、博达哈大佛塔、斯瓦扬布寺；博卡拉为徒步起点：布恩山 4–5 天、ABC 约 7–10 天；10–11 月秋季天最晴，3–4 月杜鹃花开。"
     }
    ],
    "opt": true
@@ -308,13 +304,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1888 · 1937 · 1962",
-   "dur": 25.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612170838",
+   "sub": "1950 · 1965 · 2022",
+   "dur": 30.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1888年，北洋水师在威海刘公岛成立。1937年，被侵华日军第13师团押送至南京市幕府山草鞋峡附近后，数万名中国军队战俘发起暴动，打死打伤第13师团官兵10多人。1962年，美国当局宣告美国共产党“有罪”。"
+     "t": "历史上的今天。1950年，埃特纳火山爆发。1965年，九个非洲国家因罗得西亚问题同英国断交。2022年，2022年国际足联世界杯在卡塔尔闭幕，阿根廷在决赛正规时间踢至加时赛以3比3赛和后，于点球大战以4比2击败法国赢得冠军，是阿根廷继1986年后第三度于世界杯夺冠。"
     }
    ],
    "opt": true
@@ -322,21 +318,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "浣溪沙·细雨斜风作晓寒",
-   "dur": 48.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612170838",
+   "sub": "洞仙歌·冰肌玉骨",
+   "dur": 69.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：浣溪沙·细雨斜风作晓寒。写于1084年，他47岁，在泗州（今江苏盱眙一带）南山。"
+     "t": "读一首苏轼：洞仙歌·冰肌玉骨。写于1082年，他45岁，在黄州。"
     },
     {
      "lang": "zh",
-     "t": "细雨斜风作晓寒，淡烟疏柳媚晴滩。入淮清洛渐漫漫。雪沫乳花浮午盏，蓼茸蒿笋试春盘。人间有味是清欢。"
+     "t": "冰肌玉骨，自清凉无汗。水殿风来暗香满。绣帘开，一点明月窥人，人未寝，欹枕钗横鬓乱。起来携素手，庭户无声，时见疏星渡河汉。试问夜如何？夜已三更，金波淡，玉绳低转。但屈指西风几时来，又不道流年暗中偷换。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：细雨斜风带来清晨的寒意，淡淡的烟雾和稀疏的柳树让放晴的河滩更加妩媚。清澈的洛河流入淮河，水面渐渐变得宽广浩荡。中午泡一盏茶，茶面浮着雪白的泡沫；尝一尝春盘里蓼菜的嫩芽和蒿笋。人间真正有滋味的，是这种清淡的欢乐。"
+     "t": "白话意思是：她肌肤如冰、骨骼似玉，天生清凉无汗。水殿上风吹来，满是淡淡的花香。绣帘掀开，一轮明月偷偷照着她；她还没睡，斜靠枕头，钗横发乱。起身和君王携手漫步，庭院寂静无声，不时看见稀疏的星星划过银河。问夜到了什么时候？已是三更，月光渐淡，玉绳星低低转动。只顾扳着手指盼秋风早点来，却没想到岁月就在不知不觉中悄悄流逝。"
     }
    ],
    "opt": true
@@ -345,12 +341,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612170838",
+   "dur": 6.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612180817",
    "text": [
     {
      "lang": "zh",
-     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
+     "t": "今天的通勤电台就到这里。开车注意安全，我们下次见！"
     }
    ]
   }
