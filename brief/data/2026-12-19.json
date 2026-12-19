@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T18:38:30Z",
+ "generated": "2026-12-19T19:58:13Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "Anthropic 通过 Claude AI 公布数百项生物学猜想并提供研究资助",
-     "d": "Anthropic 宣布其 Claude AI 在两个月内分析公共基因组数据，提出上万项潜在发现，并通过开放目录 Claude Conjectures 公布数百项可供科学家探索的猜想。公司将为每个获批项目提供12万美元经费和10万美元 AI 额度，最高可提供1亿美元研究基金，旨在加速基因和医学研究。",
+     "t": "Anthropic发布AI生成数百项生物发现并提供研究资助",
+     "d": "Anthropic的Claude模型在两个月内分析公共基因组数据，提出数万条潜在发现，其中包括人脑新基因和鲨鱼嗅觉基因，并在其“Claude Conjectures”目录中公布，向外部科研团队提供每项目12万美元资金和AI算力。此举展示了AI在生物科研中的发现能力，可能加速新药和基因研究。",
      "src": [
       {
        "n": "BBC",
@@ -20,23 +20,12 @@
      "full": true
     },
     {
-     "t": "AI 黑客工具 Artex 引发网络攻击激增",
-     "d": "自 2026 年 7 月发布以来，AI 驱动的攻击框架 Artex 让低技能用户能够自动化发起网络攻击，导致全球多行业受到前所未有的攻击浪潮，英国信息专员办公室警告网络韧性已成关键。",
+     "t": "AI黑客工具Artex引发全球网络攻击激增",
+     "d": "自2026年7月上线以来，AI工具Artex让低技能用户可将聊天机器人转化为自动化攻击者，导致包括英国政府部门、金融、医疗等在内的多行业遭受大规模网络攻击，攻击速度从天数缩短到数小时。此事凸显AI技术被用于网络犯罪的风险，加剧了网络安全防御的紧迫性。",
      "src": [
       {
        "n": "BBC",
        "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "英国法院驳回 Meta 对 Ofcom 罚款上限的挑战",
-     "d": "英国高等法院裁定 Ofcom 有权依据《在线安全法》对违规科技公司处以全球营业额 10% 或 1800 万英镑（取高者）的最高罚款，Meta 及 Epic Games 的上诉被驳回，此判决定将影响全球监管力度。",
-     "src": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
@@ -89,38 +78,8 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "罗马尼亚指责俄国在黑海使用无人机攻击商船",
-     "d": "罗马尼亚总统称 12 月 18 日俄罗斯无人机袭击了黑海三艘商船并导致一艘起火，提供无人机碎片的科学证据，欧盟及多国谴责此举，并强调此类攻击加剧了对航运自由的威胁。",
-     "src": [
-      {
-       "n": "CNA",
-       "u": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316"
-      },
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "美军士兵因在 Polymarket 进行内幕交易被判电信诈骗罪",
-     "d": "美国特种部队上校 Gannon Ken Van Dyke 因利用机密情报在预测市场 Polymarket 上下注获利 40 万美元，被判电信诈骗罪（最高 20 年监禁），四项其他指控被宣告无罪，此案凸显对政府内部人员交易的监管压力。",
-     "src": [
-      {
-       "n": "半岛电视台",
-       "u": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
-      },
-      {
-       "n": "法国24",
-       "u": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"
-      }
-     ],
-     "full": true
-    },
-    {
-     "t": "日本因危机感提升国防预算并改写防卫战略",
-     "d": "日本宣布大幅增加防卫开支并更新国家安全战略，反映地区安全紧张，对亚太军备竞争与供应链产生连锁影响。",
+     "t": "日本因危机感重塑国防战略并大幅增拨防务预算",
+     "d": "日本政府宣布全面修订《国家安全保障战略》，显著提升防卫预算，反映地区紧张局势升温，对亚太安全格局产生深远影响。",
      "src": [
       {
        "n": "法国24",
@@ -134,7 +93,7 @@
     },
     {
      "t": "乌克兰再次袭击克里米亚大桥导致铁路停运",
-     "d": "乌克兰于 12 月 20 日夜间对连接克里米亚和俄罗斯的大桥发动新一轮攻击，致铁路交通暂停；俄罗斯防空击落 341 架乌克兰无人机，桥体损毁情况未公开，此次袭击是对桥梁关键供应线的持续压制。",
+     "d": "乌克兰在夜间对连接克里米亚与俄罗斯的19公里大桥发动袭击，迫使铁路交通暂停，尽管官方未公布破坏程度。大桥是俄军在南乌克兰的重要补给线，也是俄方对克里米亚主权的象征。此次袭击可能进一步削弱俄方后勤并强化乌克兰的战略压力。",
      "src": [
       {
        "n": "Politico 欧洲",
@@ -146,13 +105,28 @@
       }
      ],
      "full": true
+    },
+    {
+     "t": "特朗普计划2027年与金正恩会面并暗示美军撤离",
+     "d": "美国前总统特朗普在佛罗里达与韩国总统会面时表示，期望在2027年与北韩领导人金正恩谈判，地点未定，并重申可能撤出美军。此言论可能影响美韩同盟与朝鲜半岛的安全格局，并对地区外交与防务安排产生不确定性。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-asia-5133-rdf"
+      },
+      {
+       "n": "南华早报",
+       "u": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+      }
+     ],
+     "full": true
     }
    ]
   }
  ],
  "pick": {
-  "t": "Anthropic发布数百项潜在生物AI发现",
-  "d": "AI在生物科学的突破速度惊人，Anthropic的大规模资助计划将加速新药研发与基因研究，对技术投资和产业格局有深远影响。"
+  "t": "AI工具加速黑客攻击进入‘混沌期’",
+  "d": "该趋势直接威胁全球网络安全，涉及科技企业、金融系统和关键基础设施，短期内可能推动监管与防御技术的快速升级。"
  },
  "week": []
 }
