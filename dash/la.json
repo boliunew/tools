@@ -1,86 +1,71 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-18T23:53:03.991536Z",
+ "eventsUpdatedAt": "2026-12-19T13:56:41.284870Z",
  "ranges": {
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Holiday Festival",
+   "category": "Music",
    "city": "Los Angeles",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Children's piñata at 6:30 PM, candlelit procession at 7:15 PM, with free sweet bread and champurrado.",
-   "price": "Free",
-   "sourceUrl": "https://thesource.metro.net/go-metro-to-leimert-park-community-brunch-and-holiday-market-and-the-best-december-events-in-los-angeles-december-18-20/",
-   "startTime": "6:30 PM",
-   "title": "Las Posadas on Olvera Street",
-   "venue": "Olvera Street"
-  },
-  {
-   "bucket": "today",
-   "category": "Ballet",
-   "city": "Los Angeles",
-   "date": "2026-12-18",
-   "day": "today",
-   "dayLabel": "周五",
-   "endTime": null,
-   "note": "LA-flavored Nutcracker with live orchestra, opening its holiday run at the Dolby Theatre.",
+   "note": "LA Phil family sing-along with jazz combo, choir and pipe organ; also at 2:30 PM.",
    "price": null,
-   "sourceUrl": "https://lathisweekend.com/news/things-to-do-in-la-this-weekend-dec-18-20-2026",
-   "startTime": "7:30 PM",
-   "title": "Los Angeles Ballet's The Nutcracker",
-   "venue": "Dolby Theatre"
-  },
-  {
-   "bucket": "today",
-   "category": "Classical Music",
-   "city": "Los Angeles",
-   "date": "2026-12-18",
-   "day": "today",
-   "dayLabel": "周五",
-   "endTime": null,
-   "note": "LA Phil and Le Concert d'Astrée perform Vivaldi's Gloria and Corelli's Christmas Concerto.",
-   "price": "From $39",
-   "sourceUrl": "https://lathisweekend.com/news/things-to-do-in-la-this-weekend-dec-18-20-2026",
-   "startTime": "8:00 PM",
-   "title": "Celebrating Christmas with Handel & Vivaldi",
+   "sourceUrl": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend",
+   "startTime": "11:30 AM",
+   "title": "Holiday Sing-Along",
    "venue": "Walt Disney Concert Hall"
   },
   {
    "bucket": "today",
-   "category": "Music",
+   "category": "Science",
    "city": "Los Angeles",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
+   "endTime": "9:45 PM",
+   "note": "Dozens of telescopes on the lawn with local astronomy groups to view the Sun, Moon and planets.",
+   "price": "Free",
+   "sourceUrl": "https://lathisweekend.com/news/things-to-do-in-la-this-weekend-dec-18-20-2026",
+   "startTime": "2:00 PM",
+   "title": "Public Star Party at Griffith Observatory",
+   "venue": "Griffith Observatory"
+  },
+  {
+   "bucket": "today",
+   "title": "Santa's FIG-Tastic Wonderland at FIGat7th",
+   "date": "2026-12-19",
+   "day": "today",
+   "dayLabel": "周六",
+   "startTime": "5:00 PM",
    "endTime": null,
-   "note": "Jane Lynch with Kate Flannery, Tim Davis and the Tony Guerrero Quintet; shows at 7 PM and 9:30 PM.",
-   "price": null,
-   "sourceUrl": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend",
-   "startTime": "7:00 PM",
-   "title": "Jane Lynch: A Swingin' Little Christmas",
-   "venue": "Blue Note Los Angeles"
+   "venue": "FIGat7th",
+   "city": "Los Angeles",
+   "category": "Holiday",
+   "price": "Free",
+   "note": "Free all-ages holiday night: photos with Santa, live snowfall, giveaways, cookies and crafts.",
+   "sourceUrl": "https://otbla.com/events/"
   },
   {
    "bucket": "today",
    "category": "Concert",
    "city": "Los Angeles",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Gracie Abrams tour stop with opening set from Holly Humberstone.",
+   "note": "Stevie Wonder celebrates the 50th anniversary of Songs in the Key of Life.",
    "price": null,
-   "sourceUrl": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend",
-   "startTime": null,
-   "title": "Gracie Abrams: The Look at My Life Tour",
-   "venue": "Kia Forum"
+   "sourceUrl": "https://lathisweekend.com/news/things-to-do-in-la-this-weekend-dec-18-20-2026",
+   "startTime": "8:00 PM",
+   "title": "Stevie Wonder: Songs in the Key of Life",
+   "venue": "Intuit Dome"
   }
  ],
  "events": [
@@ -192,66 +177,66 @@
  ],
  "weather": {
   "current": {
-   "temp": 76,
-   "feelsLike": 72,
-   "high": 80,
-   "low": 50,
+   "temp": 52,
+   "feelsLike": 52,
+   "high": 79,
+   "low": 54,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 30,
-   "wind": "6 mph",
+   "humidity": 71,
+   "wind": "0 mph",
    "uvIndex": 4,
-   "airQualityIndex": 65,
+   "airQualityIndex": 64,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-18",
-   "high": 80,
-   "low": 50,
+   "date": "2026-12-19",
+   "high": 79,
+   "low": 54,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 80 and lows around 50."
+   "summary": "Sunny. Highs around 79 and lows around 54."
   },
   "daily": [
    {
-    "date": "2026-12-18",
-    "high": 80,
-    "low": 50,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-19",
-    "high": 81,
-    "low": 55,
+    "high": 79,
+    "low": 54,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 71,
-    "low": 53,
-    "precipChance": 71
+    "high": 74,
+    "low": 52,
+    "precipChance": 7
    },
    {
     "date": "2026-12-21",
     "high": 63,
-    "low": 51,
-    "precipChance": 71
+    "low": 43,
+    "precipChance": 41
    },
    {
     "date": "2026-12-22",
-    "high": 57,
-    "low": 48,
-    "precipChance": 0
+    "high": 61,
+    "low": 38,
+    "precipChance": 1
    },
    {
     "date": "2026-12-23",
-    "high": 57,
-    "low": 47,
+    "high": 62,
+    "low": 41,
     "precipChance": 0
    },
    {
     "date": "2026-12-24",
-    "high": 59,
-    "low": 48,
+    "high": 64,
+    "low": 44,
+    "precipChance": 0
+   },
+   {
+    "date": "2026-12-25",
+    "high": 68,
+    "low": null,
     "precipChance": 0
    }
   ],
@@ -259,25 +244,25 @@
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 81,
-    "low": 55,
+    "high": 79,
+    "low": 54,
     "precipChance": 0,
-    "summary": "Overcast. Highs around 81 and lows around 55.",
-    "wind": "7 mph",
+    "summary": "Sunny. Highs around 79 and lows around 54.",
+    "wind": "5 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 71,
-    "low": 53,
-    "precipChance": 71,
-    "summary": "Light drizzle. Highs around 71 and lows around 53.",
-    "wind": "11 mph",
+    "high": 74,
+    "low": 52,
+    "precipChance": 7,
+    "summary": "Sunny. Highs around 74 and lows around 52.",
+    "wind": "5 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-18T23:52:38.793601Z",
+  "fetchedAt": "2026-12-19T13:55:52.773950Z",
   "location": "Los Angeles, CA"
  }
 }

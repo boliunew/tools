@@ -1,8 +1,8 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-18T23:53:03.988746Z",
+ "eventsUpdatedAt": "2026-12-19T13:56:41.284284Z",
  "ranges": {
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
@@ -11,61 +11,61 @@
    "bucket": "today",
    "category": "Holiday",
    "city": "San Jose",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "11:00 PM",
-   "note": "Downtown holiday displays and Santa visits through Dec 24.",
-   "price": "Free",
-   "sourceUrl": "https://christmasinthepark.com/events/downtown-park/",
-   "startTime": "12:00 PM",
-   "title": "Christmas in the Park",
-   "venue": "Plaza de San José"
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Family holiday event at History Park.",
+   "price": "$5-$10",
+   "sourceUrl": "https://www.goodoutings.com/santa-clara-county/this-weekend/",
+   "startTime": "2:00 PM",
+   "title": "Children's Heritage Holiday at History Park",
+   "venue": "History Park"
   },
   {
    "bucket": "today",
-   "category": "Art",
+   "category": "Theatre & Dance",
    "city": "San Jose",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Friday evening museum after-hours event.",
+   "note": "Holiday ballet performance.",
    "price": null,
-   "sourceUrl": "https://caldiscovery.com/san-jose-ca/this-week.html",
-   "startTime": "6:00 PM",
-   "title": "After Hours: Maximalist at the San Jose Museum of Art",
-   "venue": "San Jose Museum of Art"
+   "sourceUrl": "https://www.amuseapp.com/cities/san-jose/events",
+   "startTime": "2:00 PM",
+   "title": "The San Jose Nutcracker",
+   "venue": "California Theatre"
   },
   {
    "bucket": "today",
-   "category": "Comedy",
+   "category": "Film / Music",
    "city": "San Jose",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Stand-up comedy show.",
+   "note": "Film screening with live orchestra.",
    "price": null,
-   "sourceUrl": "https://www.agilis.dating/events/us/san-jose?when=dates&from=2026-12-01&to=2026-12-31",
-   "startTime": "7:30 PM",
-   "title": "Jason Cheny",
-   "venue": "San Jose Improv Comedy Club"
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-jose?date=thisweekend",
+   "startTime": "7:00 PM",
+   "title": "Love Actually Live in Concert",
+   "venue": "San Jose Center for the Performing Arts"
   },
   {
    "bucket": "today",
    "category": "Music",
    "city": "San Jose",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Late-night funk music event.",
+   "note": "Arena concert.",
    "price": null,
-   "sourceUrl": "https://caldiscovery.com/san-jose-ca/this-week.html",
-   "startTime": "9:00 PM",
-   "title": "House of Funk",
-   "venue": "The Ritz"
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-jose?date=thisweekend",
+   "startTime": "8:00 PM",
+   "title": "Wang Leehom The Best Place II World Tour",
+   "venue": "SAP Center at San Jose"
   }
  ],
  "events": [
@@ -177,92 +177,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 60,
-   "feelsLike": 58,
-   "high": 62,
-   "low": 38,
-   "description": "Overcast",
+   "temp": 41,
+   "feelsLike": 41,
+   "high": 67,
+   "low": 45,
+   "description": "Clear",
    "precipChance": 0,
-   "humidity": 69,
-   "wind": "6 mph",
+   "humidity": 87,
+   "wind": "0 mph",
    "uvIndex": 3,
-   "airQualityIndex": 57,
+   "airQualityIndex": 58,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-18",
-   "high": 62,
-   "low": 38,
+   "date": "2026-12-19",
+   "high": 67,
+   "low": 45,
    "precipChance": 0,
-   "summary": "Overcast. Highs around 62 and lows around 38."
+   "summary": "Mostly Sunny. Highs around 67 and lows around 45."
   },
   "daily": [
    {
-    "date": "2026-12-18",
-    "high": 62,
-    "low": 38,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-19",
-    "high": 62,
-    "low": 42,
+    "high": 67,
+    "low": 45,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
     "high": 63,
-    "low": 44,
-    "precipChance": 85
+    "low": 39,
+    "precipChance": 100
    },
    {
     "date": "2026-12-21",
-    "high": 52,
-    "low": 45,
+    "high": 54,
+    "low": 31,
     "precipChance": 63
    },
    {
     "date": "2026-12-22",
-    "high": 52,
-    "low": 42,
+    "high": 54,
+    "low": 28,
     "precipChance": 1
    },
    {
     "date": "2026-12-23",
-    "high": 52,
-    "low": 40,
+    "high": 55,
+    "low": 29,
     "precipChance": 0
    },
    {
     "date": "2026-12-24",
-    "high": 55,
-    "low": 41,
-    "precipChance": 28
+    "high": 58,
+    "low": 37,
+    "precipChance": 23
+   },
+   {
+    "date": "2026-12-25",
+    "high": 60,
+    "low": null,
+    "precipChance": 46
    }
   ],
   "weekend": [
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 62,
-    "low": 42,
+    "high": 67,
+    "low": 45,
     "precipChance": 0,
-    "summary": "Overcast. Highs around 62 and lows around 42.",
-    "wind": "6 mph",
+    "summary": "Mostly Sunny. Highs around 67 and lows around 45.",
+    "wind": "2 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
     "high": 63,
-    "low": 44,
-    "precipChance": 85,
-    "summary": "Light showers. Highs around 63 and lows around 44.",
-    "wind": "16 mph",
+    "low": 39,
+    "precipChance": 100,
+    "summary": "Partly Sunny then Light Rain. Highs around 63 and lows around 39.",
+    "wind": "3 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-18T23:52:36.604753Z",
+  "fetchedAt": "2026-12-19T13:55:45.172880Z",
   "location": "San Jose, CA"
  }
 }

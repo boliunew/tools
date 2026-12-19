@@ -1,86 +1,71 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-18T23:53:03.987914Z",
+ "eventsUpdatedAt": "2026-12-19T13:56:41.283490Z",
  "ranges": {
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "sat": "2026-12-19",
   "sun": "2026-12-20"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Ballet",
+   "category": "Film Concert",
    "city": "San Francisco",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Also a 2:00 PM matinee performance.",
+   "note": "Elf screened with live orchestra.",
    "price": null,
-   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-18-2026",
-   "startTime": "7:00 PM",
-   "title": "SF Ballet presents The Nutcracker",
-   "venue": "War Memorial Opera House"
+   "sourceUrl": "https://sfnews.us/things-to-do-san-francisco-weekend-december-19-20-2026/",
+   "startTime": "2:00 PM",
+   "title": "Elf, film with live orchestra",
+   "venue": "Davies Symphony Hall"
   },
   {
    "bucket": "today",
-   "category": "Musical",
+   "category": "Dance",
    "city": "San Francisco",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "endTime": null,
-   "note": "Holiday musical performance.",
+   "note": "Also a 7:00 PM performance.",
    "price": null,
-   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-18-2026",
-   "startTime": "7:00 PM",
-   "title": "Elf the Musical",
-   "venue": "Golden Gate Theatre"
+   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
+   "startTime": "3:00 PM",
+   "title": "Dance-Along Nutcracker",
+   "venue": "Yerba Buena Center for the Arts Forum"
   },
   {
    "bucket": "today",
-   "category": "Holiday Lights",
+   "category": "Music",
    "city": "San Francisco",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "10:00 PM",
-   "note": "Free holiday light show and silent disco.",
-   "price": "Free",
-   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-18-2026",
-   "startTime": "5:00 PM",
-   "title": "SPECTRA Radio: Free Holiday Light Show and Silent Disco at San Francisco's Civic Center",
-   "venue": "Civic Center Plaza - Fulton Plaza"
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Holiday choral concert.",
+   "price": null,
+   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
+   "startTime": "3:00 PM",
+   "title": "A Cathedral Christmas",
+   "venue": "Grace Cathedral"
   },
   {
    "bucket": "today",
-   "category": "Market",
+   "category": "Music",
    "city": "San Francisco",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "day": "today",
-   "dayLabel": "周五",
-   "endTime": "10:00 PM",
-   "note": "Holiday Night Market edition.",
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Holiday big band concert.",
    "price": null,
-   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-18-2026",
-   "startTime": "5:00 PM",
-   "title": "Fort Mason Night Market",
-   "venue": "Fort Mason Center"
-  },
-  {
-   "bucket": "today",
-   "category": "Holiday Lights",
-   "city": "San Francisco",
-   "date": "2026-12-18",
-   "day": "today",
-   "dayLabel": "周五",
-   "endTime": "8:30 PM",
-   "note": "Evening illuminated garden walk.",
-   "price": null,
-   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-18-2026",
-   "startTime": "5:00 PM",
-   "title": "Lightscape at San Francisco Botanical Garden",
-   "venue": "San Francisco Botanical Garden"
+   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
+   "startTime": "7:30 PM",
+   "title": "Christmas with the Count Basie Orchestra",
+   "venue": "Miner Auditorium, SFJAZZ Center"
   }
  ],
  "events": [
@@ -192,92 +177,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 57,
-   "feelsLike": 55,
-   "high": 59,
-   "low": 44,
-   "description": "Overcast",
+   "temp": 50,
+   "feelsLike": 50,
+   "high": 62,
+   "low": 48,
+   "description": "Partly Sunny",
    "precipChance": 0,
-   "humidity": 74,
-   "wind": "4 mph",
+   "humidity": 77,
+   "wind": "6 mph",
    "uvIndex": 3,
-   "airQualityIndex": 57,
+   "airQualityIndex": 61,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-18",
-   "high": 59,
-   "low": 44,
+   "date": "2026-12-19",
+   "high": 62,
+   "low": 48,
    "precipChance": 0,
-   "summary": "Overcast. Highs around 59 and lows around 44."
+   "summary": "Partly Sunny. Highs around 62 and lows around 48."
   },
   "daily": [
    {
-    "date": "2026-12-18",
-    "high": 59,
-    "low": 44,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-19",
-    "high": 61,
-    "low": 47,
+    "high": 62,
+    "low": 48,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
-    "high": 60,
-    "low": 51,
-    "precipChance": 90
+    "high": 61,
+    "low": 45,
+    "precipChance": 98
    },
    {
     "date": "2026-12-21",
-    "high": 54,
-    "low": 48,
-    "precipChance": 68
+    "high": 53,
+    "low": 42,
+    "precipChance": 52
    },
    {
     "date": "2026-12-22",
-    "high": 56,
-    "low": 47,
+    "high": 54,
+    "low": 42,
     "precipChance": 1
    },
    {
     "date": "2026-12-23",
-    "high": 52,
-    "low": 45,
-    "precipChance": 5
+    "high": 53,
+    "low": 41,
+    "precipChance": 1
    },
    {
     "date": "2026-12-24",
-    "high": 53,
-    "low": 45,
-    "precipChance": 43
+    "high": 54,
+    "low": 46,
+    "precipChance": 37
+   },
+   {
+    "date": "2026-12-25",
+    "high": 57,
+    "low": null,
+    "precipChance": 61
    }
   ],
   "weekend": [
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 61,
-    "low": 47,
+    "high": 62,
+    "low": 48,
     "precipChance": 0,
-    "summary": "Overcast. Highs around 61 and lows around 47.",
-    "wind": "7 mph",
+    "summary": "Partly Sunny. Highs around 62 and lows around 48.",
+    "wind": "5 mph",
     "hourly": []
    },
    {
     "date": "2026-12-20",
     "day": "sun",
-    "high": 60,
-    "low": 51,
-    "precipChance": 90,
-    "summary": "Light rain. Highs around 60 and lows around 51.",
-    "wind": "30 mph",
+    "high": 61,
+    "low": 45,
+    "precipChance": 98,
+    "summary": "Cloudy then Light Rain. Highs around 61 and lows around 45.",
+    "wind": "2 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-18T23:52:34.456337Z",
+  "fetchedAt": "2026-12-19T13:55:37.788960Z",
   "location": "San Francisco, CA"
  }
 }
