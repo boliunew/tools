@@ -116,6 +116,14 @@ def main():
             out.append({"k": "怪诞小镇", "t": v["t"], "s": short(v["lead"] + v["body"][0]), "u": "people.html#gf/v-%d" % i, "x": flat(v["t"], *v["body"])})
         for e in gf["episodes"]:
             out.append({"k": "怪诞小镇", "t": "%s %s" % (e["code"], e["zh"]), "s": short(e["title"] + " · " + e["note"]), "u": "people.html#gf/e-" + e["code"], "x": flat(e["title"], e["zh"], e["note"], *[c["dec"] for c in e["ci"]])})
+    zhen = load("people/zhen.json")
+    if zhen:
+        for q in zhen["quotes"]:
+            out.append({"k": "甄嬛传", "t": q["zh"][:40], "s": short("%s · %s" % (q["who"], q["ctx"])), "u": "people.html#zhen/q-%d" % q["n"], "x": flat(q["zh"], q["who"], q["ctx"], q.get("deep", ""))})
+        for pp in zhen["people"]:
+            out.append({"k": "甄嬛传", "t": pp["zh"], "s": short(pp["tag"] + " · " + pp["bio"]), "u": "people.html#zhen/p-" + pp["id"], "x": flat(pp["zh"], pp["actor"], pp["bio"], pp["why"])})
+        for i, v in enumerate(zhen["essays"]):
+            out.append({"k": "甄嬛传", "t": v["t"], "s": short(v["lead"] + v["body"][0]), "u": "people.html#zhen/v-%d" % i, "x": flat(v["t"], *v["body"])})
     poi = load("people/poi.json")
     if poi:
         for q in poi["quotes"]:
