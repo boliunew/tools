@@ -1,6 +1,6 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-18T17:55:27.638859Z",
+ "eventsUpdatedAt": "2026-12-18T23:53:03.991536Z",
  "ranges": {
   "today": "2026-12-18",
   "sat": "2026-12-19",
@@ -192,16 +192,16 @@
  ],
  "weather": {
   "current": {
-   "temp": 64,
-   "feelsLike": 57,
+   "temp": 76,
+   "feelsLike": 72,
    "high": 80,
    "low": 50,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 25,
+   "humidity": 30,
    "wind": "6 mph",
    "uvIndex": 4,
-   "airQualityIndex": 67,
+   "airQualityIndex": 65,
    "airQualityDescription": "Moderate"
   },
   "today": {
@@ -220,37 +220,37 @@
    },
    {
     "date": "2026-12-19",
-    "high": 83,
+    "high": 81,
     "low": 55,
     "precipChance": 0
    },
    {
     "date": "2026-12-20",
     "high": 71,
-    "low": 56,
+    "low": 53,
     "precipChance": 71
    },
    {
     "date": "2026-12-21",
-    "high": 64,
+    "high": 63,
     "low": 51,
     "precipChance": 71
    },
    {
     "date": "2026-12-22",
-    "high": 56,
+    "high": 57,
     "low": 48,
     "precipChance": 0
    },
    {
     "date": "2026-12-23",
-    "high": 55,
-    "low": 46,
+    "high": 57,
+    "low": 47,
     "precipChance": 0
    },
    {
     "date": "2026-12-24",
-    "high": 57,
+    "high": 59,
     "low": 48,
     "precipChance": 0
    }
@@ -259,10 +259,10 @@
    {
     "date": "2026-12-19",
     "day": "sat",
-    "high": 83,
+    "high": 81,
     "low": 55,
     "precipChance": 0,
-    "summary": "Overcast. Highs around 83 and lows around 55.",
+    "summary": "Overcast. Highs around 81 and lows around 55.",
     "wind": "7 mph",
     "hourly": []
    },
@@ -270,14 +270,14 @@
     "date": "2026-12-20",
     "day": "sun",
     "high": 71,
-    "low": 56,
+    "low": 53,
     "precipChance": 71,
-    "summary": "Light drizzle. Highs around 71 and lows around 56.",
-    "wind": "10 mph",
+    "summary": "Light drizzle. Highs around 71 and lows around 53.",
+    "wind": "11 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-18T17:53:02.535843Z",
+  "fetchedAt": "2026-12-18T23:52:38.793601Z",
   "location": "Los Angeles, CA"
  }
 }
