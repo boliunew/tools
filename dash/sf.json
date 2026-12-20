@@ -1,155 +1,18 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-19T22:25:31.203015Z",
+ "eventsUpdatedAt": "2026-12-20T11:54:07.241195Z",
  "ranges": {
-  "today": "2026-12-19",
-  "sat": "2026-12-19",
-  "sun": "2026-12-20"
+  "today": "2026-12-20",
+  "sat": "2026-12-26",
+  "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Film Concert",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "today",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Elf screened with live orchestra.",
-   "price": null,
-   "sourceUrl": "https://sfnews.us/things-to-do-san-francisco-weekend-december-19-20-2026/",
-   "startTime": "2:00 PM",
-   "title": "Elf, film with live orchestra",
-   "venue": "Davies Symphony Hall"
-  },
-  {
-   "bucket": "today",
-   "category": "Dance",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "today",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Also a 7:00 PM performance.",
-   "price": null,
-   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
-   "startTime": "3:00 PM",
-   "title": "Dance-Along Nutcracker",
-   "venue": "Yerba Buena Center for the Arts Forum"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "today",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Holiday choral concert.",
-   "price": null,
-   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
-   "startTime": "3:00 PM",
-   "title": "A Cathedral Christmas",
-   "venue": "Grace Cathedral"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "today",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Holiday big band concert.",
-   "price": null,
-   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
-   "startTime": "7:30 PM",
-   "title": "Christmas with the Count Basie Orchestra",
-   "venue": "Miner Auditorium, SFJAZZ Center"
-  }
- ],
- "events": [
-  {
-   "bucket": "weekend",
-   "category": "Film Concert",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "sat",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Elf screened with live orchestra.",
-   "price": null,
-   "sourceUrl": "https://sfnews.us/things-to-do-san-francisco-weekend-december-19-20-2026/",
-   "startTime": "2:00 PM",
-   "title": "Elf, film with live orchestra",
-   "venue": "Davies Symphony Hall"
-  },
-  {
-   "bucket": "weekend",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "sat",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Holiday big band concert.",
-   "price": null,
-   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
-   "startTime": "7:30 PM",
-   "title": "Christmas with the Count Basie Orchestra",
-   "venue": "Miner Auditorium, SFJAZZ Center"
-  },
-  {
-   "bucket": "weekend",
-   "category": "Dance",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "sat",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Also a 7:00 PM performance.",
-   "price": null,
-   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
-   "startTime": "3:00 PM",
-   "title": "Dance-Along Nutcracker",
-   "venue": "Yerba Buena Center for the Arts Forum"
-  },
-  {
-   "bucket": "weekend",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-19",
-   "day": "sat",
-   "dayLabel": "周六",
-   "endTime": null,
-   "note": "Holiday choral concert.",
-   "price": null,
-   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+County%2CSouth+Bay&types=Holiday+%26+Seasonal",
-   "startTime": "3:00 PM",
-   "title": "A Cathedral Christmas",
-   "venue": "Grace Cathedral"
-  },
-  {
-   "bucket": "weekend",
-   "category": "Music",
-   "city": "San Francisco",
-   "date": "2026-12-20",
-   "day": "sun",
-   "dayLabel": "周日",
-   "endTime": "4:30 PM",
-   "note": "Holiday choral concert.",
-   "price": null,
-   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-20-2026",
-   "startTime": "3:00 PM",
-   "title": "A Cathedral Christmas",
-   "venue": "Grace Cathedral"
-  },
-  {
-   "bucket": "weekend",
    "category": "Ballet",
    "city": "San Francisco",
    "date": "2026-12-20",
-   "day": "sun",
+   "day": "today",
    "dayLabel": "周日",
    "endTime": null,
    "note": "Also a 7:00 PM performance.",
@@ -160,11 +23,26 @@
    "venue": "War Memorial Opera House"
   },
   {
-   "bucket": "weekend",
+   "bucket": "today",
+   "category": "Music",
+   "city": "San Francisco",
+   "date": "2026-12-20",
+   "day": "today",
+   "dayLabel": "周日",
+   "endTime": "4:30 PM",
+   "note": "Holiday choral concert.",
+   "price": null,
+   "sourceUrl": "https://www.sfstation.com/calendar/bay-area/12-20-2026",
+   "startTime": "3:00 PM",
+   "title": "A Cathedral Christmas",
+   "venue": "Grace Cathedral"
+  },
+  {
+   "bucket": "today",
    "category": "Holiday Lights",
    "city": "San Francisco",
    "date": "2026-12-20",
-   "day": "sun",
+   "day": "today",
    "dayLabel": "周日",
    "endTime": "8:30 PM",
    "note": "Evening illuminated garden walk.",
@@ -175,94 +53,201 @@
    "venue": "San Francisco Botanical Garden"
   }
  ],
+ "events": [
+  {
+   "bucket": "weekend",
+   "category": "Holiday",
+   "city": "San Francisco",
+   "date": "2026-12-26",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": "3:00 PM",
+   "note": "Kwanzaa celebration at Thrive City.",
+   "price": null,
+   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CPeninsula%2CSanta+Cruz&week=next",
+   "startTime": "12:00 PM",
+   "title": "Winter Wonderland Kwanzaa Celebration at Thrive City",
+   "venue": "Thrive City"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Theatre",
+   "city": "San Francisco",
+   "date": "2026-12-26",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Broadway touring musical; also 7:30 PM.",
+   "price": null,
+   "sourceUrl": "https://www.sfstation.com/the-outsiders-e15772196",
+   "startTime": "1:00 PM",
+   "title": "The Outsiders",
+   "venue": "Orpheum Theatre"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Ballet",
+   "city": "San Francisco",
+   "date": "2026-12-26",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": null,
+   "note": "Also a 7:00 PM performance.",
+   "price": null,
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-francisco?ac_link=blog&page=18",
+   "startTime": "2:00 PM",
+   "title": "San Francisco Ballet: The Nutcracker",
+   "venue": "War Memorial Opera House"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Holiday Lights",
+   "city": "San Francisco",
+   "date": "2026-12-26",
+   "day": "sat",
+   "dayLabel": "周六",
+   "endTime": "8:30 PM",
+   "note": "Nightly illuminated garden walk, timed entry.",
+   "price": null,
+   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco%2CNorth+Bay&types=Arts+%26+Culture%2CHoliday+%26+Seasonal%2CKids+%26+Family%2CMarket+%2F+Bazaar%2CFarmers+Market&week=next",
+   "startTime": "5:00 PM",
+   "title": "Lightscape",
+   "venue": "San Francisco Botanical Garden"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Ballet",
+   "city": "San Francisco",
+   "date": "2026-12-27",
+   "day": "sun",
+   "dayLabel": "周日",
+   "endTime": null,
+   "note": "Holiday ballet performance.",
+   "price": null,
+   "sourceUrl": "https://eventguide.com/sanfrancisco/days/2026/12/27.htm",
+   "startTime": "11:00 AM",
+   "title": "San Francisco Ballet: The Nutcracker",
+   "venue": "War Memorial Opera House"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Sports",
+   "city": "San Francisco",
+   "date": "2026-12-27",
+   "day": "sun",
+   "dayLabel": "周日",
+   "endTime": null,
+   "note": "NBA game at Chase Center.",
+   "price": null,
+   "sourceUrl": "https://eventguide.com/sanfrancisco/days/2026/12/27.htm",
+   "startTime": "5:30 PM",
+   "title": "Golden State Warriors vs. Minnesota Timberwolves",
+   "venue": "Chase Center"
+  },
+  {
+   "bucket": "weekend",
+   "category": "Theatre",
+   "city": "San Francisco",
+   "date": "2026-12-27",
+   "day": "sun",
+   "dayLabel": "周日",
+   "endTime": null,
+   "note": "Holiday show; doors 5:30 PM.",
+   "price": null,
+   "sourceUrl": "https://gobayarea.com/this-weekend?area=San+Francisco&labels=Transit+friendly&week=next",
+   "startTime": "7:00 PM",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "venue": "Golden Gate Theatre"
+  }
+ ],
  "weather": {
   "current": {
-   "temp": 59,
-   "feelsLike": 59,
-   "high": 62,
-   "low": 48,
-   "description": "Mostly Sunny",
-   "precipChance": 0,
-   "humidity": 59,
-   "wind": "7 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 73,
-   "airQualityDescription": "Moderate"
+   "temp": 51,
+   "feelsLike": 51,
+   "high": 61,
+   "low": 45,
+   "description": "Fog",
+   "precipChance": 99,
+   "humidity": 84,
+   "wind": "",
+   "uvIndex": 1,
+   "airQualityIndex": 121,
+   "airQualityDescription": "Unhealthy for sensitive groups"
   },
   "today": {
-   "date": "2026-12-19",
-   "high": 62,
-   "low": 48,
-   "precipChance": 0,
-   "summary": "Mostly Sunny. Highs around 62 and lows around 48."
+   "date": "2026-12-20",
+   "high": 61,
+   "low": 45,
+   "precipChance": 99,
+   "summary": "Cloudy then Rain. Highs around 61 and lows around 45."
   },
   "daily": [
    {
-    "date": "2026-12-19",
-    "high": 62,
-    "low": 48,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-20",
     "high": 61,
-    "low": 46,
-    "precipChance": 92
+    "low": 45,
+    "precipChance": 99
    },
    {
     "date": "2026-12-21",
     "high": 54,
     "low": 42,
-    "precipChance": 69
+    "precipChance": 62
    },
    {
     "date": "2026-12-22",
     "high": 54,
-    "low": 43,
+    "low": 40,
     "precipChance": 0
    },
    {
     "date": "2026-12-23",
-    "high": 54,
-    "low": 44,
+    "high": 53,
+    "low": 43,
     "precipChance": 1
    },
    {
     "date": "2026-12-24",
-    "high": 56,
-    "low": 48,
-    "precipChance": 62
+    "high": 57,
+    "low": 49,
+    "precipChance": 81
    },
    {
     "date": "2026-12-25",
     "high": 59,
-    "low": 49,
-    "precipChance": 63
+    "low": 48,
+    "precipChance": 59
+   },
+   {
+    "date": "2026-12-26",
+    "high": 61,
+    "low": 47,
+    "precipChance": 72
    }
   ],
   "weekend": [
    {
-    "date": "2026-12-19",
+    "date": "2026-12-26",
     "day": "sat",
-    "high": 62,
-    "low": 48,
-    "precipChance": 0,
-    "summary": "Mostly Sunny. Highs around 62 and lows around 48.",
-    "wind": "5 mph",
+    "high": 61,
+    "low": 47,
+    "precipChance": 72,
+    "summary": "Light Rain Likely. Highs around 61 and lows around 47.",
+    "wind": "12 mph",
     "hourly": []
    },
    {
-    "date": "2026-12-20",
+    "date": "2026-12-27",
     "day": "sun",
-    "high": 61,
+    "high": 59,
     "low": 46,
-    "precipChance": 92,
-    "summary": "Mostly Cloudy then Light Rain. Highs around 61 and lows around 46.",
-    "wind": "3 mph",
+    "precipChance": 20,
+    "summary": "Partly Cloudy. Highs around 59 and lows around 46.",
+    "wind": "8 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-19T22:24:47.916609Z",
+  "fetchedAt": "2026-12-20T11:53:03.279499Z",
   "location": "San Francisco, CA"
  }
 }
