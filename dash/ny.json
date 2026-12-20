@@ -1,6 +1,6 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-20T11:54:07.243366Z",
+ "eventsUpdatedAt": "2026-12-20T17:55:21.601654Z",
  "ranges": {
   "today": "2026-12-20",
   "sat": "2026-12-26",
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 30,
-   "feelsLike": 30,
-   "high": 46,
-   "low": 43,
-   "description": "Clear",
-   "precipChance": 0,
-   "humidity": 58,
-   "wind": "0 mph",
+   "temp": 41,
+   "feelsLike": 31,
+   "high": 43,
+   "low": 29,
+   "description": "Mainly clear",
+   "precipChance": 7,
+   "humidity": 49,
+   "wind": "11 mph",
    "uvIndex": 2,
-   "airQualityIndex": 19,
-   "airQualityDescription": "Good"
+   "airQualityIndex": 56,
+   "airQualityDescription": "Moderate"
   },
   "today": {
    "date": "2026-12-20",
-   "high": 46,
-   "low": 43,
-   "precipChance": 0,
-   "summary": "Sunny. Highs around 46 and lows around 43."
+   "high": 43,
+   "low": 29,
+   "precipChance": 7,
+   "summary": "Overcast. Highs around 43 and lows around 29."
   },
   "daily": [
    {
     "date": "2026-12-20",
-    "high": 46,
-    "low": 43,
-    "precipChance": 0
+    "high": 43,
+    "low": 29,
+    "precipChance": 7
    },
    {
     "date": "2026-12-21",
-    "high": 50,
-    "low": 40,
-    "precipChance": 9
+    "high": 49,
+    "low": 33,
+    "precipChance": 7
    },
    {
     "date": "2026-12-22",
-    "high": 49,
-    "low": 46,
+    "high": 44,
+    "low": 31,
     "precipChance": 0
    },
    {
     "date": "2026-12-23",
-    "high": 61,
-    "low": 59,
-    "precipChance": 58
+    "high": 55,
+    "low": 43,
+    "precipChance": 91
    },
    {
     "date": "2026-12-24",
-    "high": 66,
-    "low": 41,
-    "precipChance": 99
+    "high": 58,
+    "low": 51,
+    "precipChance": 98
    },
    {
     "date": "2026-12-25",
-    "high": 46,
-    "low": 39,
-    "precipChance": 24
+    "high": 51,
+    "low": 37,
+    "precipChance": 55
    },
    {
     "date": "2026-12-26",
-    "high": 49,
-    "low": 42,
-    "precipChance": 1
+    "high": 50,
+    "low": 40,
+    "precipChance": 2
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 49,
-    "low": 42,
-    "precipChance": 1,
-    "summary": "Sunny. Highs around 49 and lows around 42.",
-    "wind": "12 mph",
+    "high": 50,
+    "low": 40,
+    "precipChance": 2,
+    "summary": "Overcast. Highs around 50 and lows around 40.",
+    "wind": "17 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 50,
+    "high": 52,
     "low": 39,
-    "precipChance": 10,
-    "summary": "Mostly Cloudy. Highs around 50 and lows around 39.",
-    "wind": "7 mph",
+    "precipChance": 17,
+    "summary": "Light rain. Highs around 52 and lows around 39.",
+    "wind": "24 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-20T11:53:12.315672Z",
+  "fetchedAt": "2026-12-20T17:53:14.895168Z",
   "location": "New York, NY"
  }
 }
