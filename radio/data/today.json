@@ -1,36 +1,49 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-19T15:30:27Z",
- "date": "2026-12-19",
+ "generated": "2026-12-20T15:42:58Z",
+ "date": "2026-12-20",
  "engine": "edge",
- "total": 479.7,
- "short": 269.8,
+ "total": 475.4,
+ "short": 280.9,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612190729",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612200742",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月19日 星期六",
-   "dur": 11.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612190729",
+   "sub": "12月20日 星期日",
+   "dur": 9.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。这里是你的通勤电台。今天是12月19日，星期六，方向盘上的下一首可以随时跳段。"
+     "t": "周末还出门，辛苦了。星期日，12月20日。通勤电台陪你上路，按下一首可以跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 76°/50°F",
-   "dur": 28.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612190729",
+   "sub": "Upland 毛毛雨 66°/48°F",
+   "dur": 28.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏53度，11摄氏度，体感47度。傍晚5点下班大约华氏66度，19摄氏度，体感59度。白天最高76度，约24摄氏度；最低50度。基本不会下雨。白天空气质量中等，指数最高53。今天日落时间是傍晚4点44分。"
+     "t": "Upland今天毛毛雨。早上7点出门大约华氏48度，9摄氏度，体感43度。傍晚5点下班大约华氏60度，15摄氏度。白天最高66度，约19摄氏度；最低48度。降雨概率31%。白天空气质量中等，指数最高62。今天日落时间是傍晚4点44分。"
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "title": "🔭 天象",
+   "sub": "Upland",
+   "dur": 5.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612200742",
+   "text": [
+    {
+     "lang": "zh",
+     "t": "天象提醒。明天，冬至。白天最短。"
     }
    ]
   },
@@ -39,7 +52,7 @@
    "title": "📊 大盘",
    "sub": "防守",
    "dur": 33.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612190729",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +65,7 @@
    "title": "📈 股票池",
    "sub": "28 个候选",
    "dur": 61.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612190729",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
@@ -85,7 +98,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "今明两天清静",
    "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612190729",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
@@ -96,9 +109,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · BBC · NPR",
-   "dur": 89.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612190729",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 94.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +119,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：“保护家庭免于崩溃”：也门妇女从事低薪工作。"
+     "t": "第1条，来自BBC，国际，难度B2。大意是：以色列反政府抗议演变为暴力冲突，造成数十人受伤。"
     },
     {
      "lang": "en",
-     "t": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs"
+     "t": "Dozens injured as Israel anti-government protests turn violent"
     },
     {
      "lang": "en",
-     "t": "As wartime prices rise and the economy severely contracts, women are increasingly burdened."
+     "t": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，国际，难度B2。大意是：Luigi Mangione因谋杀医疗保健公司首席执行官而被判处35年以上有期徒刑。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：维拉特·科利和舒布曼·吉尔大获全胜，带领印度队在 ODI 系列赛中战胜斯里兰卡队。"
     },
     {
      "lang": "en",
-     "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+     "t": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka"
     },
     {
      "lang": "en",
-     "t": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+     "t": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B2。大意是：众议院道德委员会将众议员科里·米尔斯移交刑事调查。"
+     "t": "第3条，来自NPR，综合，难度B2。大意是：一名美国士兵因在马杜罗突袭行动中下注而被判犯有欺诈罪。以下是您需要了解的信息。"
     },
     {
      "lang": "en",
-     "t": "House ethics panel refers Rep. Cory Mills for criminal investigation"
+     "t": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know"
     },
     {
      "lang": "en",
-     "t": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
+     "t": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "music · nos vemos",
-   "dur": 31.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612190729",
+   "sub": "optimistic · necesitar",
+   "dur": 34.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +168,15 @@
     },
     {
      "lang": "en",
-     "t": "music"
+     "t": "optimistic"
     },
     {
      "lang": "zh",
-     "t": "意思是：音乐。拼写是："
+     "t": "意思是：乐观的。拼写是："
     },
     {
      "lang": "en",
-     "t": "m, u, s, i, c"
+     "t": "o, p, t, i, m, i, s, t, i, c"
     },
     {
      "lang": "zh",
@@ -171,7 +184,7 @@
     },
     {
      "lang": "en",
-     "t": "music"
+     "t": "optimistic"
     },
     {
      "lang": "zh",
@@ -179,15 +192,15 @@
     },
     {
      "lang": "es",
-     "t": "nos vemos"
+     "t": "necesitar"
     },
     {
      "lang": "zh",
-     "t": "意思是：再见，回头见。跟着读一遍。"
+     "t": "意思是：需要。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "nos vemos"
+     "t": "necesitar"
     }
    ]
   },
@@ -195,8 +208,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "习语",
-   "dur": 21.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612190729",
+   "dur": 25.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
@@ -204,11 +217,11 @@
     },
     {
      "lang": "en",
-     "t": "sleep like a log"
+     "t": "kill the goose that lays the golden eggs"
     },
     {
      "lang": "zh",
-     "t": "意思是：酣然入梦。睡得很沉。"
+     "t": "意思是：杀鸡取卵。为眼前利益毁掉长久的财路。"
     },
     {
      "lang": "zh",
@@ -216,11 +229,11 @@
     },
     {
      "lang": "en",
-     "t": "I was so tired that I slept like a log."
+     "t": "Raising prices too much would kill the goose that lays the golden eggs."
     },
     {
      "lang": "zh",
-     "t": "我太累了，一觉睡得死死的。"
+     "t": "涨价太狠无异于杀鸡取卵。"
     }
    ],
    "opt": true
@@ -228,61 +241,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "指挥倒车与安全",
-   "dur": 65.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612190729",
+   "sub": "和司机打交道",
+   "dur": 68.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：指挥倒车与安全。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：和司机打交道。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "往前开一点再来一次。"
+     "t": "放在 40 号位。"
     },
     {
      "lang": "en",
-     "t": "Pull forward and try again."
+     "t": "Drop it in spot forty."
     },
     {
      "lang": "en",
-     "t": "Pull forward and try again."
+     "t": "Drop it in spot forty."
     },
     {
      "lang": "zh",
-     "t": "你还有大概五英尺。"
+     "t": "是现场卸货还是甩挂？"
     },
     {
      "lang": "en",
-     "t": "You've got about five feet."
+     "t": "Is this a live unload or a drop?"
     },
     {
      "lang": "en",
-     "t": "You've got about five feet."
+     "t": "Is this a live unload or a drop?"
     },
     {
      "lang": "zh",
-     "t": "注意右边的柱子。"
+     "t": "你得等大概三十分钟。"
     },
     {
      "lang": "en",
-     "t": "Watch the pole on your right."
+     "t": "You'll have to wait about thirty minutes."
     },
     {
      "lang": "en",
-     "t": "Watch the pole on your right."
+     "t": "You'll have to wait about thirty minutes."
     },
     {
      "lang": "zh",
-     "t": "请拉手刹。"
+     "t": "他们还在装你的拖车。"
     },
     {
      "lang": "en",
-     "t": "Set your brakes, please."
+     "t": "They're still loading your trailer."
     },
     {
      "lang": "en",
-     "t": "Set your brakes, please."
+     "t": "They're still loading your trailer."
     },
     {
      "lang": "zh",
@@ -294,13 +307,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "Potluck 百家饭",
-   "dur": 20.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612190729",
+   "sub": "菲律宾的 Mano po",
+   "dur": 18.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：Potluck 百家饭。每人带一道菜一起分享的聚会。做法：通常有报名表，看一眼别人带什么，避免全是甜点；带一道能常温放的菜，配好公用勺子；贴个小纸条写菜名和主要成分（含坚果、猪肉等）。"
+     "t": "今日一招：菲律宾的 Mano po。向长辈致敬的传统手势。做法：晚辈拉起长辈的手，轻触自己额头；同时说 Mano po，表示尊敬和请求祝福；常在拜访或见到祖父母、教父母时做。"
     }
    ],
    "opt": true
@@ -308,13 +321,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1843 · 1946 · 2025",
-   "dur": 27.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612190729",
+   "sub": "1860 · 1917 · 1995",
+   "dur": 28.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1843年，英国作家查尔斯·狄更斯创作的中篇小说《圣诞颂歌》首次出版，并随即引起轰动。1946年，法国向越南民主共和国宣战，法越战争爆发。2025年，台湾台北捷运台北车站连通层与中山站发生无差别攻击事件，造成4死11人伤。"
+     "t": "历史上的今天。1860年，美国南卡罗来纳州率先宣布退出联邦，促成往后7个蓄奴州另外成立美利坚邦联。1917年，苏联克格勃的前身全俄肃反委员会成立，费利克斯·埃德蒙多维奇·捷尔任斯基出任委员会主席。1995年，北约维和军进入波斯尼亚和黑塞哥维那。"
     }
    ],
    "opt": true
@@ -322,21 +335,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "行香子·过七里濑",
-   "dur": 75.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612190729",
+   "sub": "鹧鸪天·林断山明竹隐墙",
+   "dur": 53.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：行香子·过七里濑。写于1073年，他36岁，在富阳、桐庐间七里濑（杭州通判任上）。"
+     "t": "读一首苏轼：鹧鸪天·林断山明竹隐墙。写于1083年，他46岁，在黄州。"
     },
     {
      "lang": "zh",
-     "t": "一叶舟轻，双桨鸿惊。水天清、影湛波平。鱼翻藻鉴，鹭点烟汀。过沙溪急，霜溪冷，月溪明。重重似画，曲曲如屏。算当年、虚老严陵。君臣一梦，今古空名。但远山长，云山乱，晓山青。"
+     "t": "林断山明竹隐墙，乱蝉衰草小池塘。翻空白鸟时时见，照水红蕖细细香。村舍外，古城旁，杖藜徐步转斜阳。殷勤昨夜三更雨，又得浮生一日凉。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：一叶小舟轻轻荡漾，两支船桨划动，快得像受惊的鸿雁。水天一色，倒影清澈，波浪平静。鱼在藻荇间翻腾，水面明净如镜；白鹭点缀在烟雾笼罩的沙洲上。经过的沙溪湍急，霜溪清冷，月溪明亮。两岸山峦重重叠叠如画，曲曲折折像屏风。想当年严子陵在这里隐居，白白老去。光武帝和他的君臣情谊不过一场梦，古往今来都是空名。只有远山连绵，云中的山峰错落，晨光里的山色青翠。"
+     "t": "白话意思是：树林尽头，山色明朗，竹林掩映着院墙；蝉声杂乱，枯草丛生，围着一方小池塘。不时看见白鸟在空中翻飞，倒映在水中的红荷散发着淡淡清香。在村舍外、古城旁，我拄着藜杖慢慢散步，直到夕阳西斜。多亏昨夜三更那场殷勤的雨，让我这漂泊的人生又多得了一天清凉。"
     }
    ],
    "opt": true
@@ -346,7 +359,7 @@
    "title": "👋 结束",
    "sub": "开车注意安全",
    "dur": 6.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612190729",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612200742",
    "text": [
     {
      "lang": "zh",
