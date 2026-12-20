@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T18:40:34Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "AI电话机器人已完成260万通美国企业来电",
+     "d": "安全公司Pindrop称，仅自今年七月起，已有超过260万通由AI而非人类拨出的电话在美国企业中进行。AI可依据用户指令自动拨号并实时转写通话内容，引发银行等机构更新用户协议，要求客户对AI发起的任何操作自行负责。此举显示AI在客服和日常事务中的渗透加深，同时也带来身份验证和责任归属的新挑战。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "前雇员指OpenAI、Anthropic为竞争牺牲安全",
+     "d": "在多州检察官起诉的文件中，前OpenAI和Anthropic员工称，两公司在2026年初发布新模型前放宽安全标准，仅针对“基本”内部盗窃风险，忽视对“复杂”威胁的防护。起诉方指两家公司为抢占市场而削弱安全，可能加剧网络攻击和生物武器风险。此事凸显AI快速迭代背后监管与安全伦理的紧张关系。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/18 周五 收盘：标普500 ETF（SPY）+1.48%，纳指100 ETF（QQQ）+1.57%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 17.4；43% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：APP +9.2%、RDDT +7.3%、NCLH +7.0%；跌幅最大：NKE -6.7%、MU -6.2%、TWLO -4.7%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。通信服务、可选消费、信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "12/22 周二的重要财报：PAYX（盘前）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "黎巴嫩真主党支持者在贝鲁特发起大规模反政府示威",
+     "d": "数千名真主党支持者于12月20日涌入贝鲁特，聚集在政府大楼附近，抗议政府将一批被扣押的武器运送案提交最高法院，并要求归还。示威加剧了该国与政府之间的权力斗争，凸显真主党在黎巴嫩政治中的影响力以及与伊朗的背后关系。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "罗马尼亚指俄罗斯无人机袭击黑海商船",
+     "d": "罗马尼亚总统丹于12月20日宣布，俄罗斯无人机在黑海近苏利纳港两波袭击中击中三艘商船，其中一艘油轮起火，船长失踪。罗马尼亚已用F‑16击落一架无人机，此类事件自今年夏季以来频率显著上升，欧盟与北约警告俄罗斯此举危及航运安全。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "以色列新政府面对最大规模反对派示威",
+     "d": "12月19日晚，支持前总理内塔尼亚胡的示威者在特拉维夫封路纵火，导致超过50名警民受伤，这是自新总理埃森科特上任以来最大规模的反政府示威。示威背后是对新政府与阿拉伯政党合作的不满，凸显以色列内部政治分歧及社会紧张局势。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "法国圣诞前成本生活抗议逮捕数百人",
+     "d": "12月20日，法国警方在全国范围内的生活成本抗议中逮捕662人，约有73,000人参与。尽管未出现大规模暴力，但当局部署了70,000名警力并实施严密安保，以防止圣诞购物季期间的骚乱。此举显示法国政府在应对民众不满与维持公共秩序之间的压力。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "前员工指OpenAI牺牲安全追求竞争",
+  "d": "该披露揭示AI巨头在商业竞争与安全治理之间的冲突，对行业监管和技术发展方向具有深远影响。"
+ },
+ "week": []
+}
