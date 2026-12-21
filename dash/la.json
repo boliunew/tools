@@ -1,6 +1,6 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-20T23:54:22.022286Z",
+ "eventsUpdatedAt": "2026-12-21T05:53:49.717047Z",
  "ranges": {
   "today": "2026-12-20",
   "sat": "2026-12-26",
@@ -162,47 +162,47 @@
  ],
  "weather": {
   "current": {
-   "temp": 69,
-   "feelsLike": 67,
+   "temp": 61,
+   "feelsLike": 62,
    "high": 73,
    "low": 49,
-   "description": "Clear",
-   "precipChance": 23,
-   "humidity": 58,
-   "wind": "8 mph",
+   "description": "Overcast",
+   "precipChance": 19,
+   "humidity": 88,
+   "wind": "3 mph",
    "uvIndex": 4,
-   "airQualityIndex": 81,
+   "airQualityIndex": 82,
    "airQualityDescription": "Moderate"
   },
   "today": {
    "date": "2026-12-20",
    "high": 73,
    "low": 49,
-   "precipChance": 23,
-   "summary": "Rain. Highs around 73 and lows around 49."
+   "precipChance": 19,
+   "summary": "Drizzle. Highs around 73 and lows around 49."
   },
   "daily": [
    {
     "date": "2026-12-20",
     "high": 73,
     "low": 49,
-    "precipChance": 23
+    "precipChance": 19
    },
    {
     "date": "2026-12-21",
     "high": 60,
-    "low": 45,
+    "low": 46,
     "precipChance": 34
    },
    {
     "date": "2026-12-22",
     "high": 59,
-    "low": 45,
+    "low": 44,
     "precipChance": 0
    },
    {
     "date": "2026-12-23",
-    "high": 61,
+    "high": 62,
     "low": 50,
     "precipChance": 0
    },
@@ -214,40 +214,40 @@
    },
    {
     "date": "2026-12-25",
-    "high": 64,
+    "high": 63,
     "low": 53,
     "precipChance": 1
    },
    {
     "date": "2026-12-26",
-    "high": 68,
-    "low": 57,
-    "precipChance": 11
+    "high": 67,
+    "low": 56,
+    "precipChance": 9
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 68,
-    "low": 57,
-    "precipChance": 11,
-    "summary": "Overcast. Highs around 68 and lows around 57.",
-    "wind": "4 mph",
+    "high": 67,
+    "low": 56,
+    "precipChance": 9,
+    "summary": "Overcast. Highs around 67 and lows around 56.",
+    "wind": "5 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 69,
-    "low": 57,
-    "precipChance": 11,
-    "summary": "Overcast. Highs around 69 and lows around 57.",
-    "wind": "6 mph",
+    "high": 68,
+    "low": 56,
+    "precipChance": 9,
+    "summary": "Mainly sunny. Highs around 68 and lows around 56.",
+    "wind": "4 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-20T23:53:29.080750Z",
+  "fetchedAt": "2026-12-21T05:52:41.470718Z",
   "location": "Los Angeles, CA"
  }
 }

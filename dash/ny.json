@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-20T23:54:22.022802Z",
+ "eventsUpdatedAt": "2026-12-21T05:53:49.717594Z",
  "ranges": {
-  "today": "2026-12-20",
+  "today": "2026-12-21",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Family",
-   "city": "New York",
-   "date": "2026-12-20",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "90-minute holiday spectacular featuring the Rockettes.",
-   "price": "Tickets",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/20.htm",
-   "startTime": "10:00 AM",
    "title": "Radio City Christmas Spectacular",
-   "venue": "Radio City Music Hall"
+   "date": "2026-12-21",
+   "day": "today",
+   "dayLabel": "周一",
+   "startTime": "10:00 AM",
+   "endTime": null,
+   "venue": "Radio City Music Hall",
+   "city": "New York",
+   "category": "Family",
+   "price": "Tickets",
+   "note": "90-minute holiday spectacular featuring the Rockettes.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/21.htm"
   },
   {
    "bucket": "today",
-   "category": "Dance",
-   "city": "New York",
-   "date": "2026-12-20",
+   "title": "The Gazillion Bubble Show",
+   "date": "2026-12-21",
    "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周一",
+   "startTime": "11:00 AM",
    "endTime": null,
-   "note": "George Balanchine's The Nutcracker ballet matinee.",
+   "venue": "New World Stages - Stage 2, New York",
+   "city": "New York",
+   "category": "Family",
    "price": "Tickets",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/20.htm",
-   "startTime": "1:00 PM",
+   "note": "Bubble show performance listed for Monday morning.",
+   "sourceUrl": "https://www.agilis.dating/events/us/new-york-city?when=7d"
+  },
+  {
+   "bucket": "today",
+   "title": "Stacey Kent",
+   "date": "2026-12-21",
+   "day": "today",
+   "dayLabel": "周一",
+   "startTime": "5:30 PM",
+   "endTime": null,
+   "venue": "Birdland Jazz Club, New York",
+   "city": "New York",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Stacey Kent performing live in concert.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/21.htm"
+  },
+  {
+   "bucket": "today",
    "title": "George Balanchine's The Nutcracker",
-   "venue": "David H. Koch Theater, New York"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "New York",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周一",
+   "startTime": "7:00 PM",
    "endTime": null,
-   "note": "Vienna Boys Choir holiday program blending classical, folk and seasonal favorites.",
-   "price": "From $20",
-   "sourceUrl": "https://www.carnegiehall.org/Calendar/2026/12/20/Vienna-Boys-Choir-0200PM",
-   "startTime": "2:00 PM",
-   "title": "Vienna Boys Choir – Christmas in Vienna",
-   "venue": "Carnegie Hall, Stern Auditorium / Perelman Stage, New York"
+   "venue": "David H. Koch Theater, New York",
+   "city": "New York",
+   "category": "Dance",
+   "price": "Tickets",
+   "note": "George Balanchine's The Nutcracker ballet performance.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/21.htm"
   },
   {
    "bucket": "today",
+   "title": "Brooklyn Nets v. Portland Trail Blazers",
+   "date": "2026-12-21",
+   "day": "today",
+   "dayLabel": "周一",
+   "startTime": "7:30 PM",
+   "endTime": null,
+   "venue": "Barclays Center, Brooklyn, New York",
+   "city": "New York",
    "category": "Sports",
-   "city": "New York",
-   "date": "2026-12-20",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Brooklyn Nets host the Washington Wizards for Kids Day.",
    "price": "Tickets",
-   "sourceUrl": "http://ticketmaster.com/barclays-center-tickets-brooklyn/venue/1288?attractionId=805983",
-   "startTime": "3:00 PM",
-   "title": "Brooklyn Nets v. Washington Wizards (Kids Day)",
-   "venue": "Barclays Center, 620 Atlantic Ave, Brooklyn, New York"
-  },
-  {
-   "bucket": "today",
-   "category": "Music",
-   "city": "New York",
-   "date": "2026-12-20",
-   "day": "today",
-   "dayLabel": "周日",
-   "endTime": null,
-   "note": "Chris Botti live at Blue Note Jazz Club.",
-   "price": "Tickets",
-   "sourceUrl": "https://www.ticketmaster.com/discover/new-york-city?ac_link=tmholiday23_gg_fam&page=8&categoryId=KZFzniwnSyZfZ7v7nJ",
-   "startTime": "5:00 PM",
-   "title": "Chris Botti",
-   "venue": "Blue Note Jazz Club, New York"
+   "note": "Brooklyn Nets host the Portland Trail Blazers.",
+   "sourceUrl": "https://www.agilis.dating/events/us/new-york-city?when=7d"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 39,
-   "feelsLike": 31,
-   "high": 44,
-   "low": 29,
-   "description": "Clear",
+   "temp": 40,
+   "feelsLike": 32,
+   "high": 49,
+   "low": 35,
+   "description": "Overcast",
    "precipChance": 6,
-   "humidity": 57,
-   "wind": "8 mph",
+   "humidity": 62,
+   "wind": "9 mph",
    "uvIndex": 2,
-   "airQualityIndex": 58,
+   "airQualityIndex": 61,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-20",
-   "high": 44,
-   "low": 29,
+   "date": "2026-12-21",
+   "high": 49,
+   "low": 35,
    "precipChance": 6,
-   "summary": "Overcast. Highs around 44 and lows around 29."
+   "summary": "Overcast. Highs around 49 and lows around 35."
   },
   "daily": [
    {
-    "date": "2026-12-20",
-    "high": 44,
-    "low": 29,
-    "precipChance": 6
-   },
-   {
     "date": "2026-12-21",
     "high": 49,
-    "low": 33,
-    "precipChance": 8
+    "low": 35,
+    "precipChance": 6
    },
    {
     "date": "2026-12-22",
     "high": 44,
-    "low": 32,
-    "precipChance": 0
+    "low": 31,
+    "precipChance": 2
    },
    {
     "date": "2026-12-23",
     "high": 55,
     "low": 42,
-    "precipChance": 91
+    "precipChance": 79
    },
    {
     "date": "2026-12-24",
-    "high": 57,
-    "low": 52,
+    "high": 59,
+    "low": 53,
     "precipChance": 99
    },
    {
     "date": "2026-12-25",
-    "high": 52,
-    "low": 38,
-    "precipChance": 56
+    "high": 55,
+    "low": 37,
+    "precipChance": 69
    },
    {
     "date": "2026-12-26",
-    "high": 48,
-    "low": 38,
+    "high": 47,
+    "low": 36,
     "precipChance": 1
+   },
+   {
+    "date": "2026-12-27",
+    "high": 44,
+    "low": 38,
+    "precipChance": 13
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 48,
-    "low": 38,
+    "high": 47,
+    "low": 36,
     "precipChance": 1,
-    "summary": "Overcast. Highs around 48 and lows around 38.",
-    "wind": "15 mph",
+    "summary": "Overcast. Highs around 47 and lows around 36.",
+    "wind": "14 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 45,
-    "low": 40,
-    "precipChance": 21,
-    "summary": "Light drizzle. Highs around 45 and lows around 40.",
-    "wind": "15 mph",
+    "high": 44,
+    "low": 38,
+    "precipChance": 13,
+    "summary": "Snow. Highs around 44 and lows around 38.",
+    "wind": "23 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-20T23:53:31.255264Z",
+  "fetchedAt": "2026-12-21T05:52:43.450108Z",
   "location": "New York, NY"
  }
 }
