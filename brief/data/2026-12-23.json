@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T20:02:08Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "美国新芯片出口管制难以执行，东南亚成走私中心",
+     "d": "美国计划进一步限制向中国出售最强大的AI芯片，导致马来西亚和新加坡等东南亚国家被列入禁购名单。当地专家指出，芯片以整机装载形式运输，海关难以辨识，走私风险高。此举凸显美国在限制高端芯片向中国流通方面的执行难度，对全球AI供应链与地缘政治格局产生影响。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "美国商务部未落实针对东南亚的AI芯片出口规则",
+     "d": "2025年春季，商务部工业与安全局（BIS）准备推出监管规则，以监控向马来西亚、泰国和新加坡销售的先进AI芯片并阻止向中国转移，但该规则在特朗普政府任期内未被实施。此失误引发国会审查，显示美国在防止技术外流方面的制度性失灵，可能削弱其在AI竞争中的优势。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "AI生成歌曲逼真度提升",
+     "d": "人工智能创作的音乐与人类作品几乎难辨，揭示内容真实性检测难题，可能冲击音乐版权和平台监管。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/21 周一 收盘：标普500 ETF（SPY）+0.56%，纳指100 ETF（QQQ）+0.19%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 17.0；43% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：CSGP +8.8%、GM +7.4%、VST +6.5%；跌幅最大：HAS -6.5%、CHTR -4.9%、TGT -4.6%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。可选消费 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "1/6 周三的重要财报：STZ（时间未定）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "黎巴嫩真主党支持者封路抗议政府",
+     "d": "真主党支持者在贝鲁特大规模封路，要求政府解除对该组织的解除武装计划，加剧该国政治不稳定。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "俄在圣诞停火前夕袭击基辅，致至少两死",
+     "d": "俄罗斯于圣诞停火前一天用弹道导弹攻击乌克兰首都基辅，导致至少两人死亡、约20人受伤，并破坏电力、供暖等基础设施。此行动违背即将生效的停火协议，表明冲突仍在升级，对地区安全和人道状况产生负面影响。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "中国对两家日企非法出口镓罚款超7,700万美元",
+     "d": "中国商务部对两家日本关联企业因未获授权出口受控关键矿产镓处以共计518亿元人民币（约7,728万美元）罚款。此举反映在中日贸易紧张和关键资源争夺背景下，中国加强对战略矿产出口的监管，可能影响全球稀土和高科技材料供应链。",
+     "src": [
+      {
+       "n": "南华早报",
+       "u": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "美众议院通过芯片出口控制法案",
+     "d": "美国立法机构一致通过限制向中国出口 AI 关键芯片的法案，导致中美科技竞争进一步升温，可能影响全球供应链。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/us-house-approves-chip-export-controls"
+      },
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "美国对华芯片新规难以执行",
+  "d": "该议题直接关联美中技术竞争与全球半导体供应链，若执行受阻，可能重塑AI芯片市场格局，对投资者和政策制定者都有重要参考价值。"
+ },
+ "week": []
+}
