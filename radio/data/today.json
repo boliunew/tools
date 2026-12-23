@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-22T17:36:35Z",
- "date": "2026-12-22",
+ "generated": "2026-12-23T17:25:01Z",
+ "date": "2026-12-23",
  "engine": "edge",
- "total": 431.9,
- "short": 251.9,
+ "total": 469.5,
+ "short": 281.5,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612220935",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612230923",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月22日 星期二",
-   "dur": 9.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612220935",
+   "sub": "12月23日 星期三",
+   "dur": 11.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "今天是12月22日，星期二。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "一周过半了。今天是12月23日，星期三。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 58°/39°F",
-   "dur": 32.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612220935",
+   "sub": "Upland 晴 58°/38°F",
+   "dur": 32.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏39度，4摄氏度，体感33度。傍晚5点下班大约华氏51度，11摄氏度，体感44度。白天最高58度，约15摄氏度；最低39度。基本不会下雨。白天空气质量良好，指数最高33。今天日落时间是傍晚4点45分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天晴。早上7点出门大约华氏38度，3摄氏度，体感30度。傍晚5点下班大约华氏52度，11摄氏度，体感44度。白天最高58度，约15摄氏度；最低38度。基本不会下雨。白天空气质量良好，指数最高36。今天日落时间是傍晚4点46分。提醒一下：早晚比较冷，多穿一件。"
     }
    ]
   },
@@ -39,11 +39,11 @@
    "title": "🔭 天象",
    "sub": "Upland",
    "dur": 7.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612220935",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "天象提醒。明天，满月。17:28 最圆，整晚都亮。"
+     "t": "天象提醒。今天，满月。17:28 最圆，整晚都亮。"
     }
    ]
   },
@@ -51,12 +51,12 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "防守",
-   "dur": 33.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612220935",
+   "dur": 33.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月21日收盘。标普500 ETF 上涨0.6%，纳指100 ETF 上涨0.2%。恐慌指数VIX 17.0，正常水平。标普成分股里，42%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
+     "t": "先看大盘，数据截至美股12月21日收盘。标普500 ETF 上涨0.6%，纳指100 ETF 上涨0.2%。恐慌指数VIX 17.0，正常水平。标普成分股里，43%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
@@ -65,27 +65,27 @@
    "title": "📈 股票池",
    "sub": "23 个候选",
    "dur": 63.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612220935",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天23个候选，评分最高的是Clorox，代码 C L X。不想听细节可以按下一首。"
+     "t": "股票池今天23个候选，评分最高的是Cboe Global Markets，代码 C B O E。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了499只股票，其中回踩金坑12个，血筹码6个，RSI2 超跌反弹5个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中回踩金坑12个，血筹码6个，RSI2 超跌反弹5个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Clorox，代码 C L X，RSI2 超跌反弹信号，收盘价104.45美元，止损参考96.52。"
+     "t": "第1，Cboe Global Markets，代码 C B O E，回踩金坑信号，收盘价368.13美元，止损参考357.28。"
     },
     {
      "lang": "zh",
-     "t": "第2，Hasbro，代码 H A S，RSI2 超跌反弹信号，收盘价105.07美元，止损参考94.87。"
+     "t": "第2，Moderna，代码 M R N A，回踩金坑信号，收盘价245.66美元，止损参考222.34。"
     },
     {
      "lang": "zh",
-     "t": "第3，Cboe Global Markets，代码 C B O E，回踩金坑信号，收盘价368.13美元，止损参考357.28。"
+     "t": "第3，Hasbro，代码 H A S，RSI2 超跌反弹信号，收盘价105.07美元，止损参考94.87。"
     },
     {
      "lang": "zh",
@@ -98,7 +98,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "今明两天清静",
    "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612220935",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
@@ -109,9 +109,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "NPR · Al Jazeera · BBC",
-   "dur": 60.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612220935",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 87.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
@@ -119,48 +119,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自NPR，综合，难度B2。"
+     "t": "第1条，来自BBC，国际，难度B2。大意是：特朗普在与艾森科特会晤后表示，目前没有对伊朗采取进一步军事行动的计划。"
     },
     {
      "lang": "en",
-     "t": "2 SpaceX shares arrive in millions of Trump Accounts for children"
+     "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
     },
     {
      "lang": "en",
-     "t": "President Donald Trump made the announcement Monday in Mar-a-Lago."
+     "t": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自Al Jazeera，国际，难度B2。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：奥斯卡获奖好莱坞导演克林特·伊斯特伍德去世，享年96岁。"
     },
     {
      "lang": "en",
-     "t": "As the AfD enters power, some in eastern Germany organise to resist"
+     "t": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96"
     },
     {
      "lang": "en",
-     "t": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement."
+     "t": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自BBC，科学，难度B2。"
+     "t": "第3条，来自NPR，科技，难度B1。大意是：随着人工智能歌曲的质量不断提升，越来越难分辨什么是真实的，什么不是真实的。"
     },
     {
      "lang": "en",
-     "t": "Seven of the biggest scientific discoveries this year - and an exclusive reveal"
+     "t": "As AI songs get better, it's harder to tell what's real and what's not"
     },
     {
      "lang": "en",
-     "t": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
+     "t": "Can you tell the difference between a song made by humans and one made by AI?"
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "laundry · el diente",
-   "dur": 32.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612220935",
+   "sub": "breakfast · la tortilla",
+   "dur": 33.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
@@ -168,15 +168,15 @@
     },
     {
      "lang": "en",
-     "t": "laundry"
+     "t": "breakfast"
     },
     {
      "lang": "zh",
-     "t": "意思是：要洗的衣物，洗衣。拼写是："
+     "t": "意思是：早餐。拼写是："
     },
     {
      "lang": "en",
-     "t": "l, a, u, n, d, r, y"
+     "t": "b, r, e, a, k, f, a, s, t"
     },
     {
      "lang": "zh",
@@ -184,7 +184,7 @@
     },
     {
      "lang": "en",
-     "t": "laundry"
+     "t": "breakfast"
     },
     {
      "lang": "zh",
@@ -192,15 +192,15 @@
     },
     {
      "lang": "es",
-     "t": "el diente"
+     "t": "la tortilla"
     },
     {
      "lang": "zh",
-     "t": "意思是：牙齿。跟着读一遍。"
+     "t": "意思是：玉米饼。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el diente"
+     "t": "la tortilla"
     }
    ]
   },
@@ -208,8 +208,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "习语",
-   "dur": 27.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612220935",
+   "dur": 25.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
@@ -217,11 +217,11 @@
     },
     {
      "lang": "en",
-     "t": "Don't put all your eggs in one basket"
+     "t": "Great minds think alike"
     },
     {
      "lang": "zh",
-     "t": "意思是：别孤注一掷。别把希望押在一件事上，要分散风险。"
+     "t": "意思是：英雄所见略同。想到一块儿去了（开玩笑地夸两个人）。"
     },
     {
      "lang": "zh",
@@ -229,11 +229,11 @@
     },
     {
      "lang": "en",
-     "t": "Apply to more than one school. Don't put all your eggs in one basket."
+     "t": "You want pizza too? Great minds think alike!"
     },
     {
      "lang": "zh",
-     "t": "多申请几所学校，别孤注一掷。"
+     "t": "你也想吃披萨？英雄所见略同！"
     }
    ],
    "opt": true
@@ -241,61 +241,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "和主管沟通",
-   "dur": 66.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612220935",
+   "sub": "工作邮件和短信",
+   "dur": 73.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：和主管沟通。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：工作邮件和短信。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "需要的话我可以晚走。"
+     "t": "封条号和单据一致。"
     },
     {
      "lang": "en",
-     "t": "I can stay late if you need me."
+     "t": "The seal number matches the paperwork."
     },
     {
      "lang": "en",
-     "t": "I can stay late if you need me."
+     "t": "The seal number matches the paperwork."
     },
     {
      "lang": "zh",
-     "t": "我能和 Carlos 换班吗？"
+     "t": "我发现左门有损坏。"
     },
     {
      "lang": "en",
-     "t": "Can I switch shifts with Carlos?"
+     "t": "I found damage on the left door."
     },
     {
      "lang": "en",
-     "t": "Can I switch shifts with Carlos?"
+     "t": "I found damage on the left door."
     },
     {
      "lang": "zh",
-     "t": "我下周怎么排班？"
+     "t": "这个柜子仍被扣着。"
     },
     {
      "lang": "en",
-     "t": "What's my schedule next week?"
+     "t": "This container is still on hold."
     },
     {
      "lang": "en",
-     "t": "What's my schedule next week?"
+     "t": "This container is still on hold."
     },
     {
      "lang": "zh",
-     "t": "我想报告一个问题。"
+     "t": "提醒一下明天提柜的事。"
     },
     {
      "lang": "en",
-     "t": "I want to report a problem."
+     "t": "Just a quick reminder about tomorrow's pickup."
     },
     {
      "lang": "en",
-     "t": "I want to report a problem."
+     "t": "Just a quick reminder about tomorrow's pickup."
     },
     {
      "lang": "zh",
@@ -307,13 +307,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "三星键盘的剪贴板历史",
-   "dur": 20.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612220935",
+   "sub": "无线反向充电：给耳机救急",
+   "dur": 21.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：三星键盘的剪贴板历史。复制过的东西都能找回来再贴。做法：在任何输入框调出三星键盘；点键盘上方工具栏的剪贴板图标（没看到就点 ⋯ 展开）；长按某条可以「固定」，常用的地址、邮箱一点就填。"
+     "t": "今日一招：无线反向充电：给耳机救急。手机背面当无线充电板用。做法：下拉快捷开关，点「无线电池共享」；手机屏幕朝下放，耳机盒或另一部手机放在背面中间；可以设一个电量下限，低于它就自动停。"
     }
    ],
    "opt": true
@@ -321,13 +321,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1891 · 1905 · 2007",
-   "dur": 35.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612220935",
+   "sub": "1938 · 2002 · 2009",
+   "dur": 35.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1891年，小行星323成为第一颗通过摄影发现的小行星。1905年，中国和日本签署《中日会议东三省事宜条约》。日本外务大臣小村寿太郎与清政府全权大臣庆亲王奕劻、外务部尚书瞿鸿禨、直隶总督袁世凯交涉“东三省善后事宜”签订条约。2007年，宋朝海上丝绸之路古沉船南海一号在广东省阳江市附近海域整体打捞出水。"
+     "t": "历史上的今天。1938年，南非东伦敦渔民捕获天然的矛尾鱼，后来确定是长期认定已经全面灭绝的腔棘鱼。2002年，意大利王国萨伏依王朝末代国王翁贝托二世的王储维托里奥·埃曼努埃莱·迪·萨伏伊以普通公民身份进入意大利共和国，成为自意大利王室被放逐后首次访问该国的成员。2009年，巴基斯坦最高法院命令政府承认海吉拉作为一个独特的性别。"
     }
    ],
    "opt": true
@@ -335,21 +335,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "题西林壁",
-   "dur": 29.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612220935",
+   "sub": "饮湖上初晴后雨（其二）",
+   "dur": 32.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：题西林壁。写于1084年，他47岁，在庐山。"
+     "t": "读一首苏轼：饮湖上初晴后雨（其二）。写于1073年，他36岁，在杭州。"
     },
     {
      "lang": "zh",
-     "t": "横看成岭侧成峰，远近高低各不同。不识庐山真面目，只缘身在此山中。"
+     "t": "水光潋滟晴方好，山色空蒙雨亦奇。欲把西湖比西子，淡妆浓抹总相宜。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：正面看是连绵的山岭，侧面看是陡峭的山峰，远近高低，各不一样。之所以看不清庐山的真面目，是因为自己就身在这座山里。"
+     "t": "白话意思是：晴天时湖水波光闪闪，正好看；下雨时山色迷迷蒙蒙，也很奇妙。要是把西湖比作美女西施，不管淡妆还是浓妆，都一样漂亮。"
     }
    ],
    "opt": true
@@ -358,12 +358,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612220935",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612230923",
    "text": [
     {
      "lang": "zh",
-     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
