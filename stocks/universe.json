@@ -239,12 +239,6 @@
 "sector": "Consumer Discretionary",
 "sp500": true
 },
-"ARE": {
-"added": "2017-03-20",
-"name": "Alexandria Real Estate Equities",
-"sector": "Real Estate",
-"sp500": true
-},
 "ARES": {
 "added": "2025-12-11",
 "name": "Ares Management",
@@ -1691,6 +1685,12 @@
 "sector": "Industrials",
 "sp500": true
 },
+"LNG": {
+"added": "2026-12-21",
+"name": "Cheniere Energy",
+"sector": "Energy",
+"sp500": true
+},
 "LNT": {
 "added": "2016-07-01",
 "name": "Alliant Energy",
@@ -1845,12 +1845,6 @@
 "added": "1957-03-04",
 "name": "Altria",
 "sector": "Consumer Staples",
-"sp500": true
-},
-"MOS": {
-"added": "2011-09-26",
-"name": "Mosaic Company (The)",
-"sector": "Materials",
 "sp500": true
 },
 "MPC": {
@@ -2348,6 +2342,12 @@
 "RMD": {
 "added": "2017-07-26",
 "name": "ResMed",
+"sector": "Health Care",
+"sp500": true
+},
+"ROIV": {
+"added": "2026-12-21",
+"name": "Roivant Sciences",
 "sector": "Health Care",
 "sp500": true
 },
