@@ -1,71 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-21T05:53:49.716468Z",
+ "eventsUpdatedAt": "2026-12-23T07:52:53.278376Z",
  "ranges": {
-  "today": "2026-12-20",
+  "today": "2026-12-22",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Dog Day at Christmas in the Park",
-   "date": "2026-12-20",
+   "title": "Christmas in the Park",
+   "date": "2026-12-22",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "10:00 AM",
-   "endTime": "12:00 PM",
-   "venue": "Plaza de San José",
+   "dayLabel": "周二",
+   "startTime": "12:00 PM",
+   "endTime": "11:00 PM",
+   "venue": "Plaza de San José, 194 S. Market Street, San Jose",
    "city": "San Jose",
-   "category": "Holiday",
+   "category": "Lights",
    "price": "Free",
-   "note": "Bring a leashed dog for photos with Santa.",
-   "sourceUrl": "https://christmasinthepark.com/events/downtown-park/"
+   "note": "Free downtown holiday displays; Dec 20-25 hours noon-11 PM.",
+   "sourceUrl": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/"
   },
   {
    "bucket": "today",
-   "title": "My Very First Nutcracker",
-   "date": "2026-12-20",
+   "title": "Winter Wonderland San Jose",
+   "date": "2026-12-22",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "11:00 AM",
+   "dayLabel": "周二",
+   "startTime": "12:00 PM",
    "endTime": null,
-   "venue": "California Theatre",
+   "venue": "Paseo de San Antonio and Circle of Palms, San Jose",
    "city": "San Jose",
-   "category": "Theatre & Dance",
-   "price": null,
-   "note": "55-minute one-act Nutcracker for young children, with live orchestra.",
-   "sourceUrl": "https://newballet.com/nutcracker"
+   "category": "Family",
+   "price": "Free",
+   "note": "Free downtown holiday fair beside Christmas in the Park, through Jan 3.",
+   "sourceUrl": "https://festiveoutings.com/christmas/san-jose/san-jose"
   },
   {
    "bucket": "today",
-   "title": "The San Jose Nutcracker",
-   "date": "2026-12-20",
+   "title": "San Jose Holiday Lights",
+   "date": "2026-12-22",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "2:00 PM",
+   "dayLabel": "周二",
+   "startTime": "5:00 PM",
    "endTime": null,
-   "venue": "California Theatre",
+   "venue": "Discovery Meadow, San Jose",
    "city": "San Jose",
-   "category": "Theatre & Dance",
-   "price": null,
-   "note": "New Ballet and Symphony San Jose holiday ballet set in old San Jose.",
-   "sourceUrl": "https://newballet.com/nutcracker"
+   "category": "Lights",
+   "price": "From $19",
+   "note": "Lantern light festival at Discovery Meadow through Jan 1.",
+   "sourceUrl": "https://festiveoutings.com/christmas/san-jose/san-jose"
   },
   {
    "bucket": "today",
-   "title": "Los Panaderos - Fandango at the Sonic Runway",
-   "date": "2026-12-20",
+   "title": "House of Asha at Christmas in the Park",
+   "date": "2026-12-22",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "6:00 PM",
-   "endTime": "8:00 PM",
-   "venue": "San José City Hall",
+   "dayLabel": "周二",
+   "startTime": "6:30 PM",
+   "endTime": "9:30 PM",
+   "venue": "The Tavern, Christmas in the Park, San Jose",
    "city": "San Jose",
    "category": "Music",
    "price": "Free",
-   "note": "Evening music, dance and community fandango under the Sonic Runway lights.",
-   "sourceUrl": "https://sf.funcheap.com/los-panaderos-fandango-sonic-runway/"
+   "note": "Tuesday evening set at The Tavern, 6:30-9:30 PM.",
+   "sourceUrl": "https://www.sanjoseholidaylights.com/newsroom/2026/12/holiday-lounge-live-music-gatherings"
+  },
+  {
+   "bucket": "today",
+   "title": "Dave Koz & Friends",
+   "date": "2026-12-22",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "San Jose Civic Center, San Jose",
+   "city": "San Jose",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Dave Koz & Friends listed for Tuesday evening.",
+   "sourceUrl": "https://madeinsanjose.com/news/whats-on-san-jose-2026-12-21"
   }
  ],
  "events": [
@@ -177,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 50,
-   "feelsLike": 48,
-   "high": 64,
-   "low": 40,
-   "description": "Partly cloudy",
-   "precipChance": 48,
-   "humidity": 91,
+   "temp": 38,
+   "feelsLike": 33,
+   "high": 52,
+   "low": 35,
+   "description": "Clear",
+   "precipChance": 0,
+   "humidity": 84,
    "wind": "2 mph",
-   "uvIndex": 2,
-   "airQualityIndex": 60,
-   "airQualityDescription": "Moderate"
+   "uvIndex": 3,
+   "airQualityIndex": 28,
+   "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-20",
-   "high": 64,
-   "low": 40,
-   "precipChance": 48,
-   "summary": "Drizzle. Highs around 64 and lows around 40."
+   "date": "2026-12-22",
+   "high": 52,
+   "low": 35,
+   "precipChance": 0,
+   "summary": "Clear skies. Highs around 52 and lows around 35."
   },
   "daily": [
-   {
-    "date": "2026-12-20",
-    "high": 64,
-    "low": 40,
-    "precipChance": 48
-   },
-   {
-    "date": "2026-12-21",
-    "high": 50,
-    "low": 38,
-    "precipChance": 64
-   },
    {
     "date": "2026-12-22",
     "high": 52,
     "low": 35,
-    "precipChance": 1
+    "precipChance": 0
    },
    {
     "date": "2026-12-23",
-    "high": 55,
-    "low": 41,
+    "high": 54,
+    "low": 35,
     "precipChance": 0
    },
    {
     "date": "2026-12-24",
-    "high": 56,
-    "low": 44,
-    "precipChance": 68
+    "high": 57,
+    "low": 38,
+    "precipChance": 95
    },
    {
     "date": "2026-12-25",
-    "high": 61,
+    "high": 58,
     "low": 47,
-    "precipChance": 68
+    "precipChance": 95
    },
    {
     "date": "2026-12-26",
-    "high": 59,
-    "low": 53,
-    "precipChance": 63
+    "high": 57,
+    "low": 47,
+    "precipChance": 94
+   },
+   {
+    "date": "2026-12-27",
+    "high": 58,
+    "low": 44,
+    "precipChance": 10
+   },
+   {
+    "date": "2026-12-28",
+    "high": 55,
+    "low": 47,
+    "precipChance": 67
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 59,
-    "low": 53,
-    "precipChance": 63,
-    "summary": "Rain. Highs around 59 and lows around 53.",
-    "wind": "14 mph",
+    "high": 57,
+    "low": 47,
+    "precipChance": 94,
+    "summary": "Heavy showers. Highs around 57 and lows around 47.",
+    "wind": "13 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 63,
-    "low": 52,
-    "precipChance": 42,
-    "summary": "Light drizzle. Highs around 63 and lows around 52.",
-    "wind": "5 mph",
+    "high": 58,
+    "low": 44,
+    "precipChance": 10,
+    "summary": "Overcast. Highs around 58 and lows around 44.",
+    "wind": "6 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-21T05:52:39.356315Z",
+  "fetchedAt": "2026-12-23T07:50:49.340561Z",
   "location": "San Jose, CA"
  }
 }

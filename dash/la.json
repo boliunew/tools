@@ -1,71 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-21T05:53:49.717047Z",
+ "eventsUpdatedAt": "2026-12-23T07:52:53.278935Z",
  "ranges": {
-  "today": "2026-12-20",
+  "today": "2026-12-22",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Smorgasburg Caribbean Xmas",
-   "date": "2026-12-20",
+   "title": "Los Angeles Ballet: The Nutcracker",
+   "date": "2026-12-22",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "10:00 AM",
-   "endTime": "4:00 PM",
-   "venue": "ROW DTLA",
-   "city": "Los Angeles",
-   "category": "Food Market",
-   "price": null,
-   "note": "Holiday Smorgasburg curated with Bridgetown Roti, gift vendors, DJs and photos with Santa.",
-   "sourceUrl": "https://lathisweekend.com/news/things-to-do-in-la-this-weekend-dec-18-20-2026"
-  },
-  {
-   "bucket": "today",
-   "title": "Leimert Park Community Brunch and Holiday Market",
-   "date": "2026-12-20",
-   "day": "today",
-   "dayLabel": "周日",
-   "startTime": "10:00 AM",
-   "endTime": "3:00 PM",
-   "venue": "4395 Leimert Blvd., Leimert Park",
-   "city": "Los Angeles",
-   "category": "Holiday Market",
-   "price": "Free with RSVP",
-   "note": "Curated local vendors from Black Women Vend plus a free community brunch at Leimert Park Plaza.",
-   "sourceUrl": "https://thesource.metro.net/go-metro-to-leimert-park-community-brunch-and-holiday-market-and-the-best-december-events-in-los-angeles-december-18-20/"
-  },
-  {
-   "bucket": "today",
-   "title": "67th Annual LA County Holiday Celebration",
-   "date": "2026-12-20",
-   "day": "today",
-   "dayLabel": "周日",
-   "startTime": "11:00 AM",
+   "dayLabel": "周二",
+   "startTime": "2:00 PM",
    "endTime": null,
-   "venue": "Dorothy Chandler Pavilion",
+   "venue": "Dolby Theatre, Hollywood, Los Angeles",
    "city": "Los Angeles",
-   "category": "Holiday Performance",
-   "price": "Free",
-   "note": "12 local music ensembles, choirs and dance companies; two shows at 11 AM and 3 PM, standby line on the day.",
-   "sourceUrl": "https://lathisweekend.com/news/things-to-do-in-la-this-weekend-dec-18-20-2026"
+   "category": "Dance",
+   "price": "Tickets",
+   "note": "Matinee; also 7:30 PM on Dec 22 at the Dolby Theatre.",
+   "sourceUrl": "https://festiveoutings.com/christmas/los-angeles/los-angeles"
   },
   {
    "bucket": "today",
-   "title": "Los Angeles Rams vs. Dallas Cowboys",
-   "date": "2026-12-20",
+   "title": "LA Conservancy Holiday Tour",
+   "date": "2026-12-22",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "1:25 PM",
+   "dayLabel": "周二",
+   "startTime": "5:30 PM",
    "endTime": null,
-   "venue": "SoFi Stadium",
+   "venue": "Downtown Los Angeles",
    "city": "Los Angeles",
-   "category": "Sports",
-   "price": null,
-   "note": "Rams host the Dallas Cowboys Sunday afternoon in Inglewood.",
-   "sourceUrl": "https://thesource.metro.net/go-metro-to-leimert-park-community-brunch-and-holiday-market-and-the-best-december-events-in-los-angeles-december-18-20/"
+   "category": "Tour",
+   "price": "Tickets",
+   "note": "Holiday tour on Tuesday Dec 22 at 5:30 PM.",
+   "sourceUrl": "https://festiveoutings.com/christmas/los-angeles/los-angeles"
+  },
+  {
+   "bucket": "today",
+   "title": "L.A. Zoo Lights",
+   "date": "2026-12-22",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "6:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "Los Angeles Zoo, 5333 Zoo Dr, Los Angeles",
+   "city": "Los Angeles",
+   "category": "Lights",
+   "price": "From $19",
+   "note": "Holiday light walk Dec 21-23, 6-10 PM; free parking.",
+   "sourceUrl": "https://danielleducketthomes.com/2026/12/21/22-things-to-do-with-kids-over-winter-break-in-los-angeles-the-valley-2026"
+  },
+  {
+   "bucket": "today",
+   "title": "Enchant Los Angeles",
+   "date": "2026-12-22",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "5:00 PM",
+   "endTime": null,
+   "venue": "Santa Anita Park, Arcadia",
+   "city": "Los Angeles",
+   "category": "Lights",
+   "price": "Tickets",
+   "note": "Christmas light maze at Santa Anita Park through Dec 27.",
+   "sourceUrl": "https://familyweekendguide.com/los-angeles/christmas/"
+  },
+  {
+   "bucket": "today",
+   "title": "Enchanted Forest of Light",
+   "date": "2026-12-22",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "5:30 PM",
+   "endTime": null,
+   "venue": "Descanso Gardens, La Cañada Flintridge",
+   "city": "Los Angeles",
+   "category": "Lights",
+   "price": "Tickets",
+   "note": "Evening light walk at Descanso Gardens through Dec 27.",
+   "sourceUrl": "https://familyweekendguide.com/los-angeles/this-month/"
   }
  ],
  "events": [
@@ -162,92 +177,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 61,
-   "feelsLike": 62,
-   "high": 73,
-   "low": 49,
-   "description": "Overcast",
-   "precipChance": 19,
-   "humidity": 88,
+   "temp": 47,
+   "feelsLike": 39,
+   "high": 61,
+   "low": 46,
+   "description": "Clear",
+   "precipChance": 2,
+   "humidity": 26,
    "wind": "3 mph",
    "uvIndex": 4,
-   "airQualityIndex": 82,
-   "airQualityDescription": "Moderate"
+   "airQualityIndex": 24,
+   "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-20",
-   "high": 73,
-   "low": 49,
-   "precipChance": 19,
-   "summary": "Drizzle. Highs around 73 and lows around 49."
+   "date": "2026-12-22",
+   "high": 61,
+   "low": 46,
+   "precipChance": 2,
+   "summary": "Clear skies. Highs around 61 and lows around 46."
   },
   "daily": [
    {
-    "date": "2026-12-20",
-    "high": 73,
-    "low": 49,
-    "precipChance": 19
-   },
-   {
-    "date": "2026-12-21",
-    "high": 60,
-    "low": 46,
-    "precipChance": 34
-   },
-   {
     "date": "2026-12-22",
-    "high": 59,
-    "low": 44,
-    "precipChance": 0
+    "high": 61,
+    "low": 46,
+    "precipChance": 2
    },
    {
     "date": "2026-12-23",
     "high": 62,
-    "low": 50,
+    "low": 40,
     "precipChance": 0
    },
    {
     "date": "2026-12-24",
-    "high": 62,
-    "low": 53,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-25",
-    "high": 63,
-    "low": 53,
+    "high": 66,
+    "low": 42,
     "precipChance": 1
    },
    {
+    "date": "2026-12-25",
+    "high": 62,
+    "low": 52,
+    "precipChance": 3
+   },
+   {
     "date": "2026-12-26",
-    "high": 67,
-    "low": 56,
-    "precipChance": 9
+    "high": 68,
+    "low": 54,
+    "precipChance": 10
+   },
+   {
+    "date": "2026-12-27",
+    "high": 72,
+    "low": 57,
+    "precipChance": 10
+   },
+   {
+    "date": "2026-12-28",
+    "high": 68,
+    "low": 57,
+    "precipChance": 55
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 67,
-    "low": 56,
-    "precipChance": 9,
-    "summary": "Overcast. Highs around 67 and lows around 56.",
-    "wind": "5 mph",
+    "high": 68,
+    "low": 54,
+    "precipChance": 10,
+    "summary": "Clear skies. Highs around 68 and lows around 54.",
+    "wind": "7 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 68,
-    "low": 56,
-    "precipChance": 9,
-    "summary": "Mainly sunny. Highs around 68 and lows around 56.",
-    "wind": "4 mph",
+    "high": 72,
+    "low": 57,
+    "precipChance": 10,
+    "summary": "Clear skies. Highs around 72 and lows around 57.",
+    "wind": "8 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-21T05:52:41.470718Z",
+  "fetchedAt": "2026-12-23T07:50:51.594028Z",
   "location": "Los Angeles, CA"
  }
 }
