@@ -1,86 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-23T07:52:53.278376Z",
+ "eventsUpdatedAt": "2026-12-24T01:47:27.135563Z",
  "ranges": {
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Christmas in the Park",
-   "date": "2026-12-22",
+   "title": "My Very First Nutcracker",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
+   "startTime": "11:00 AM",
+   "endTime": null,
+   "venue": "California Theatre, 345 S 1st St, San Jose",
+   "city": "San Jose",
+   "category": "Family",
+   "price": "Tickets",
+   "note": "One-act, ~55-minute Nutcracker for young children; Dec 23 at 11 AM.",
+   "sourceUrl": "https://newballet.com/nutcracker"
+  },
+  {
+   "bucket": "today",
+   "title": "Christmas in the Park",
+   "date": "2026-12-23",
+   "day": "today",
+   "dayLabel": "周三",
    "startTime": "12:00 PM",
    "endTime": "11:00 PM",
-   "venue": "Plaza de San José, 194 S. Market Street, San Jose",
+   "venue": "Plaza de San José, San Jose",
    "city": "San Jose",
-   "category": "Lights",
+   "category": "Holiday",
    "price": "Free",
-   "note": "Free downtown holiday displays; Dec 20-25 hours noon-11 PM.",
-   "sourceUrl": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/"
+   "note": "Free downtown holiday displays and decorated trees; Dec 20-25 hours noon-11 PM, free Santa visits through Christmas Eve.",
+   "sourceUrl": "https://paloalto.org/events/christmas-in-the-park/"
+  },
+  {
+   "bucket": "today",
+   "title": "The San Jose Nutcracker",
+   "date": "2026-12-23",
+   "day": "today",
+   "dayLabel": "周三",
+   "startTime": "2:00 PM",
+   "endTime": null,
+   "venue": "California Theatre, 345 S 1st St, San Jose",
+   "city": "San Jose",
+   "category": "Dance",
+   "price": "Tickets",
+   "note": "New Ballet with Symphony San Jose; Wednesday matinee, run Dec 19-27.",
+   "sourceUrl": "https://newballet.com/nutcracker"
   },
   {
    "bucket": "today",
    "title": "Winter Wonderland San Jose",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "12:00 PM",
-   "endTime": null,
+   "dayLabel": "周三",
+   "startTime": "4:00 PM",
+   "endTime": "11:00 PM",
    "venue": "Paseo de San Antonio and Circle of Palms, San Jose",
    "city": "San Jose",
-   "category": "Family",
+   "category": "Festival",
    "price": "Free",
-   "note": "Free downtown holiday fair beside Christmas in the Park, through Jan 3.",
-   "sourceUrl": "https://festiveoutings.com/christmas/san-jose/san-jose"
+   "note": "Free-entry downtown holiday fair beside Christmas in the Park; Dec 21-25 hours 4-11 PM, rides ticketed.",
+   "sourceUrl": "https://www.thesanjoseblog.com/search/label/San%20Jose%20holiday%20events"
   },
   {
    "bucket": "today",
    "title": "San Jose Holiday Lights",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "5:00 PM",
-   "endTime": null,
-   "venue": "Discovery Meadow, San Jose",
+   "dayLabel": "周三",
+   "startTime": "4:30 PM",
+   "endTime": "10:30 PM",
+   "venue": "Discovery Meadow, 330 W San Carlos St, San Jose",
    "city": "San Jose",
    "category": "Lights",
-   "price": "From $19",
-   "note": "Lantern light festival at Discovery Meadow through Jan 1.",
-   "sourceUrl": "https://festiveoutings.com/christmas/san-jose/san-jose"
-  },
-  {
-   "bucket": "today",
-   "title": "House of Asha at Christmas in the Park",
-   "date": "2026-12-22",
-   "day": "today",
-   "dayLabel": "周二",
-   "startTime": "6:30 PM",
-   "endTime": "9:30 PM",
-   "venue": "The Tavern, Christmas in the Park, San Jose",
-   "city": "San Jose",
-   "category": "Music",
-   "price": "Free",
-   "note": "Tuesday evening set at The Tavern, 6:30-9:30 PM.",
-   "sourceUrl": "https://www.sanjoseholidaylights.com/newsroom/2026/12/holiday-lounge-live-music-gatherings"
-  },
-  {
-   "bucket": "today",
-   "title": "Dave Koz & Friends",
-   "date": "2026-12-22",
-   "day": "today",
-   "dayLabel": "周二",
-   "startTime": "8:00 PM",
-   "endTime": null,
-   "venue": "San Jose Civic Center, San Jose",
-   "city": "San Jose",
-   "category": "Music",
-   "price": "Tickets",
-   "note": "Dave Koz & Friends listed for Tuesday evening.",
-   "sourceUrl": "https://madeinsanjose.com/news/whats-on-san-jose-2026-12-21"
+   "price": "$10-$29",
+   "note": "Walk-through lantern light festival at Discovery Meadow, nightly through Jan 1; last entry 10 PM.",
+   "sourceUrl": "https://festiveoutings.com/events/san-jose-holiday-lights-discovery-meadow"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 38,
-   "feelsLike": 33,
-   "high": 52,
-   "low": 35,
-   "description": "Clear",
+   "temp": 52,
+   "feelsLike": 52,
+   "high": 58,
+   "low": 33,
+   "description": "Mostly Cloudy",
    "precipChance": 0,
-   "humidity": 84,
-   "wind": "2 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 28,
-   "airQualityDescription": "Good"
+   "humidity": 43,
+   "wind": "0 mph",
+   "uvIndex": null,
+   "airQualityIndex": 53,
+   "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-22",
-   "high": 52,
-   "low": 35,
+   "date": "2026-12-23",
+   "high": 58,
+   "low": 33,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 52 and lows around 35."
+   "summary": "Mostly Sunny. Highs around 58 and lows around 33."
   },
   "daily": [
    {
-    "date": "2026-12-22",
-    "high": 52,
-    "low": 35,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-23",
-    "high": 54,
-    "low": 35,
+    "high": 58,
+    "low": 33,
     "precipChance": 0
    },
    {
     "date": "2026-12-24",
-    "high": 57,
+    "high": 60,
+    "low": 45,
+    "precipChance": 10
+   },
+   {
+    "date": "2026-12-25",
+    "high": 62,
+    "low": 43,
+    "precipChance": 59
+   },
+   {
+    "date": "2026-12-26",
+    "high": 61,
     "low": 38,
     "precipChance": 95
    },
    {
-    "date": "2026-12-25",
-    "high": 58,
-    "low": 47,
-    "precipChance": 95
-   },
-   {
-    "date": "2026-12-26",
-    "high": 57,
-    "low": 47,
-    "precipChance": 94
-   },
-   {
     "date": "2026-12-27",
-    "high": 58,
-    "low": 44,
-    "precipChance": 10
+    "high": 62,
+    "low": 39,
+    "precipChance": 0
    },
    {
     "date": "2026-12-28",
-    "high": 55,
-    "low": 47,
-    "precipChance": 67
+    "high": 60,
+    "low": 40,
+    "precipChance": 77
+   },
+   {
+    "date": "2026-12-29",
+    "high": 60,
+    "low": 46,
+    "precipChance": 91
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 57,
-    "low": 47,
-    "precipChance": 94,
-    "summary": "Heavy showers. Highs around 57 and lows around 47.",
-    "wind": "13 mph",
+    "high": 61,
+    "low": 38,
+    "precipChance": 95,
+    "summary": "Showers And Thunderstorms. Highs around 61 and lows around 38.",
+    "wind": "9 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 58,
-    "low": 44,
-    "precipChance": 10,
-    "summary": "Overcast. Highs around 58 and lows around 44.",
-    "wind": "6 mph",
+    "high": 62,
+    "low": 39,
+    "precipChance": 0,
+    "summary": "Areas Of Fog then Mostly Sunny. Highs around 62 and lows around 39.",
+    "wind": "2 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-23T07:50:49.340561Z",
+  "fetchedAt": "2026-12-24T01:46:52.140936Z",
   "location": "San Jose, CA"
  }
 }

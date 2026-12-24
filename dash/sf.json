@@ -1,8 +1,8 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-23T07:52:53.277518Z",
+ "eventsUpdatedAt": "2026-12-24T01:47:27.132420Z",
  "ranges": {
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
@@ -10,77 +10,77 @@
   {
    "bucket": "today",
    "title": "Winter Walk on Maiden Lane",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "11:00 AM",
-   "endTime": null,
-   "venue": "Maiden Lane, San Francisco",
+   "endTime": "7:00 PM",
+   "venue": "Maiden Lane, Union Square, San Francisco",
    "city": "San Francisco",
    "category": "Market",
    "price": "Free",
-   "note": "Free holiday market on Maiden Lane, Dec 9-27.",
-   "sourceUrl": "https://festiveoutings.com/christmas/san-francisco"
+   "note": "European-style holiday market of wooden chalets on car-free Maiden Lane, Dec 9-27; Wed hours 11 AM-7 PM.",
+   "sourceUrl": "https://festiveoutings.com/christmas/san-francisco/san-francisco"
   },
   {
    "bucket": "today",
    "title": "San Francisco Ballet: The Nutcracker",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "2:00 PM",
    "endTime": null,
    "venue": "War Memorial Opera House, 301 Van Ness Ave, San Francisco",
    "city": "San Francisco",
    "category": "Dance",
    "price": "Tickets",
-   "note": "Matinee; also 7:00 PM on Dec 22.",
-   "sourceUrl": "https://sfguide.co/events/war-memorial-opera-house-san-francisco-ballet-w-the-nutcracker-2026-12-22/"
+   "note": "Matinee; also 7:00 PM on Dec 23. Run Dec 4-27.",
+   "sourceUrl": "https://www.ticketmaster.com/san-francisco-ballet-tickets/artist/882726"
   },
   {
    "bucket": "today",
    "title": "Smuin's The Christmas Ballet",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "2:00 PM",
-   "endTime": null,
-   "venue": "Blue Shield of California Theater at YBCA, San Francisco",
+   "endTime": "4:00 PM",
+   "venue": "Blue Shield of California Theater at YBCA, 700 Howard St, San Francisco",
    "city": "San Francisco",
    "category": "Dance",
    "price": "Tickets",
-   "note": "Matinee at Yerba Buena; San Francisco run Dec 10-24.",
-   "sourceUrl": "https://www.rallytakesthetrain.com/california-events/san-francisco/best-christmas-activities"
+   "note": "Wednesday matinee (audio-described performance); San Francisco run ends Dec 24.",
+   "sourceUrl": "https://www.smuinballet.org/audio-described-performances/"
   },
   {
    "bucket": "today",
    "title": "Lightscape",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "5:00 PM",
    "endTime": null,
-   "venue": "San Francisco Botanical Garden, 1199 Ninth Ave, San Francisco",
+   "venue": "San Francisco Botanical Garden, Golden Gate Park, San Francisco",
    "city": "San Francisco",
    "category": "Lights",
-   "price": "From $32",
-   "note": "Mile-long illuminated trail, nightly from 5 PM through Jan 3.",
-   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-18-to-24-2026/"
+   "price": "Tickets",
+   "note": "Illuminated trail nightly Nov 20-Jan 3; timed entry every 15 min from 5 PM.",
+   "sourceUrl": "https://festiveoutings.com/christmas/san-francisco/san-francisco"
   },
   {
    "bucket": "today",
-   "title": "Bravura by Circus Bella",
-   "date": "2026-12-22",
+   "title": "Ali Wong Live",
+   "date": "2026-12-23",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "The Crossing at East Cut, San Francisco",
+   "venue": "The Masonic, 1111 California St, San Francisco",
    "city": "San Francisco",
-   "category": "Family",
+   "category": "Comedy",
    "price": "Tickets",
-   "note": "Circus Bella holiday show at The Crossing at East Cut.",
-   "sourceUrl": "https://www.fig.social/guides/bay-area/holidays-and-seasons-dec-21-2026"
+   "note": "Stand-up show Wednesday evening at The Masonic.",
+   "sourceUrl": "https://www.ticketmaster.com/the-masonic-tickets-san-francisco/venue/229776"
   }
  ],
  "events": [
@@ -192,32 +192,26 @@
  ],
  "weather": {
   "current": {
-   "temp": 43,
-   "feelsLike": 37,
+   "temp": 52,
+   "feelsLike": 52,
    "high": 54,
-   "low": 41,
-   "description": "Clear",
+   "low": 42,
+   "description": "Partly Sunny",
    "precipChance": 0,
-   "humidity": 74,
-   "wind": "6 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 31,
+   "humidity": 46,
+   "wind": "",
+   "uvIndex": null,
+   "airQualityIndex": 45,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "high": 54,
-   "low": 41,
+   "low": 42,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 54 and lows around 41."
+   "summary": "Partly Sunny. Highs around 54 and lows around 42."
   },
   "daily": [
-   {
-    "date": "2026-12-22",
-    "high": 54,
-    "low": 41,
-    "precipChance": 0
-   },
    {
     "date": "2026-12-23",
     "high": 54,
@@ -226,58 +220,64 @@
    },
    {
     "date": "2026-12-24",
-    "high": 56,
-    "low": 46,
-    "precipChance": 94
+    "high": 59,
+    "low": 49,
+    "precipChance": 43
    },
    {
     "date": "2026-12-25",
-    "high": 57,
-    "low": 48,
-    "precipChance": 94
+    "high": 58,
+    "low": 49,
+    "precipChance": 31
    },
    {
     "date": "2026-12-26",
-    "high": 58,
-    "low": 50,
-    "precipChance": 96
+    "high": 61,
+    "low": 46,
+    "precipChance": 97
    },
    {
     "date": "2026-12-27",
-    "high": 54,
+    "high": 57,
     "low": 47,
-    "precipChance": 15
+    "precipChance": 1
    },
    {
     "date": "2026-12-28",
-    "high": 56,
+    "high": 59,
     "low": 49,
-    "precipChance": 75
+    "precipChance": 86
+   },
+   {
+    "date": "2026-12-29",
+    "high": 59,
+    "low": 52,
+    "precipChance": 97
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 58,
-    "low": 50,
-    "precipChance": 96,
-    "summary": "Heavy showers. Highs around 58 and lows around 50.",
-    "wind": "27 mph",
+    "high": 61,
+    "low": 46,
+    "precipChance": 97,
+    "summary": "Showers And Thunderstorms. Highs around 61 and lows around 46.",
+    "wind": "14 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 54,
+    "high": 57,
     "low": 47,
-    "precipChance": 15,
-    "summary": "Overcast. Highs around 54 and lows around 47.",
-    "wind": "8 mph",
+    "precipChance": 1,
+    "summary": "Mostly Sunny. Highs around 57 and lows around 47.",
+    "wind": "5 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-23T07:50:47.066573Z",
+  "fetchedAt": "2026-12-24T01:46:40.006788Z",
   "location": "San Francisco, CA"
  }
 }
