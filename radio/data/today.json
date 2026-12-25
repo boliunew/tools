@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-24T17:27:01Z",
- "date": "2026-12-24",
+ "generated": "2026-12-25T17:22:54Z",
+ "date": "2026-12-25",
  "engine": "edge",
- "total": 422.7,
- "short": 258.4,
+ "total": 430.0,
+ "short": 264.0,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612240925",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612250921",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月24日 星期四",
-   "dur": 9.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612240925",
+   "sub": "12月25日 星期五",
+   "dur": 12.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "这里是你的通勤电台。今天是12月24日，星期四，方向盘上的下一首可以随时跳段。"
+     "t": "周五了，坚持一下就周末了！今天是12月25日，星期五。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 62°/36°F",
-   "dur": 32.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612240925",
+   "sub": "Upland 阴天 60°/39°F",
+   "dur": 32.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏41度，5摄氏度，体感34度。傍晚5点下班大约华氏54度，12摄氏度，体感45度。白天最高62度，约17摄氏度；最低36度。基本不会下雨。白天空气质量良好，指数最高47。今天日落时间是傍晚4点46分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天阴天。早上7点出门大约华氏39度，4摄氏度，体感31度。傍晚5点下班大约华氏54度，12摄氏度，体感48度。白天最高60度，约16摄氏度；最低39度。基本不会下雨。白天空气质量中等，指数最高59。今天日落时间是傍晚4点47分。提醒一下：早晚比较冷，多穿一件。"
     }
    ]
   },
@@ -38,41 +38,41 @@
    "id": "market",
    "title": "📊 大盘",
    "sub": "谨慎",
-   "dur": 30.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612240925",
+   "dur": 30.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月23日收盘。标普500 ETF 上涨0.8%，纳指100 ETF 上涨1.2%。恐慌指数VIX 15.7，正常水平。标普成分股里，47%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
+     "t": "先看大盘，数据截至美股12月24日收盘。标普500 ETF 上涨0.8%，纳指100 ETF 上涨0.5%。恐慌指数VIX 14.8，处在低位。标普成分股里，55%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "17 个候选",
-   "dur": 61.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612240925",
+   "sub": "13 个候选",
+   "dur": 55.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天17个候选，评分最高的是Clorox，代码 C L X。不想听细节可以按下一首。"
+     "t": "股票池今天13个候选，评分最高的是SharkNinja，代码 S N。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了500只股票，其中回踩金坑12个，血筹码4个，RSI2 超跌反弹1个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中回踩金坑12个，血筹码1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Clorox，代码 C L X，RSI2 超跌反弹信号，收盘价103.70美元，止损参考96.09。"
+     "t": "第1，SharkNinja，代码 S N，回踩金坑信号，收盘价245.93美元，止损参考227.47。"
     },
     {
      "lang": "zh",
-     "t": "第2，SharkNinja，代码 S N，回踩金坑信号，收盘价244.66美元，止损参考227.40。"
+     "t": "第2，Rocket Companies，代码 R K T，回踩金坑信号，收盘价15.64美元，止损参考15.03。"
     },
     {
      "lang": "zh",
-     "t": "第3，Marsh McLennan，代码 M R S H，回踩金坑信号，收盘价211.73美元，止损参考205.36。"
+     "t": "第3，Norwegian Cruise Line，代码 N C L H，回踩金坑信号，收盘价18.45美元，止损参考17.71。"
     },
     {
      "lang": "zh",
@@ -85,7 +85,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "今明两天清静",
    "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612240925",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
@@ -96,9 +96,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "BBC · Al Jazeera · NPR",
-   "dur": 80.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612240925",
+   "sub": "Al Jazeera · BBC · NPR",
+   "dur": 88.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +106,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，国际，难度B2。大意是：经过猛烈炮击后，乌克兰和俄罗斯之间实施为期两天的圣诞停火。"
+     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：理查利森离开托特纳姆热刺队，加盟特拉布宗体育队，与萨拉赫联手。"
     },
     {
      "lang": "en",
-     "t": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment"
+     "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah"
     },
     {
      "lang": "en",
-     "t": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+     "t": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自Al Jazeera，国际，难度B1。大意是：为什么我对乌克兰的圣诞停火感到不那么欣慰。"
+     "t": "第2条，来自BBC，国际，难度B2。大意是：随着孟加拉国被罢黜的领导人表示她随时可能回归，人们担心会发生暴力事件。"
     },
     {
      "lang": "en",
-     "t": "Why I find little comfort in the Christmas truce in Ukraine"
+     "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
     },
     {
      "lang": "en",
-     "t": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next."
+     "t": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，科技，难度B1。大意是：人工智能代理规划了自己的“婚礼”——我们可以说它们有意识吗？。"
+     "t": "第3条，来自NPR，科技，难度B2。大意是：研究发现，在受到压力时，人工智能聊天机器人会迅速放弃安全的医疗建议。"
     },
     {
      "lang": "en",
-     "t": "AI agents planned their 'wedding' — can we call them conscious?"
+     "t": "AI chatbots quickly abandon safe medical advice when pushed, study finds"
     },
     {
      "lang": "en",
-     "t": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C."
+     "t": "Hundreds of millions of people turn to AI with medical questions."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "knowledge · el río",
-   "dur": 32.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612240925",
+   "sub": "textbook · cansado",
+   "dur": 31.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +155,15 @@
     },
     {
      "lang": "en",
-     "t": "knowledge"
+     "t": "textbook"
     },
     {
      "lang": "zh",
-     "t": "意思是：知识。拼写是："
+     "t": "意思是：教科书。拼写是："
     },
     {
      "lang": "en",
-     "t": "k, n, o, w, l, e, d, g, e"
+     "t": "t, e, x, t, b, o, o, k"
     },
     {
      "lang": "zh",
@@ -171,7 +171,7 @@
     },
     {
      "lang": "en",
-     "t": "knowledge"
+     "t": "textbook"
     },
     {
      "lang": "zh",
@@ -179,44 +179,40 @@
     },
     {
      "lang": "es",
-     "t": "el río"
+     "t": "cansado"
     },
     {
      "lang": "zh",
-     "t": "意思是：河。跟着读一遍。"
+     "t": "意思是：累的。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "el río"
+     "t": "cansado"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "易错",
-   "dur": 19.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612240925",
+   "sub": "口头禅",
+   "dur": 11.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天说一个常见错误。不要说："
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "Add oil!"
+     "t": "Calm down"
     },
     {
      "lang": "zh",
-     "t": "应该说："
+     "t": "意思是：冷静点"
     },
     {
      "lang": "en",
-     "t": "You can do it!"
-    },
-    {
-     "lang": "zh",
-     "t": "加油！。add oil 虽然进了牛津词典，但大多数美国人还是听不懂"
+     "t": "Calm down"
     }
    ],
    "opt": true
@@ -224,61 +220,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "休息室闲聊",
-   "dur": 66.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612240925",
+   "sub": "给调度打电话",
+   "dur": 67.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：休息室闲聊。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：给调度打电话。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "你觉得谁会赢？"
+     "t": "预约改到明天早上了。"
     },
     {
      "lang": "en",
-     "t": "Who do you think is going to win?"
+     "t": "The appointment was moved to tomorrow morning."
     },
     {
      "lang": "en",
-     "t": "Who do you think is going to win?"
+     "t": "The appointment was moved to tomorrow morning."
     },
     {
      "lang": "zh",
-     "t": "今天好热。"
+     "t": "能把详情发短信给我吗？"
     },
     {
      "lang": "en",
-     "t": "It's so hot today."
+     "t": "Can you text me the details?"
     },
     {
      "lang": "en",
-     "t": "It's so hot today."
+     "t": "Can you text me the details?"
     },
     {
      "lang": "zh",
-     "t": "听说这周末可能下雨。"
+     "t": "这一票是哪个司机？"
     },
     {
      "lang": "en",
-     "t": "I heard it might rain this weekend."
+     "t": "Who's the driver on this one?"
     },
     {
      "lang": "en",
-     "t": "I heard it might rain this weekend."
+     "t": "Who's the driver on this one?"
     },
     {
      "lang": "zh",
-     "t": "10 号公路堵死了。"
+     "t": "我马上回你电话。"
     },
     {
      "lang": "en",
-     "t": "The traffic on the 10 was terrible."
+     "t": "Let me call you right back."
     },
     {
      "lang": "en",
-     "t": "The traffic on the 10 was terrible."
+     "t": "Let me call you right back."
     },
     {
      "lang": "zh",
@@ -290,13 +286,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "Auto Blocker：挡住来路不明的安装",
-   "dur": 22.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612240925",
+   "sub": "定期看 App 权限",
+   "dur": 17.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：Auto Blocker：挡住来路不明的安装。防止被人骗着装恶意 App。做法：设置 → 安全与隐私 → Auto Blocker（自动拦截器），打开；以后只允许从 Play 商店、Galaxy Store 装 App；新版可以开「最大限制」，连 USB 线上的可疑命令也挡。"
+     "t": "今日一招：定期看 App 权限。谁在偷偷用你的位置和麦克风。做法：设置 → 安全与隐私 → 权限管理器；位置、麦克风、相机一个个看；不需要的改成「仅在使用时允许」或「不允许」。"
     }
    ],
    "opt": true
@@ -304,13 +300,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1973 · 1992 · 2021",
-   "dur": 24.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612240925",
+   "sub": "1831 · 1990 · 2009",
+   "dur": 33.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1973年，香港政府公布开发屯门新市镇计划。1992年，李家峡电站建设全面动工。2021年，美国总统乔·拜登签署《防止强迫维吾尔人劳动法》，禁止所有来自新疆的产品进口，除非能明确证明与强迫劳动无关。"
+     "t": "历史上的今天。1831年，浸礼宗传教士塞缪尔·夏普在牙买加发起了为期11天的奴隶起义，但最终被镇压。1990年，蒂姆·柏纳-李在CERN和罗伯特·卡里奥一起成功通过Internet实作了WorldWideWeb与NeXT服务器的第一次通讯。2009年，一场大火烧毁了朗福德19世纪的圣梅尔主教座堂，它被认为是爱尔兰中部地区的“旗舰大教堂”。"
     }
    ],
    "opt": true
@@ -318,21 +314,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "惠崇春江晚景（其一）",
-   "dur": 31.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612240925",
+   "sub": "六月二十七日望湖楼醉书（其一）",
+   "dur": 35.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：惠崇春江晚景（其一）。写于1085年，他48岁，在汴京。"
+     "t": "读一首苏轼：六月二十七日望湖楼醉书（其一）。写于1072年，他35岁，在杭州。"
     },
     {
      "lang": "zh",
-     "t": "竹外桃花三两枝，春江水暖鸭先知。蒌蒿满地芦芽短，正是河豚欲上时。"
+     "t": "黑云翻墨未遮山，白雨跳珠乱入船。卷地风来忽吹散，望湖楼下水如天。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：竹林外两三枝桃花开了，江水变暖，最先知道的是水里的鸭子。地上长满了蒌蒿，芦苇刚冒出短短的嫩芽，正是河豚要逆流而上的时候。"
+     "t": "白话意思是：乌云像打翻的墨汁一样涌上来，还没把山遮住，白花花的雨点就像珍珠一样乱蹦着砸进船里。忽然一阵大风卷地而来，把云和雨全吹散了，望湖楼下的湖水平静得像天空一样。"
     }
    ],
    "opt": true
@@ -341,12 +337,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612240925",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612250921",
    "text": [
     {
      "lang": "zh",
-     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
