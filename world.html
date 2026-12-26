@@ -40,6 +40,7 @@ button.pill{cursor:pointer}
 #favs{display:flex;gap:6px;overflow-x:auto;margin-top:8px}
 #favs button,#star{border:1px solid #d5e5e3;background:#fff;color:var(--ink);border-radius:999px;padding:4px 10px;font-size:12px;white-space:nowrap}
 #diff{font:700 13px var(--serif);color:#c9506a;margin-top:6px}
+#dist{font:700 13px var(--serif);color:var(--leaf);margin-top:4px}
 #age{font-size:11px;color:var(--soft);margin-top:6px}
 </style>
 </head>
@@ -59,6 +60,7 @@ button.pill{cursor:pointer}
   <div class="sub" id="sub"></div>
   <div class="row"><div class="time" id="time">--:--</div><div class="wx" id="wx">正在看天色…</div></div>
   <div id="diff"></div>
+  <div id="dist"></div>
   <div class="days" id="days"></div>
   <div id="age"></div>
   <div id="favs"></div>
@@ -131,7 +133,7 @@ let cur=null,seq=0,timer;
 function nearest(){
   let best,km=1e9;
   C.forEach(c=>{const d=d3.geoDistance([lon,lat],[c.lon,c.lat])*6371;if(d<km){km=d;best=c}});
-  return km<50?best.n:`距${best.n}约 ${Math.round(km/10)*10} 公里`;
+  return km<50?best.n:best.n+'附近';
 }
 function localZone(){
   let best,km=1e9;
@@ -179,6 +181,20 @@ $('q').oninput=()=>{
   qt=setTimeout(()=>fetch('https://geocoding-api.open-meteo.com/v1/search?count=5&language=zh&name='+encodeURIComponent(q)).then(r=>r.json())
     .then(j=>{if(my===qn)list(local.concat((j.results||[]).map(x=>({n:x.name,more:[x.admin1,x.country].filter(Boolean).join(' '),lat:x.latitude,lon:x.longitude}))))}).catch(()=>{}),400);
 };
+/* 距离从我的位置算起；定位结果只存本机 */
+let home=null;try{home=JSON.parse(localStorage.getItem('wm_home'))}catch(e){}
+function saveHome(la,lo){home={lat:la,lon:lo};try{localStorage.setItem('wm_home',JSON.stringify(home))}catch(e){}dist()}
+function dist(){
+  if(!home){$('dist').textContent='📍 还没拿到你的位置（点这里，把中心点设为我的位置）';return}
+  const km=d3.geoDistance([lon,lat],[home.lon,home.lat])*6371,v=unit==='F'?km*0.621371:km,u=unit==='F'?'英里':'公里';
+  $('dist').textContent=v<10?'📍 就在你身边':`📍 距你约 ${Math.round(v).toLocaleString()} ${u}`;
+}
+$('dist').onclick=()=>{if(!home){saveHome(lat,lon);size()}};
+function locate(go){
+  if(!navigator.geolocation)return;
+  navigator.geolocation.getCurrentPosition(p=>{const c=p.coords;saveHome(c.latitude,c.longitude);if(go)fly(c.longitude,c.latitude)},
+    ()=>{if(go)$('where').textContent='没拿到定位，请在权限里打开位置';dist()},{timeout:15000,maximumAge:600000});
+}
 function loadCenter(){
   const my=++seq;cur=null;tick();$('wx').textContent='正在看天色…';$('days').innerHTML='';
   api(`latitude=${lat.toFixed(3)}&longitude=${lon.toFixed(3)}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&forecast_days=4`)
@@ -207,7 +223,7 @@ function tick(){
 
 function move(x,y){
   busy();lon=((x+540)%360)-180;lat=Math.max(-80,Math.min(80,y));
-  $('where').textContent=nearest();mark();draw();clearTimeout(timer);timer=setTimeout(loadCenter,500);
+  $('where').textContent=nearest();mark();dist();draw();clearTimeout(timer);timer=setTimeout(loadCenter,500);
 }
 let anim;
 function fly(x,y){
@@ -228,13 +244,11 @@ cv.onpointerup=cv.onpointercancel=e=>{
 };
 cv.onwheel=e=>{k=Math.max(.7,Math.min(5,k*(e.deltaY<0?1.12:.89)));busy();draw()};
 $('unit').textContent='🌡️ °'+unit;
-$('unit').onclick=()=>{unit=unit==='F'?'C':'F';try{localStorage.setItem('wm_unit',unit)}catch(e){}$('unit').textContent='🌡️ °'+unit;paint();draw()};
-$('me').onclick=()=>navigator.geolocation.getCurrentPosition(
-  p=>fly(p.coords.longitude,p.coords.latitude),
-  ()=>{$('where').textContent='没拿到定位，请在权限里打开位置'});
+$('unit').onclick=()=>{unit=unit==='F'?'C':'F';try{localStorage.setItem('wm_unit',unit)}catch(e){}$('unit').textContent='🌡️ °'+unit;paint();dist();draw()};
+$('me').onclick=()=>locate(true);
 addEventListener('resize',size);
 addEventListener('online',()=>{loadCities();loadCenter()});
-drawFavs();age();size();loadCities();loadCenter();$('where').textContent=nearest();
+drawFavs();age();dist();size();locate(!home);loadCities();loadCenter();$('where').textContent=nearest();
 setInterval(age,60000);addEventListener('offline',age);
 lands=topojson.feature(WORLD,WORLD.objects.countries).features;fine=topojson.feature(WORLD_HI,WORLD_HI.objects.countries).features;draw();
 setInterval(tick,1000);
