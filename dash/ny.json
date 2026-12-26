@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-26T01:41:24.117978Z",
+ "eventsUpdatedAt": "2026-12-26T05:55:44.564218Z",
  "ranges": {
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Christmas Spectacular Starring the Radio City Rockettes",
-   "date": "2026-12-25",
+   "title": "Radio City Christmas Spectacular",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "startTime": "10:00 AM",
    "endTime": null,
    "venue": "Radio City Music Hall",
    "city": "New York",
    "category": "Family",
    "price": "Tickets",
-   "note": "Christmas Day Rockettes shows at 10 AM, 1, 4, 7 and 10 PM.",
-   "sourceUrl": "https://whosly.app/events/new-york/christmas"
+   "note": "Saturday Rockettes shows at 10 AM, 1, 4, 7 and 10 PM.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/26.htm"
   },
   {
    "bucket": "today",
-   "title": "New York Knicks vs. San Antonio Spurs",
-   "date": "2026-12-25",
+   "title": "Celebrate Kwanzaa at Brooklyn Children's Museum",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "12:00 PM",
-   "endTime": null,
-   "venue": "Madison Square Garden",
-   "city": "New York",
-   "category": "Sports",
-   "price": "Tickets",
-   "note": "Knicks Christmas Day game, noon tip-off vs the Spurs.",
-   "sourceUrl": "https://whosly.app/events/new-york/christmas"
-  },
-  {
-   "bucket": "today",
-   "title": "Big Apple Circus",
-   "date": "2026-12-25",
-   "day": "today",
-   "dayLabel": "周五",
-   "startTime": "12:00 PM",
-   "endTime": null,
-   "venue": "Big Apple Circus",
+   "dayLabel": "周六",
+   "startTime": "10:00 AM",
+   "endTime": "5:00 PM",
+   "venue": "Brooklyn Children's Museum",
    "city": "New York",
    "category": "Family",
    "price": "Tickets",
-   "note": "Christmas Day shows at noon and 4 PM.",
-   "sourceUrl": "https://whosly.app/events/new-york/christmas"
+   "note": "Kwanzaa festival with candle lightings, performances, and dance, drumming and art workshops.",
+   "sourceUrl": "https://whosly.app/events/new-york"
   },
   {
    "bucket": "today",
-   "title": "Rockefeller Center Christmas Tree",
-   "date": "2026-12-25",
+   "title": "Pinstripe Bowl: Northwestern vs. Virginia",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "12:00 AM",
-   "endTime": "11:59 PM",
-   "venue": "Rockefeller Center",
-   "city": "New York",
-   "category": "Lights",
-   "price": "Free",
-   "note": "Tree lit for a full 24 hours on Christmas Day.",
-   "sourceUrl": "https://presencenews.org/new-york-city-christmas-weekend-2026/"
-  },
-  {
-   "bucket": "today",
-   "title": "Harlem Gospel Choir Christmas Show",
-   "date": "2026-12-25",
-   "day": "today",
-   "dayLabel": "周五",
-   "startTime": "8:00 PM",
+   "dayLabel": "周六",
+   "startTime": "12:00 PM",
    "endTime": null,
-   "venue": "Sony Hall",
+   "venue": "Yankee Stadium",
+   "city": "New York",
+   "category": "Sports",
+   "price": "Tickets",
+   "note": "College football bowl game, noon kickoff at Yankee Stadium.",
+   "sourceUrl": "https://whosly.app/events/new-york"
+  },
+  {
+   "bucket": "today",
+   "title": "Metropolitan Opera: The Magic Flute - Holiday Presentation",
+   "date": "2026-12-26",
+   "day": "today",
+   "dayLabel": "周六",
+   "startTime": "12:00 PM",
+   "endTime": null,
+   "venue": "Metropolitan Opera House",
    "city": "New York",
    "category": "Music",
-   "price": "$41-$85",
-   "note": "Harlem Gospel Choir Christmas show Friday evening.",
-   "sourceUrl": "https://presencenews.org/new-york-city-christmas-weekend-2026/"
+   "price": "Tickets",
+   "note": "Holiday presentation of The Magic Flute at the Met, Saturday matinee.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/26.htm"
+  },
+  {
+   "bucket": "today",
+   "title": "Brooklyn Nets vs. New Orleans Pelicans",
+   "date": "2026-12-26",
+   "day": "today",
+   "dayLabel": "周六",
+   "startTime": "6:00 PM",
+   "endTime": null,
+   "venue": "Barclays Center",
+   "city": "New York",
+   "category": "Sports",
+   "price": "Tickets",
+   "note": "Nets home game Saturday evening at Barclays Center.",
+   "sourceUrl": "https://recs.nyc/day/2026-12-26"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 33,
-   "feelsLike": 22,
-   "high": 57,
-   "low": 32,
+   "temp": 35,
+   "feelsLike": 30,
+   "high": 48,
+   "low": 41,
    "description": "Clear",
-   "precipChance": 99,
-   "humidity": 65,
-   "wind": "14 mph",
+   "precipChance": 1,
+   "humidity": 49,
+   "wind": "6 mph",
    "uvIndex": 3,
    "airQualityIndex": 38,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-25",
-   "high": 57,
-   "low": 32,
-   "precipChance": 99,
-   "summary": "Light rain. Highs around 57 and lows around 32."
+   "date": "2026-12-26",
+   "high": 48,
+   "low": 41,
+   "precipChance": 1,
+   "summary": "Mostly Sunny. Highs around 48 and lows around 41."
   },
   "daily": [
    {
-    "date": "2026-12-25",
-    "high": 57,
-    "low": 32,
-    "precipChance": 99
-   },
-   {
     "date": "2026-12-26",
-    "high": 42,
-    "low": 32,
-    "precipChance": 2
+    "high": 48,
+    "low": 41,
+    "precipChance": 1
    },
    {
     "date": "2026-12-27",
-    "high": 45,
-    "low": 33,
-    "precipChance": 63
+    "high": 50,
+    "low": 45,
+    "precipChance": 11
    },
    {
     "date": "2026-12-28",
-    "high": 51,
-    "low": 41,
-    "precipChance": 96
+    "high": 49,
+    "low": 38,
+    "precipChance": 98
    },
    {
     "date": "2026-12-29",
-    "high": 45,
-    "low": 38,
-    "precipChance": 25
+    "high": 44,
+    "low": 35,
+    "precipChance": 3
    },
    {
     "date": "2026-12-30",
-    "high": 42,
-    "low": 37,
-    "precipChance": 5
+    "high": 41,
+    "low": 33,
+    "precipChance": 9
    },
    {
     "date": "2026-12-31",
-    "high": 44,
-    "low": 36,
+    "high": 41,
+    "low": 34,
     "precipChance": 0
+   },
+   {
+    "date": "2027-01-01",
+    "high": 42,
+    "low": null,
+    "precipChance": 5
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 42,
-    "low": 32,
-    "precipChance": 2,
-    "summary": "Overcast. Highs around 42 and lows around 32.",
-    "wind": "12 mph",
+    "high": 48,
+    "low": 41,
+    "precipChance": 1,
+    "summary": "Mostly Sunny. Highs around 48 and lows around 41.",
+    "wind": "14 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 45,
-    "low": 33,
-    "precipChance": 63,
-    "summary": "Overcast. Highs around 45 and lows around 33.",
-    "wind": "12 mph",
+    "high": 50,
+    "low": 45,
+    "precipChance": 11,
+    "summary": "Mostly Cloudy. Highs around 50 and lows around 45.",
+    "wind": "3 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-26T01:39:43.395047Z",
+  "fetchedAt": "2026-12-26T05:53:53.072348Z",
   "location": "New York, NY"
  }
 }
