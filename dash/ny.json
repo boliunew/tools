@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-24T01:47:27.141146Z",
+ "eventsUpdatedAt": "2026-12-26T01:41:24.117978Z",
  "ranges": {
-  "today": "2026-12-23",
+  "today": "2026-12-25",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Christmas Spectacular Starring The Radio City Rockettes",
-   "date": "2026-12-23",
+   "title": "Christmas Spectacular Starring the Radio City Rockettes",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "11:00 AM",
+   "dayLabel": "周五",
+   "startTime": "10:00 AM",
    "endTime": null,
    "venue": "Radio City Music Hall",
    "city": "New York",
    "category": "Family",
    "price": "Tickets",
-   "note": "Rockettes Christmas Spectacular; also 2:00, 5:00 and 8:00 PM on Dec 23.",
-   "sourceUrl": "https://zipouts.com/nyc/guides/nyc-in-december-2026/"
+   "note": "Christmas Day Rockettes shows at 10 AM, 1, 4, 7 and 10 PM.",
+   "sourceUrl": "https://whosly.app/events/new-york/christmas"
   },
   {
    "bucket": "today",
-   "title": "Blue Man Group - A New Holiday Surprise",
-   "date": "2026-12-23",
+   "title": "New York Knicks vs. San Antonio Spurs",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "2:00 PM",
+   "dayLabel": "周五",
+   "startTime": "12:00 PM",
    "endTime": null,
-   "venue": "Lunt-Fontanne Theatre, New York",
+   "venue": "Madison Square Garden",
    "city": "New York",
-   "category": "Theatre",
+   "category": "Sports",
    "price": "Tickets",
-   "note": "Blue Man Group holiday show listed for Wednesday afternoon.",
-   "sourceUrl": "https://zipouts.com/nyc/guides/nyc-in-december-2026/"
+   "note": "Knicks Christmas Day game, noon tip-off vs the Spurs.",
+   "sourceUrl": "https://whosly.app/events/new-york/christmas"
   },
   {
    "bucket": "today",
-   "title": "George Balanchine's The Nutcracker",
-   "date": "2026-12-23",
+   "title": "Big Apple Circus",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "2:00 PM",
+   "dayLabel": "周五",
+   "startTime": "12:00 PM",
    "endTime": null,
-   "venue": "David H. Koch Theater, New York",
+   "venue": "Big Apple Circus",
    "city": "New York",
-   "category": "Dance",
+   "category": "Family",
    "price": "Tickets",
-   "note": "New York City Ballet Nutcracker; also 7:00 PM on Dec 23.",
-   "sourceUrl": "https://zipouts.com/nyc/guides/nyc-in-december-2026/"
+   "note": "Christmas Day shows at noon and 4 PM.",
+   "sourceUrl": "https://whosly.app/events/new-york/christmas"
   },
   {
    "bucket": "today",
-   "title": "A Kidman Carol",
-   "date": "2026-12-23",
+   "title": "Rockefeller Center Christmas Tree",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "5:00 PM",
-   "endTime": null,
-   "venue": "New World Stages - Stage 3, New York",
+   "dayLabel": "周五",
+   "startTime": "12:00 AM",
+   "endTime": "11:59 PM",
+   "venue": "Rockefeller Center",
    "city": "New York",
-   "category": "Theatre",
-   "price": "Tickets",
-   "note": "Listed for Wednesday evening in New York.",
-   "sourceUrl": "https://zipouts.com/nyc/guides/nyc-in-december-2026/"
+   "category": "Lights",
+   "price": "Free",
+   "note": "Tree lit for a full 24 hours on Christmas Day.",
+   "sourceUrl": "https://presencenews.org/new-york-city-christmas-weekend-2026/"
   },
   {
    "bucket": "today",
-   "title": "Hip Hop Nutcracker",
-   "date": "2026-12-23",
+   "title": "Harlem Gospel Choir Christmas Show",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "7:00 PM",
+   "dayLabel": "周五",
+   "startTime": "8:00 PM",
    "endTime": null,
-   "venue": "New York",
+   "venue": "Sony Hall",
    "city": "New York",
-   "category": "Dance",
-   "price": "Tickets",
-   "note": "Listed among Wednesday Dec 23 events in New York.",
-   "sourceUrl": "https://woohootown.com/new-york/day/2026-12-23/"
+   "category": "Music",
+   "price": "$41-$85",
+   "note": "Harlem Gospel Choir Christmas show Friday evening.",
+   "sourceUrl": "https://presencenews.org/new-york-city-christmas-weekend-2026/"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 61,
-   "feelsLike": 61,
-   "high": 60,
-   "low": 59,
-   "description": "Cloudy",
-   "precipChance": 100,
-   "humidity": 82,
-   "wind": "17 mph",
-   "uvIndex": null,
-   "airQualityIndex": 59,
-   "airQualityDescription": "Moderate"
+   "temp": 33,
+   "feelsLike": 22,
+   "high": 57,
+   "low": 32,
+   "description": "Clear",
+   "precipChance": 99,
+   "humidity": 65,
+   "wind": "14 mph",
+   "uvIndex": 3,
+   "airQualityIndex": 38,
+   "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-23",
-   "high": 60,
-   "low": 59,
-   "precipChance": 100,
-   "summary": "Rain. Highs around 60 and lows around 59."
+   "date": "2026-12-25",
+   "high": 57,
+   "low": 32,
+   "precipChance": 99,
+   "summary": "Light rain. Highs around 57 and lows around 32."
   },
   "daily": [
    {
-    "date": "2026-12-23",
-    "high": 60,
-    "low": 59,
-    "precipChance": 100
-   },
-   {
-    "date": "2026-12-24",
-    "high": 63,
-    "low": 40,
-    "precipChance": 100
-   },
-   {
     "date": "2026-12-25",
-    "high": 44,
-    "low": 39,
-    "precipChance": 98
+    "high": 57,
+    "low": 32,
+    "precipChance": 99
    },
    {
     "date": "2026-12-26",
-    "high": 47,
-    "low": 39,
-    "precipChance": 0
+    "high": 42,
+    "low": 32,
+    "precipChance": 2
    },
    {
     "date": "2026-12-27",
-    "high": 49,
-    "low": 43,
-    "precipChance": 15
+    "high": 45,
+    "low": 33,
+    "precipChance": 63
    },
    {
     "date": "2026-12-28",
-    "high": 47,
-    "low": 40,
-    "precipChance": 66
+    "high": 51,
+    "low": 41,
+    "precipChance": 96
    },
    {
     "date": "2026-12-29",
     "high": 45,
+    "low": 38,
+    "precipChance": 25
+   },
+   {
+    "date": "2026-12-30",
+    "high": 42,
     "low": 37,
-    "precipChance": 29
+    "precipChance": 5
+   },
+   {
+    "date": "2026-12-31",
+    "high": 44,
+    "low": 36,
+    "precipChance": 0
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 47,
-    "low": 39,
-    "precipChance": 0,
-    "summary": "Sunny. Highs around 47 and lows around 39.",
-    "wind": "14 mph",
+    "high": 42,
+    "low": 32,
+    "precipChance": 2,
+    "summary": "Overcast. Highs around 42 and lows around 32.",
+    "wind": "12 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 49,
-    "low": 43,
-    "precipChance": 15,
-    "summary": "Partly Sunny then Slight Chance Light Rain. Highs around 49 and lows around 43.",
-    "wind": "2 mph",
+    "high": 45,
+    "low": 33,
+    "precipChance": 63,
+    "summary": "Overcast. Highs around 45 and lows around 33.",
+    "wind": "12 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-24T01:47:15.873636Z",
+  "fetchedAt": "2026-12-26T01:39:43.395047Z",
   "location": "New York, NY"
  }
 }

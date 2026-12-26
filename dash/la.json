@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-24T01:47:27.138230Z",
+ "eventsUpdatedAt": "2026-12-26T01:41:24.117454Z",
  "ranges": {
-  "today": "2026-12-23",
+  "today": "2026-12-25",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Los Angeles Ballet: The Nutcracker",
-   "date": "2026-12-23",
+   "title": "Jingle All the Way Christmas Day 5K & 10K",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周五",
+   "startTime": "7:00 AM",
+   "endTime": null,
+   "venue": "Long Beach shoreline",
+   "city": "Los Angeles",
+   "category": "Sports",
+   "price": "From $49.75",
+   "note": "Christmas morning 5K/10K/half marathon in Long Beach with holiday medal and costume contest.",
+   "sourceUrl": "https://otbla.com/tags/christmas/"
+  },
+  {
+   "bucket": "today",
+   "title": "Ritz-Carlton Christmas Day Brunch at Sendero",
+   "date": "2026-12-25",
+   "day": "today",
+   "dayLabel": "周五",
+   "startTime": "11:00 AM",
+   "endTime": null,
+   "venue": "Sendero, Downtown LA",
+   "city": "Los Angeles",
+   "category": "Food",
+   "price": "Tickets",
+   "note": "Christmas Day brunch 24 floors above Downtown LA.",
+   "sourceUrl": "https://otbla.com/tags/christmas/"
+  },
+  {
+   "bucket": "today",
+   "title": "Los Angeles Lakers vs. Philadelphia 76ers",
+   "date": "2026-12-25",
+   "day": "today",
+   "dayLabel": "周五",
    "startTime": "2:00 PM",
    "endTime": null,
-   "venue": "Dolby Theatre, Hollywood, Los Angeles",
+   "venue": "Crypto.com Arena",
    "city": "Los Angeles",
-   "category": "Dance",
+   "category": "Sports",
    "price": "Tickets",
-   "note": "Matinee; also 7:30 PM on Dec 23 at the Dolby Theatre.",
-   "sourceUrl": "https://festiveoutings.com/browse?region=los-angeles"
+   "note": "Lakers Christmas Day game, 2 PM tip-off vs the 76ers.",
+   "sourceUrl": "https://whosly.app/events/los-angeles/christmas"
   },
   {
    "bucket": "today",
-   "title": "Christmas Carol Goes Wrong",
-   "date": "2026-12-23",
+   "title": "Duck Soup and The Cocoanuts double feature",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周五",
    "startTime": "2:00 PM",
    "endTime": null,
-   "venue": "Ahmanson Theatre, 135 N Grand Ave, Los Angeles",
+   "venue": "New Beverly Cinema, 7165 Beverly Blvd",
    "city": "Los Angeles",
-   "category": "Theatre",
-   "price": "From $37.95",
-   "note": "Mischief comedy at the Ahmanson; also 7:30 PM on Dec 23, run through Jan 10.",
-   "sourceUrl": "https://festiveoutings.com/events/christmas-carol-goes-wrong-ahmanson"
+   "category": "Film",
+   "price": "$14",
+   "note": "Marx Brothers Christmas Day double feature, also 3:40 PM; $14 general, $10 seniors/children.",
+   "sourceUrl": "https://www.stevengolus.com/la"
   },
   {
    "bucket": "today",
-   "title": "Enchant Los Angeles",
-   "date": "2026-12-23",
+   "title": "Lights on Display (Sherman Oaks)",
+   "date": "2026-12-25",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "4:30 PM",
-   "endTime": "10:30 PM",
-   "venue": "Santa Anita Park, Arcadia",
-   "city": "Los Angeles",
-   "category": "Lights",
-   "price": "From $29",
-   "note": "Christmas light maze at Santa Anita Park, Nov 20-Dec 27.",
-   "sourceUrl": "https://festiveoutings.com/browse?region=los-angeles"
-  },
-  {
-   "bucket": "today",
-   "title": "Enchanted Forest of Light",
-   "date": "2026-12-23",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "5:30 PM",
-   "endTime": "10:00 PM",
-   "venue": "Descanso Gardens, La Cañada Flintridge",
-   "city": "Los Angeles",
-   "category": "Lights",
-   "price": "Tickets",
-   "note": "Evening illuminated garden walk, Nov 22-Jan 9.",
-   "sourceUrl": "https://festiveoutings.com/browse?region=los-angeles"
-  },
-  {
-   "bucket": "today",
-   "title": "L.A. Zoo Lights",
-   "date": "2026-12-23",
-   "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周五",
    "startTime": "6:00 PM",
-   "endTime": "10:00 PM",
-   "venue": "Los Angeles Zoo, 5333 Zoo Dr, Los Angeles",
+   "endTime": "9:00 PM",
+   "venue": "Sherman Oaks",
    "city": "Los Angeles",
    "category": "Lights",
-   "price": "From $19",
-   "note": "Holiday light walk Dec 21-23, 6-10 PM; free parking.",
-   "sourceUrl": "https://danielleducketthomes.com/2026/12/21/22-things-to-do-with-kids-over-winter-break-in-los-angeles-the-valley-2026"
+   "price": "Free",
+   "note": "Long-running synchronized holiday lights show, open Christmas Day 6-9 PM, weather permitting.",
+   "sourceUrl": "https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/"
   }
  ],
  "events": [
@@ -177,67 +177,67 @@
  ],
  "weather": {
   "current": {
-   "temp": 61,
-   "feelsLike": 61,
-   "high": 62,
-   "low": 41,
+   "temp": 58,
+   "feelsLike": 55,
+   "high": 66,
+   "low": 42,
    "description": "Clear",
-   "precipChance": 0,
-   "humidity": 25,
-   "wind": "3 mph",
-   "uvIndex": null,
-   "airQualityIndex": 43,
-   "airQualityDescription": "Good"
+   "precipChance": 1,
+   "humidity": 64,
+   "wind": "4 mph",
+   "uvIndex": 4,
+   "airQualityIndex": 76,
+   "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-23",
-   "high": 62,
-   "low": 41,
-   "precipChance": 0,
-   "summary": "Sunny. Highs around 62 and lows around 41."
+   "date": "2026-12-25",
+   "high": 66,
+   "low": 42,
+   "precipChance": 1,
+   "summary": "Overcast. Highs around 66 and lows around 42."
   },
   "daily": [
    {
-    "date": "2026-12-23",
-    "high": 62,
-    "low": 41,
-    "precipChance": 0
-   },
-   {
-    "date": "2026-12-24",
-    "high": 65,
-    "low": 43,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-25",
-    "high": 67,
-    "low": 48,
-    "precipChance": 2
+    "high": 66,
+    "low": 42,
+    "precipChance": 1
    },
    {
     "date": "2026-12-26",
     "high": 71,
-    "low": 49,
-    "precipChance": 3
-   },
-   {
-    "date": "2026-12-27",
-    "high": 73,
-    "low": 49,
+    "low": 47,
     "precipChance": 0
    },
    {
+    "date": "2026-12-27",
+    "high": 72,
+    "low": 48,
+    "precipChance": 1
+   },
+   {
     "date": "2026-12-28",
-    "high": 71,
-    "low": 50,
-    "precipChance": 58
+    "high": 68,
+    "low": 58,
+    "precipChance": 41
    },
    {
     "date": "2026-12-29",
-    "high": 66,
-    "low": 51,
-    "precipChance": 30
+    "high": 63,
+    "low": 55,
+    "precipChance": 44
+   },
+   {
+    "date": "2026-12-30",
+    "high": 61,
+    "low": 57,
+    "precipChance": 83
+   },
+   {
+    "date": "2026-12-31",
+    "high": 61,
+    "low": 55,
+    "precipChance": 81
    }
   ],
   "weekend": [
@@ -245,24 +245,24 @@
     "date": "2026-12-26",
     "day": "sat",
     "high": 71,
-    "low": 49,
-    "precipChance": 3,
-    "summary": "Sunny. Highs around 71 and lows around 49.",
-    "wind": "0 mph",
+    "low": 47,
+    "precipChance": 0,
+    "summary": "Mainly sunny. Highs around 71 and lows around 47.",
+    "wind": "8 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 73,
-    "low": 49,
-    "precipChance": 0,
-    "summary": "Sunny. Highs around 73 and lows around 49.",
-    "wind": "0 mph",
+    "high": 72,
+    "low": 48,
+    "precipChance": 1,
+    "summary": "Clear skies. Highs around 72 and lows around 48.",
+    "wind": "7 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-24T01:47:03.899425Z",
+  "fetchedAt": "2026-12-26T01:39:41.274547Z",
   "location": "Los Angeles, CA"
  }
 }
