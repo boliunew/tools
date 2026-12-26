@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>🌍 此刻 · 世界时光地图</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+:root{--ink:#23434f;--soft:#6c8790;--paper:#fbfdfc;--sea:#cfe3e6;--leaf:#3f8f7d;--sun:#f0a63a;--serif:"Noto Serif SC","Songti SC",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;font-family:system-ui,"PingFang SC",sans-serif;color:var(--ink)}
+#map{position:absolute;inset:0;background:var(--sea)}
+.top{position:absolute;z-index:1000;left:12px;right:12px;top:calc(10px + env(safe-area-inset-top));display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.pill{pointer-events:auto;background:var(--paper);border:1px solid #d5e5e3;border-radius:999px;padding:8px 14px;font:700 14px var(--serif);color:var(--ink);box-shadow:0 4px 14px #23434f22}
+button.pill{cursor:pointer}
+.aim{position:absolute;z-index:900;left:50%;top:50%;width:26px;height:26px;margin:-13px;border:2px solid var(--leaf);border-radius:50%;pointer-events:none}
+.aim:after{content:"";position:absolute;left:8px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--leaf)}
+.card{position:absolute;z-index:1000;left:12px;right:12px;bottom:calc(22px + env(safe-area-inset-bottom));max-width:440px;margin:auto;background:var(--paper);border-radius:6px 22px 6px 22px;padding:14px 18px;box-shadow:0 10px 30px #23434f2e;border-top:4px solid var(--leaf)}
+.where{font:700 17px var(--serif)}
+.sub{font-size:12px;color:var(--soft);margin-top:2px}
+.row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:8px;gap:10px}
+.time{font:500 42px/1 var(--serif);font-variant-numeric:tabular-nums}
+.wx{text-align:right;font-size:13px;color:var(--soft)}
+.wx b{display:block;font:700 26px var(--serif);color:var(--ink)}
+.days{display:flex;margin-top:10px;border-top:1px dashed #cfe0de;padding-top:8px;text-align:center;font-size:12px}
+.days div{flex:1}.days i{display:block;font-style:normal;font-size:20px}
+.city{white-space:nowrap;transform:translate(-50%,-50%);display:inline-block;background:#fbfdfcee;border-radius:12px;padding:3px 9px;font-size:12px;line-height:1.35;box-shadow:0 2px 8px #23434f2b;text-align:center;color:var(--ink)}
+.city b{font-family:var(--serif)}
+.city.night{background:#2c4658ee;color:#eef5f7}
+.leaflet-div-icon{background:none;border:0}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="aim"></div>
+<div class="top">
+  <span class="pill">🌍 此刻</span>
+  <span>
+    <button class="pill" id="unit">🌡️ °F</button>
+    <button class="pill" id="me">📍 我这里</button>
+  </span>
+</div>
+<div class="card">
+  <div class="where" id="where">拖动地图看看</div>
+  <div class="sub" id="sub"></div>
+  <div class="row"><div class="time" id="time">--:--</div><div class="wx" id="wx">正在看天色…</div></div>
+  <div class="days" id="days"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const C=`北京,39.9,116.4;伦敦,51.5,-0.12;纽约,40.71,-74;洛杉矶,34.05,-118.24;东京,35.68,139.7;悉尼,-33.87,151.2;迪拜,25.2,55.27;莫斯科,55.75,37.62;圣保罗,-23.55,-46.63;开罗,30.04,31.24;巴黎,48.86,2.35;新加坡,1.35,103.82;孟买,19.08,72.88;墨西哥城,19.43,-99.13;开普敦,-33.92,18.42;檀香山,21.31,-157.86;雷克雅未克,64.15,-21.94;上海,31.23,121.47;香港,22.32,114.17;首尔,37.57,126.98;曼谷,13.76,100.5;旧金山,37.77,-122.42;芝加哥,41.88,-87.63;多伦多,43.65,-79.38;温哥华,49.28,-123.12;安克雷奇,61.22,-149.9;利马,-12.05,-77.04;布宜诺斯艾利斯,-34.6,-58.38;内罗毕,-1.29,36.82;拉各斯,6.52,3.38;伊斯坦布尔,41.01,28.98;柏林,52.52,13.4;罗马,41.9,12.5;马德里,40.42,-3.7;德黑兰,35.69,51.39;德里,28.61,77.2;雅加达,-6.2,106.85;奥克兰,-36.85,174.76;成都,30.57,104.07;拉萨,29.65,91.1;乌鲁木齐,43.83,87.62;Upland,34.1,-117.65`
+.split(';').map(s=>{const [n,a,o]=s.split(',');return{n,lat:+a,lon:+o}});
+
+let unit='F';
+try{unit=localStorage.getItem('wm_unit')||'F'}catch(e){}
+const temp=c=>Math.round(unit==='F'?c*9/5+32:c)+'°';
+const WMO=(c,day)=>c===0?[day?'☀️':'🌙','晴']:c<=2?[day?'🌤️':'☁️','少云']:c===3?['☁️','阴']:c<=48?['🌫️','雾']:c<=57?['🌦️','毛毛雨']:c<=67?['🌧️','雨']:c<=77?['❄️','雪']:c<=82?['🌧️','阵雨']:c<=86?['🌨️','阵雪']:['⛈️','雷雨'];
+
+const map=L.map('map',{zoomControl:false,worldCopyJump:true,minZoom:2,maxZoom:10,maxBounds:[[-85,-100000],[85,100000]]}).setView([30,-110],3);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO · 天气 Open-Meteo'}).addTo(map);
+
+/* 昼夜分界：由太阳直射点推算 */
+const night=L.polygon([],{stroke:false,fillColor:'#1d3557',fillOpacity:.22,interactive:false}).addTo(map);
+function drawNight(){
+  const r=Math.PI/180,d=new Date(),doy=(d-Date.UTC(d.getUTCFullYear(),0,0))/864e5;
+  const dec=-23.44*Math.cos(2*Math.PI/365*(doy+10));
+  const sunLon=-15*(d.getUTCHours()+d.getUTCMinutes()/60-12);
+  const p=[];
+  for(let x=-540;x<=540;x+=3)p.push([Math.atan(-Math.cos((x-sunLon)*r)/Math.tan(dec*r))/r,x]);
+  const pole=dec>0?-90:90;
+  p.push([pole,540],[pole,-540]);
+  night.setLatLngs(p);
+}
+
+const zoneTime=(tz,o)=>new Intl.DateTimeFormat('zh-CN',Object.assign({timeZone:tz,hourCycle:'h23'},o)).format(new Date());
+const api=q=>fetch('https://api.open-meteo.com/v1/forecast?timezone=auto&'+q).then(r=>{if(!r.ok)throw 0;return r.json()});
+
+/* 城市气泡：重叠时只留靠前的 */
+const layer=L.layerGroup().addTo(map);
+function drawCities(){
+  layer.clearLayers();
+  const used=[],mid=map.getCenter().lng;
+  C.forEach(c=>{
+    const lon=c.lon+360*Math.round((mid-c.lon)/360),pt=map.latLngToContainerPoint([c.lat,lon]);
+    if(used.some(u=>Math.abs(u.x-pt.x)<88&&Math.abs(u.y-pt.y)<42))return;
+    used.push(pt);
+    let h=`<b>${c.n}</b>`;
+    if(c.w)h+=`<br>${WMO(c.w.weather_code,c.w.is_day)[0]} ${temp(c.w.temperature_2m)} ${zoneTime(c.tz,{hour:'2-digit',minute:'2-digit'})}`;
+    L.marker([c.lat,lon],{icon:L.divIcon({iconSize:[0,0],html:`<div class="city${c.w&&!c.w.is_day?' night':''}">${h}</div>`})})
+      .on('click',()=>map.flyTo([c.lat,lon],Math.max(map.getZoom(),5))).addTo(layer);
+  });
+}
+function loadCities(){
+  api(`latitude=${C.map(c=>c.lat)}&longitude=${C.map(c=>c.lon)}&current=temperature_2m,weather_code,is_day`)
+    .then(a=>{a.forEach((r,i)=>{C[i].w=r.current;C[i].tz=r.timezone});drawCities()}).catch(()=>{});
+}
+
+/* 中心点卡片 */
+let cur=null,seq=0,timer;
+function nearest(p){
+  let best,km=1e9;
+  C.forEach(c=>{const d=map.distance(p,[c.lat,c.lon])/1000;if(d<km){km=d;best=c}});
+  return km<50?best.n:`距${best.n}约 ${Math.round(km/10)*10} 公里`;
+}
+function loadCenter(){
+  const p=map.getCenter().wrap(),my=++seq;
+  api(`latitude=${p.lat.toFixed(3)}&longitude=${p.lng.toFixed(3)}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&forecast_days=4`)
+    .then(r=>{if(my===seq){cur=r;paint()}})
+    .catch(()=>{if(my===seq){cur=null;$('time').textContent='--:--';$('wx').textContent='天气没取到，再拖一下试试';$('days').innerHTML=''}});
+}
+function paint(){
+  if(!cur)return;
+  const c=cur.current,w=WMO(c.weather_code,c.is_day),d=cur.daily,off=cur.utc_offset_seconds/3600;
+  $('wx').innerHTML=`<b>${w[0]} ${temp(c.temperature_2m)}</b>${w[1]}，体感 ${temp(c.apparent_temperature)}<br>💨 ${Math.round(c.wind_speed_10m)} km/h`;
+  $('days').innerHTML=d.time.map((t,i)=>`<div>${i?t.slice(5).replace('-','/'):'今天'}<i>${WMO(d.weather_code[i],1)[0]}</i>${temp(d.temperature_2m_min[i])} / ${temp(d.temperature_2m_max[i])}</div>`).join('');
+  tick();
+}
+function tick(){
+  if(!cur)return;
+  const off=cur.utc_offset_seconds/3600,s=cur.daily.sunrise[0],e=cur.daily.sunset[0];
+  $('time').textContent=zoneTime(cur.timezone,{hour:'2-digit',minute:'2-digit'});
+  $('sub').textContent=`${zoneTime(cur.timezone,{month:'long',day:'numeric',weekday:'short'})}，UTC${off<0?'':'+'}${off}　🌅 ${s?s.slice(11):'--'}　🌇 ${e?e.slice(11):'--'}`;
+}
+
+map.on('move',()=>{$('where').textContent=nearest(map.getCenter().wrap())});
+map.on('moveend',()=>{drawCities();clearTimeout(timer);timer=setTimeout(loadCenter,500)});
+$('unit').textContent='🌡️ °'+unit;
+$('unit').onclick=()=>{unit=unit==='F'?'C':'F';try{localStorage.setItem('wm_unit',unit)}catch(e){}$('unit').textContent='🌡️ °'+unit;paint();drawCities()};
+$('me').onclick=()=>navigator.geolocation.getCurrentPosition(
+  p=>map.flyTo([p.coords.latitude,p.coords.longitude],7),
+  ()=>{$('where').textContent='没拿到定位，请在权限里打开位置'});
+
+drawNight();drawCities();loadCities();loadCenter();
+$('where').textContent=nearest(map.getCenter());
+setInterval(tick,1000);
+setInterval(()=>{drawNight();drawCities()},60000);
+setInterval(()=>{loadCities();loadCenter()},600000);
+</script>
+</body>
+</html>
