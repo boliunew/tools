@@ -1,86 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-26T05:55:44.563041Z",
+ "eventsUpdatedAt": "2026-12-26T11:55:56.383665Z",
  "ranges": {
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Christmas Together: Give, Share & Celebrate!",
-   "date": "2026-12-25",
-   "day": "today",
-   "dayLabel": "周五",
-   "startTime": "9:30 AM",
-   "endTime": null,
-   "venue": "Mantra Room, 410 E Santa Clara St",
-   "city": "San Jose",
-   "category": "Community",
-   "price": "Free",
-   "note": "Christmas Day volunteer service, kirtan, meditation and vegan feast; free entry.",
-   "sourceUrl": "https://namaste.community/events/christmas-together-give-share-celebrate-volunteer-kirtan-vegan-feast-mxcnl9wc"
-  },
-  {
-   "bucket": "today",
    "title": "Christmas in the Park",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "startTime": "12:00 PM",
    "endTime": "10:00 PM",
-   "venue": "Plaza de San Jose, Market St",
+   "venue": "Plaza de San José",
    "city": "San Jose",
-   "category": "Lights",
+   "category": "Holiday",
    "price": "Free",
-   "note": "Free walk-through holiday displays downtown; open Christmas Day noon-10 PM.",
+   "note": "Free downtown holiday displays and decorated trees, open today noon to 10 pm.",
    "sourceUrl": "https://festiveoutings.com/events/christmas-in-the-park-san-jose"
   },
   {
    "bucket": "today",
-   "title": "Christmas Day Buffet Dinner",
-   "date": "2026-12-25",
+   "title": "Winter Wonderland",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "4:30 PM",
-   "endTime": "7:00 PM",
-   "venue": "San Jose Marriott, 301 S Market St",
+   "dayLabel": "周六",
+   "startTime": "12:00 PM",
+   "endTime": "11:00 PM",
+   "venue": "Paseo de San Antonio, Downtown San Jose",
    "city": "San Jose",
-   "category": "Food",
-   "price": "$115",
-   "note": "Christmas Day buffet dinner at San Jose Marriott.",
-   "sourceUrl": "https://web.vibemap.com/event/christmas-day-buffet-dinner"
+   "category": "Holiday",
+   "price": "Free admission",
+   "note": "Downtown holiday carnival with rides, s'mores and live music; noon to 11 pm on Dec 26.",
+   "sourceUrl": "https://www.thesanjoseblog.com/2026/12/winter-wonderland-runs-through-jan-3-in.html"
   },
   {
    "bucket": "today",
-   "title": "San Jose Holiday Lights",
-   "date": "2026-12-25",
+   "title": "The San Jose Nutcracker",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "4:30 PM",
-   "endTime": "10:30 PM",
-   "venue": "Discovery Meadow",
-   "city": "San Jose",
-   "category": "Lights",
-   "price": "Tickets",
-   "note": "Lantern light festival at Discovery Meadow on Christmas Day.",
-   "sourceUrl": "https://madeinsanjose.com/events/christmas-day-at-san-jose-s-christmas-in-the-park-2026-12-25"
-  },
-  {
-   "bucket": "today",
-   "title": "Frosty's Christmas Bar - San Jose",
-   "date": "2026-12-25",
-   "day": "today",
-   "dayLabel": "周五",
-   "startTime": "7:45 PM",
+   "dayLabel": "周六",
+   "startTime": "2:00 PM",
    "endTime": null,
-   "venue": "The Continental Bar - Lounge and Patio, 349 S 1st St",
+   "venue": "California Theatre",
    "city": "San Jose",
-   "category": "Nightlife",
-   "price": "Tickets",
-   "note": "21+ holiday pop-up bar on Christmas night.",
-   "sourceUrl": "https://bravemeet.com/cities/san-jose/events/frosty-s-christmas-bar-san-jose-ca-2026-12-25-LvZ18QRbSnQwqAGr7XS59"
+   "category": "Ballet",
+   "price": "$34 to $129",
+   "note": "New Ballet with Symphony San Jose live; also a 7:00 PM performance today.",
+   "sourceUrl": "https://www.sfcv.org/events/symphony-san-jose/symphony-san-jose-and-new-ballet-present-san-jose-nutcracker-december-19"
+  },
+  {
+   "bucket": "today",
+   "title": "Santana Row Snow Showers",
+   "date": "2026-12-26",
+   "day": "today",
+   "dayLabel": "周六",
+   "startTime": "6:00 PM",
+   "endTime": "8:00 PM",
+   "venue": "Santana Row",
+   "city": "San Jose",
+   "category": "Holiday",
+   "price": null,
+   "note": "Snow showers and holiday tunes every 30 minutes on Santana Row.",
+   "sourceUrl": "https://madeinsanjose.com/events/santana-row-snow-showers-2026-12-26"
+  },
+  {
+   "bucket": "today",
+   "title": "San Jose Sharks vs. Vegas Golden Knights",
+   "date": "2026-12-26",
+   "day": "today",
+   "dayLabel": "周六",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "SAP Center at San Jose",
+   "city": "San Jose",
+   "category": "Sports",
+   "price": null,
+   "note": "NHL regular-season game at SAP Center, 7 p.m. PT puck drop.",
+   "sourceUrl": "https://www.nhl.com/goldenknights/news/morning-skate-report-dec-26-2026"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 53,
-   "feelsLike": 53,
-   "high": 61,
+   "temp": 50,
+   "feelsLike": 44,
+   "high": 59,
    "low": 46,
-   "description": "Mostly Cloudy then Light Rain Likely",
-   "precipChance": 59,
-   "humidity": 69,
+   "description": "Overcast",
+   "precipChance": 100,
+   "humidity": 76,
    "wind": "10 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 34,
+   "uvIndex": 0,
+   "airQualityIndex": 24,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-25",
-   "high": 61,
+   "date": "2026-12-26",
+   "high": 59,
    "low": 46,
-   "precipChance": 59,
-   "summary": "Mostly Cloudy then Light Rain Likely. Highs around 61 and lows around 46."
+   "precipChance": 100,
+   "summary": "Rain. Highs around 59 and lows around 46."
   },
   "daily": [
    {
-    "date": "2026-12-25",
-    "high": 61,
-    "low": 46,
-    "precipChance": 59
-   },
-   {
     "date": "2026-12-26",
-    "high": 60,
-    "low": 37,
+    "high": 59,
+    "low": 46,
     "precipChance": 100
    },
    {
     "date": "2026-12-27",
-    "high": 63,
-    "low": 44,
+    "high": 58,
+    "low": 42,
     "precipChance": 0
    },
    {
     "date": "2026-12-28",
-    "high": 60,
-    "low": 40,
-    "precipChance": 97
+    "high": 58,
+    "low": 46,
+    "precipChance": 98
    },
    {
     "date": "2026-12-29",
-    "high": 58,
-    "low": 47,
-    "precipChance": 97
+    "high": 57,
+    "low": 46,
+    "precipChance": 93
    },
    {
     "date": "2026-12-30",
-    "high": 61,
-    "low": 45,
-    "precipChance": 100
+    "high": 59,
+    "low": 52,
+    "precipChance": 99
    },
    {
     "date": "2026-12-31",
-    "high": 58,
-    "low": 40,
-    "precipChance": 93
+    "high": 55,
+    "low": 48,
+    "precipChance": 96
+   },
+   {
+    "date": "2027-01-01",
+    "high": 56,
+    "low": 48,
+    "precipChance": 75
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 60,
-    "low": 37,
+    "high": 59,
+    "low": 46,
     "precipChance": 100,
-    "summary": "Showers And Thunderstorms. Highs around 60 and lows around 37.",
-    "wind": "3 mph",
+    "summary": "Rain. Highs around 59 and lows around 46.",
+    "wind": "16 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 63,
-    "low": 44,
+    "high": 58,
+    "low": 42,
     "precipChance": 0,
-    "summary": "Patchy Frost then Sunny. Highs around 63 and lows around 44.",
-    "wind": "3 mph",
+    "summary": "Overcast. Highs around 58 and lows around 42.",
+    "wind": "5 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-26T05:53:38.428808Z",
+  "fetchedAt": "2026-12-26T11:53:12.417728Z",
   "location": "San Jose, CA"
  }
 }

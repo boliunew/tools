@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-26T05:55:44.563657Z",
+ "eventsUpdatedAt": "2026-12-26T11:55:56.384248Z",
  "ranges": {
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "sat": "2026-12-26",
   "sun": "2026-12-27"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Jingle All the Way Christmas Day 5K & 10K",
-   "date": "2026-12-25",
+   "title": "Disney Presents The Lion King (Touring)",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "7:00 AM",
-   "endTime": null,
-   "venue": "Long Beach shoreline",
+   "dayLabel": "周六",
+   "startTime": "1:00 PM",
+   "endTime": "3:30 PM",
+   "venue": "Hollywood Pantages Theatre",
    "city": "Los Angeles",
-   "category": "Sports",
-   "price": "From $49.75",
-   "note": "Christmas morning 5K/10K/half marathon in Long Beach with holiday medal and costume contest.",
-   "sourceUrl": "https://otbla.com/tags/christmas/"
+   "category": "Theatre",
+   "price": "From $117",
+   "note": "Matinee performance; an evening show is also listed at 7:30 PM.",
+   "sourceUrl": "https://the-lion-king.pantagestickets.net/2026-12-26/"
   },
   {
    "bucket": "today",
-   "title": "Ritz-Carlton Christmas Day Brunch at Sendero",
-   "date": "2026-12-25",
+   "title": "Los Angeles Ballet Presents The Nutcracker",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "11:00 AM",
-   "endTime": null,
-   "venue": "Sendero, Downtown LA",
-   "city": "Los Angeles",
-   "category": "Food",
-   "price": "Tickets",
-   "note": "Christmas Day brunch 24 floors above Downtown LA.",
-   "sourceUrl": "https://otbla.com/tags/christmas/"
-  },
-  {
-   "bucket": "today",
-   "title": "Los Angeles Lakers vs. Philadelphia 76ers",
-   "date": "2026-12-25",
-   "day": "today",
-   "dayLabel": "周五",
+   "dayLabel": "周六",
    "startTime": "2:00 PM",
+   "endTime": null,
+   "venue": "Dolby Theatre",
+   "city": "Los Angeles",
+   "category": "Ballet",
+   "price": null,
+   "note": "Sensory-friendly matinee with live orchestra; another performance at 7:30 PM.",
+   "sourceUrl": "https://www.dolbytheatre.com/events/details/the_nutcracker_8"
+  },
+  {
+   "bucket": "today",
+   "title": "Los Angeles Kings vs. Utah Mammoth",
+   "date": "2026-12-26",
+   "day": "today",
+   "dayLabel": "周六",
+   "startTime": "7:00 PM",
    "endTime": null,
    "venue": "Crypto.com Arena",
    "city": "Los Angeles",
    "category": "Sports",
-   "price": "Tickets",
-   "note": "Lakers Christmas Day game, 2 PM tip-off vs the 76ers.",
-   "sourceUrl": "https://whosly.app/events/los-angeles/christmas"
+   "price": "From $59",
+   "note": "NHL home game in downtown Los Angeles.",
+   "sourceUrl": "https://www.ticketslosangeles.org/los-angeles-kings/2026-12-26/"
   },
   {
    "bucket": "today",
-   "title": "Duck Soup and The Cocoanuts double feature",
-   "date": "2026-12-25",
+   "title": "Macy Gray",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "2:00 PM",
+   "dayLabel": "周六",
+   "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "New Beverly Cinema, 7165 Beverly Blvd",
+   "venue": "Blue Note Los Angeles",
    "city": "Los Angeles",
-   "category": "Film",
-   "price": "$14",
-   "note": "Marx Brothers Christmas Day double feature, also 3:40 PM; $14 general, $10 seniors/children.",
-   "sourceUrl": "https://www.stevengolus.com/la"
+   "category": "Music",
+   "price": "$84.13",
+   "note": "Early show; a late show is also listed at 9:30 PM.",
+   "sourceUrl": "https://restless.net/event/macy-gray-night-1-early-show/"
   },
   {
    "bucket": "today",
-   "title": "Lights on Display (Sherman Oaks)",
-   "date": "2026-12-25",
+   "title": "LA Clippers vs. Memphis Grizzlies",
+   "date": "2026-12-26",
    "day": "today",
-   "dayLabel": "周五",
-   "startTime": "6:00 PM",
-   "endTime": "9:00 PM",
-   "venue": "Sherman Oaks",
+   "dayLabel": "周六",
+   "startTime": "7:30 PM",
+   "endTime": null,
+   "venue": "Intuit Dome",
    "city": "Los Angeles",
-   "category": "Lights",
-   "price": "Free",
-   "note": "Long-running synchronized holiday lights show, open Christmas Day 6-9 PM, weather permitting.",
-   "sourceUrl": "https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/"
+   "category": "Sports",
+   "price": "From $33",
+   "note": "NBA game at Intuit Dome in Inglewood, near Los Angeles.",
+   "sourceUrl": "https://www.ticketslosangeles.org/los-angeles-clippers/2026-12-26/"
   }
  ],
  "events": [
@@ -177,92 +177,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 51,
-   "feelsLike": 51,
-   "high": 66,
-   "low": 46,
-   "description": "Mostly Clear",
-   "precipChance": 1,
-   "humidity": 84,
-   "wind": "1 mph",
+   "temp": 48,
+   "feelsLike": 43,
+   "high": 73,
+   "low": 47,
+   "description": "Clear",
+   "precipChance": 0,
+   "humidity": 73,
+   "wind": "6 mph",
    "uvIndex": 4,
-   "airQualityIndex": 76,
+   "airQualityIndex": 74,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-25",
-   "high": 66,
-   "low": 46,
-   "precipChance": 1,
-   "summary": "Mostly Clear. Highs around 66 and lows around 46."
+   "date": "2026-12-26",
+   "high": 73,
+   "low": 47,
+   "precipChance": 0,
+   "summary": "Mainly sunny. Highs around 73 and lows around 47."
   },
   "daily": [
    {
-    "date": "2026-12-25",
-    "high": 66,
-    "low": 46,
-    "precipChance": 1
-   },
-   {
     "date": "2026-12-26",
-    "high": 68,
-    "low": 48,
-    "precipChance": 1
+    "high": 73,
+    "low": 47,
+    "precipChance": 0
    },
    {
     "date": "2026-12-27",
-    "high": 75,
-    "low": 48,
+    "high": 72,
+    "low": 47,
     "precipChance": 0
    },
    {
     "date": "2026-12-28",
-    "high": 72,
-    "low": 52,
-    "precipChance": 31
+    "high": 68,
+    "low": 58,
+    "precipChance": 57
    },
    {
     "date": "2026-12-29",
-    "high": 64,
-    "low": 52,
-    "precipChance": 36
+    "high": 62,
+    "low": 54,
+    "precipChance": 57
    },
    {
     "date": "2026-12-30",
-    "high": 64,
-    "low": 54,
-    "precipChance": 91
+    "high": 61,
+    "low": 57,
+    "precipChance": 84
    },
    {
     "date": "2026-12-31",
-    "high": 65,
-    "low": 51,
-    "precipChance": 90
+    "high": 62,
+    "low": 58,
+    "precipChance": 87
+   },
+   {
+    "date": "2027-01-01",
+    "high": 58,
+    "low": 54,
+    "precipChance": 82
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 68,
-    "low": 48,
-    "precipChance": 1,
-    "summary": "Sunny. Highs around 68 and lows around 48.",
-    "wind": "0 mph",
+    "high": 73,
+    "low": 47,
+    "precipChance": 0,
+    "summary": "Mainly sunny. Highs around 73 and lows around 47.",
+    "wind": "7 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 75,
-    "low": 48,
+    "high": 72,
+    "low": 47,
     "precipChance": 0,
-    "summary": "Sunny. Highs around 75 and lows around 48.",
-    "wind": "5 mph",
+    "summary": "Clear skies. Highs around 72 and lows around 47.",
+    "wind": "6 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-26T05:53:46.144519Z",
+  "fetchedAt": "2026-12-26T11:53:14.750223Z",
   "location": "Los Angeles, CA"
  }
 }
