@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-25T17:22:54Z",
- "date": "2026-12-25",
+ "generated": "2026-12-26T16:28:37Z",
+ "date": "2026-12-26",
  "engine": "edge",
- "total": 430.0,
- "short": 264.0,
+ "total": 423.5,
+ "short": 257.0,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612250921",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612260827",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月25日 星期五",
-   "dur": 12.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612250921",
+   "sub": "12月26日 星期六",
+   "dur": 9.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "周五了，坚持一下就周末了！今天是12月25日，星期五。欢迎收听你的通勤电台，想跳过哪段就按方向盘上的下一首。"
+     "t": "周末还出门，辛苦了。星期六，12月26日。通勤电台陪你上路，按下一首可以跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 阴天 60°/39°F",
-   "dur": 32.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612250921",
+   "sub": "Upland 晴 69°/41°F",
+   "dur": 32.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天阴天。早上7点出门大约华氏39度，4摄氏度，体感31度。傍晚5点下班大约华氏54度，12摄氏度，体感48度。白天最高60度，约16摄氏度；最低39度。基本不会下雨。白天空气质量中等，指数最高59。今天日落时间是傍晚4点47分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天晴。早上7点出门大约华氏43度，6摄氏度，体感37度。傍晚5点下班大约华氏60度，15摄氏度，体感52度。白天最高69度，约20摄氏度；最低41度。基本不会下雨。白天空气质量中等，指数最高61。今天日落时间是傍晚4点48分。提醒一下：早晚比较冷，多穿一件。"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "title": "📊 大盘",
    "sub": "谨慎",
    "dur": 30.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612250921",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +52,7 @@
    "title": "📈 股票池",
    "sub": "13 个候选",
    "dur": 55.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612250921",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
@@ -85,7 +85,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "今明两天清静",
    "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612250921",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
@@ -96,9 +96,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · BBC · NPR",
-   "dur": 88.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612250921",
+   "sub": "BBC · Al Jazeera · NPR",
+   "dur": 84.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +106,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：理查利森离开托特纳姆热刺队，加盟特拉布宗体育队，与萨拉赫联手。"
+     "t": "第1条，来自BBC，国际，难度B2。大意是：巴西南部养老院发生火灾，至少14名老人遇难。"
     },
     {
      "lang": "en",
-     "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah"
+     "t": "At least 14 elderly killed in retirement home fire in southern Brazil"
     },
     {
      "lang": "en",
-     "t": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season."
+     "t": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自BBC，国际，难度B2。大意是：随着孟加拉国被罢黜的领导人表示她随时可能回归，人们担心会发生暴力事件。"
+     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：新西兰野火摧毁 16 栋房屋，迫使数百人疏散。"
     },
     {
      "lang": "en",
-     "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
+     "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate"
     },
     {
      "lang": "en",
-     "t": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+     "t": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，科技，难度B2。大意是：研究发现，在受到压力时，人工智能聊天机器人会迅速放弃安全的医疗建议。"
+     "t": "第3条，来自NPR，综合，难度B1。大意是：重力还不够。斑点灯蛾的排泄系统需要一个弹射器。"
     },
     {
      "lang": "en",
-     "t": "AI chatbots quickly abandon safe medical advice when pushed, study finds"
+     "t": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult"
     },
     {
      "lang": "en",
-     "t": "Hundreds of millions of people turn to AI with medical questions."
+     "t": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "textbook · cansado",
-   "dur": 31.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612250921",
+   "sub": "breakfast · la piel",
+   "dur": 32.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +155,15 @@
     },
     {
      "lang": "en",
-     "t": "textbook"
+     "t": "breakfast"
     },
     {
      "lang": "zh",
-     "t": "意思是：教科书。拼写是："
+     "t": "意思是：早餐。拼写是："
     },
     {
      "lang": "en",
-     "t": "t, e, x, t, b, o, o, k"
+     "t": "b, r, e, a, k, f, a, s, t"
     },
     {
      "lang": "zh",
@@ -171,7 +171,7 @@
     },
     {
      "lang": "en",
-     "t": "textbook"
+     "t": "breakfast"
     },
     {
      "lang": "zh",
@@ -179,40 +179,48 @@
     },
     {
      "lang": "es",
-     "t": "cansado"
+     "t": "la piel"
     },
     {
      "lang": "zh",
-     "t": "意思是：累的。跟着读一遍。"
+     "t": "意思是：皮肤。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "cansado"
+     "t": "la piel"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "口头禅",
-   "dur": 11.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612250921",
+   "sub": "习语",
+   "dur": 21.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天是一句口头禅。"
+     "t": "每日一句，今天是一个地道习语。"
     },
     {
      "lang": "en",
-     "t": "Calm down"
+     "t": "on cloud nine"
     },
     {
      "lang": "zh",
-     "t": "意思是：冷静点"
+     "t": "意思是：心花怒放。开心得飘起来了。"
+    },
+    {
+     "lang": "zh",
+     "t": "例句："
     },
     {
      "lang": "en",
-     "t": "Calm down"
+     "t": "She was on cloud nine after winning the prize."
+    },
+    {
+     "lang": "zh",
+     "t": "她得奖后心花怒放。"
     }
    ],
    "opt": true
@@ -220,61 +228,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "给调度打电话",
-   "dur": 67.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612250921",
+   "sub": "对讲机用语",
+   "dur": 62.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：给调度打电话。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：对讲机用语。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "预约改到明天早上了。"
+     "t": "在路上了。"
     },
     {
      "lang": "en",
-     "t": "The appointment was moved to tomorrow morning."
+     "t": "On my way."
     },
     {
      "lang": "en",
-     "t": "The appointment was moved to tomorrow morning."
+     "t": "On my way."
     },
     {
      "lang": "zh",
-     "t": "能把详情发短信给我吗？"
+     "t": "我现在在闸口。"
     },
     {
      "lang": "en",
-     "t": "Can you text me the details?"
+     "t": "I'm at the gate now."
     },
     {
      "lang": "en",
-     "t": "Can you text me the details?"
+     "t": "I'm at the gate now."
     },
     {
      "lang": "zh",
-     "t": "这一票是哪个司机？"
+     "t": "五排需要帮忙。"
     },
     {
      "lang": "en",
-     "t": "Who's the driver on this one?"
+     "t": "Need a hand at row five."
     },
     {
      "lang": "en",
-     "t": "Who's the driver on this one?"
+     "t": "Need a hand at row five."
     },
     {
      "lang": "zh",
-     "t": "我马上回你电话。"
+     "t": "不对，那个柜子不在这。"
     },
     {
      "lang": "en",
-     "t": "Let me call you right back."
+     "t": "Negative, that container's not here."
     },
     {
      "lang": "en",
-     "t": "Let me call you right back."
+     "t": "Negative, that container's not here."
     },
     {
      "lang": "zh",
@@ -286,13 +294,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "定期看 App 权限",
-   "dur": 17.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612250921",
+   "sub": "车里什么都别露在外面",
+   "dur": 22.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：定期看 App 权限。谁在偷偷用你的位置和麦克风。做法：设置 → 安全与隐私 → 权限管理器；位置、麦克风、相机一个个看；不需要的改成「仅在使用时允许」或「不允许」。"
+     "t": "今日一招：车里什么都别露在外面。防砸窗偷东西。做法：包、电脑、购物袋，哪怕是空袋子都别放在座位上；要放后备箱就出发前放好，别到停车场再搬；充电线、手机支架也收起来，免得暗示车里有电子产品。"
     }
    ],
    "opt": true
@@ -300,13 +308,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1831 · 1990 · 2009",
-   "dur": 33.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612250921",
+   "sub": "1900 · 1943 · 2025",
+   "dur": 29.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1831年，浸礼宗传教士塞缪尔·夏普在牙买加发起了为期11天的奴隶起义，但最终被镇压。1990年，蒂姆·柏纳-李在CERN和罗伯特·卡里奥一起成功通过Internet实作了WorldWideWeb与NeXT服务器的第一次通讯。2009年，一场大火烧毁了朗福德19世纪的圣梅尔主教座堂，它被认为是爱尔兰中部地区的“旗舰大教堂”。"
+     "t": "历史上的今天。1900年，一队救援人员抵达苏格兰夫兰南群岛灯塔后，发现之前的救援人员全数失踪。1943年，第二次世界大战：在北角海战中，德国沙恩霍斯特号战舰在试图攻击北极船团时被击沉。2025年，以色列与索马里兰建立外交关系，成为首个承认该国的联合国会员国。"
     }
    ],
    "opt": true
@@ -314,21 +322,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "六月二十七日望湖楼醉书（其一）",
-   "dur": 35.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612250921",
+   "sub": "赠刘景文",
+   "dur": 31.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：六月二十七日望湖楼醉书（其一）。写于1072年，他35岁，在杭州。"
+     "t": "读一首苏轼：赠刘景文。写于1090年，他53岁，在杭州。"
     },
     {
      "lang": "zh",
-     "t": "黑云翻墨未遮山，白雨跳珠乱入船。卷地风来忽吹散，望湖楼下水如天。"
+     "t": "荷尽已无擎雨盖，菊残犹有傲霜枝。一年好景君须记，最是橙黄橘绿时。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：乌云像打翻的墨汁一样涌上来，还没把山遮住，白花花的雨点就像珍珠一样乱蹦着砸进船里。忽然一阵大风卷地而来，把云和雨全吹散了，望湖楼下的湖水平静得像天空一样。"
+     "t": "白话意思是：荷花谢了，连像伞一样的荷叶也没了；菊花虽然残了，枝干还傲然顶着寒霜。您一定要记住，一年里最好的风景，正是橙子黄、橘子绿的初冬时节。"
     }
    ],
    "opt": true
@@ -337,12 +345,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 6.1,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612250921",
+   "dur": 5.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612260827",
    "text": [
     {
      "lang": "zh",
-     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
+     "t": "好了，今天就播到这里。路上慢点开，注意安全！"
     }
    ]
   }
