@@ -1,6 +1,6 @@
 {
  "location": "Upland, CA（内陆帝国）",
- "eventsUpdatedAt": "2026-12-26T10:12:40.531Z",
+ "eventsUpdatedAt": "2026-12-27T04:01:08.126Z",
  "ranges": {
   "sat": "2026-12-26",
   "sun": "2026-12-27",
@@ -9,19 +9,19 @@
  "todayEvents": [
   {
    "bucket": "today",
-   "category": "Family",
-   "city": "Claremont",
+   "category": "Community",
+   "city": "Rancho Cucamonga",
    "date": "2026-12-26",
    "day": "today",
    "dayLabel": "周六",
    "endTime": null,
-   "id": 3663,
-   "note": "Free literacy program for babies and toddlers up to 18 months old; RSVP requested.",
-   "price": "Free",
-   "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-25-2026-january-2-2027-91874/",
-   "startTime": "10:15 AM",
-   "title": "Baby and Toddler Literacy Program",
-   "venue": "Claremont Helen Renwick Library, 208 N. Harvard Ave."
+   "id": 3703,
+   "note": "Registration at 11 AM, tournament starts at noon, with $500 in cash and prizes.",
+   "price": "$50 advance / $60 at the door",
+   "sourceUrl": "https://www.eventbrite.com/e/the-day-after-christmas-domino-tournament-dec-26-2026-tickets-2007783678029?aff=ebdssbcategorybrowse",
+   "startTime": "11:00 AM",
+   "title": "The Day After Christmas Domino Tournament",
+   "venue": "4th & Mill Sports Bar, 11260 Fourth Street"
   },
   {
    "bucket": "today",
@@ -31,13 +31,29 @@
    "day": "today",
    "dayLabel": "周六",
    "endTime": null,
-   "id": 3664,
+   "id": 3704,
    "note": "Saturday shows at 10:30 AM, 2:30 PM and 6:30 PM, with Olaf's Festive Preshow included.",
    "price": null,
    "sourceUrl": "https://cucamongaconnect.com/a/disney-on-ice-skates-into-ontarios-toyota-arena-for-nine-shows-over-christmas",
-   "startTime": "10:30 AM",
+   "startTime": "2:30 PM",
    "title": "Disney On Ice presents Jump In!",
    "venue": "Toyota Arena"
+  },
+  {
+   "bucket": "today",
+   "category": "Nightlife",
+   "city": "Rancho Cucamonga",
+   "date": "2026-12-26",
+   "day": "today",
+   "dayLabel": "周六",
+   "endTime": null,
+   "id": 3705,
+   "note": "Saturday night music and karaoke-style party at Kalaveras Rancho Cucamonga.",
+   "price": null,
+   "sourceUrl": "https://localevents.site/us/ca/rancho-cucamonga/",
+   "startTime": "8:30 PM",
+   "title": "Noche de Despecho",
+   "venue": "Kalaveras, 10276 Foothill Blvd."
   },
   {
    "bucket": "today",
@@ -47,24 +63,24 @@
    "day": "today",
    "dayLabel": "周六",
    "endTime": "2:00 PM",
-   "id": 3661,
-   "note": "Produce, bread, honey, seafood, coffee, preserves and craft booths in Historic Downtown Upland.",
+   "id": 3701,
+   "note": "Produce, bread, honey, coffee, prepared snacks and craft booths in Historic Downtown.",
    "price": "Free",
    "sourceUrl": "https://inlandempirenewsonline.com/upland-farmers-market-scheduled-for-saturday-after-christmas/",
    "startTime": "9:00 AM",
    "title": "Upland Farmers Market and Street Fair",
-   "venue": "Historic Downtown Upland, 217 E. A Street"
+   "venue": "217 E. A Street, Historic Downtown Upland"
   },
   {
    "bucket": "today",
-   "category": "Community",
+   "category": "Outdoors",
    "city": "Rancho Cucamonga",
    "date": "2026-12-26",
    "day": "today",
    "dayLabel": "周六",
    "endTime": "12:00 PM",
-   "id": 3662,
-   "note": "Children and families can volunteer at the garden on Saturday morning.",
+   "id": 3702,
+   "note": "Children and families can volunteer in the garden on Saturday morning.",
    "price": null,
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-25-2026-january-2-2027-91874/",
    "startTime": "9:00 AM",
@@ -75,14 +91,30 @@
  "events": [
   {
    "bucket": "weekend",
+   "category": "Food",
+   "city": "Rancho Cucamonga",
+   "date": "2026-12-27",
+   "day": "sun",
+   "dayLabel": "周日",
+   "endTime": "3:00 PM",
+   "id": 3707,
+   "note": "All-you-can-eat Mexican brunch buffet with a live DJ.",
+   "price": null,
+   "sourceUrl": "https://localevents.site/e/b4cd795f097a/",
+   "startTime": "10:00 AM",
+   "title": "Sunday Brunch Buffet + Live DJ",
+   "venue": "Kalaveras, 10276 Foothill Blvd."
+  },
+  {
+   "bucket": "weekend",
    "category": "Family",
    "city": "Ontario",
    "date": "2026-12-27",
    "day": "sun",
    "dayLabel": "周日",
    "endTime": null,
-   "id": 3668,
-   "note": "Sunday shows at 11:00 AM, 3:00 PM and 7:00 PM, with Olaf's Festive Preshow included.",
+   "id": 3708,
+   "note": "Sunday shows at 11 AM, 3 PM and 7 PM, with Olaf's Festive Preshow included.",
    "price": null,
    "sourceUrl": "https://cucamongaconnect.com/a/disney-on-ice-skates-into-ontarios-toyota-arena-for-nine-shows-over-christmas",
    "startTime": "11:00 AM",
@@ -97,7 +129,7 @@
    "day": "sun",
    "dayLabel": "周日",
    "endTime": "5:00 PM",
-   "id": 3669,
+   "id": 3709,
    "note": "Free concert series caps 2026 with Homero Chavez and Una Noche.",
    "price": "Free",
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-25-2026-january-2-2027-91874/",
@@ -107,19 +139,19 @@
   },
   {
    "bucket": "weekend",
-   "category": "Cars",
-   "city": "Pomona",
+   "category": "Community",
+   "city": "Montclair",
    "date": "2026-12-27",
    "day": "sun",
    "dayLabel": "周日",
-   "endTime": "8:00 PM",
-   "id": 3670,
-   "note": "Monthly Sunday cruise gathering in Downtown Pomona.",
-   "price": null,
-   "sourceUrl": "https://www.idrivesocal.com/events/sunday/",
+   "endTime": "6:30 PM",
+   "id": 3710,
+   "note": "In-person vision board party to set goals for the year ahead.",
+   "price": "$12.51",
+   "sourceUrl": "https://www.eventbrite.com/e/hair-farm-vision-board-party-2027-tickets-2006361055928?aff=ebdssbcategorybrowse",
    "startTime": "3:00 PM",
-   "title": "Cruising Downtown Pomona",
-   "venue": "490 E. 4th Street"
+   "title": "Hair Farm Vision Board Party 2027",
+   "venue": "5466 Moreno Street"
   },
   {
    "bucket": "weekend",
@@ -129,135 +161,103 @@
    "day": "sun",
    "dayLabel": "周日",
    "endTime": "1:00 PM",
-   "id": 3665,
+   "id": 3706,
    "note": "Sunday farmers and artisans market on Harvard Avenue in Claremont Village.",
    "price": null,
    "sourceUrl": "https://claremontcourier.com/latest-news/event-calendar-december-25-2026-january-2-2027-91874/",
    "startTime": "8:00 AM",
    "title": "Claremont Farmers and Artisans Market",
    "venue": "Harvard Avenue in the Village"
-  },
-  {
-   "bucket": "weekend",
-   "category": "Market",
-   "city": "Rancho Cucamonga",
-   "date": "2026-12-27",
-   "day": "sun",
-   "dayLabel": "周日",
-   "endTime": "1:00 PM",
-   "id": 3666,
-   "note": "Year-round Sunday certified farmers market on Foothill Boulevard.",
-   "price": null,
-   "sourceUrl": "https://www.patchworkave.com/farmers-markets/california/rancho-cucamonga",
-   "startTime": "9:00 AM",
-   "title": "Rancho Cucamonga Certified Farmers Market",
-   "venue": "8916 Foothill Blvd."
-  },
-  {
-   "bucket": "weekend",
-   "category": "Cars",
-   "city": "La Verne",
-   "date": "2026-12-27",
-   "day": "sun",
-   "dayLabel": "周日",
-   "endTime": "12:00 PM",
-   "id": 3667,
-   "note": "Sunday car gathering at Larios Meat Market in La Verne.",
-   "price": null,
-   "sourceUrl": "https://www.idrivesocal.com/events/sunday/",
-   "startTime": "9:00 AM",
-   "title": "Cars and Carne",
-   "venue": "Larios Meat Market, 1912 E. Arrow Hwy."
   }
  ],
  "weather": {
   "current": {
-   "temp": 43,
-   "feelsLike": 35,
-   "high": 69,
-   "low": 42,
+   "temp": 51,
+   "feelsLike": 44,
+   "high": 70,
+   "low": 40,
    "description": "Clear",
    "precipChance": 0,
-   "humidity": 45,
-   "wind": "7 mph",
+   "humidity": 43,
+   "wind": "6 mph",
    "uvIndex": 4,
-   "airQualityIndex": 62,
+   "airQualityIndex": 56,
    "airQualityDescription": "Moderate"
   },
   "today": {
    "date": "2026-12-26",
-   "high": 69,
-   "low": 42,
+   "high": 70,
+   "low": 40,
    "precipChance": 0,
-   "summary": "Clear skies. Highs around 69 and lows around 42."
+   "summary": "Clear skies. Highs around 70 and lows around 40."
   },
   "daily": [
    {
     "date": "2026-12-26",
-    "high": 69,
-    "low": 42,
+    "high": 70,
+    "low": 40,
     "precipChance": 0
    },
    {
     "date": "2026-12-27",
-    "high": 69,
-    "low": 45,
+    "high": 70,
+    "low": 48,
     "precipChance": 0
    },
    {
     "date": "2026-12-28",
-    "high": 66,
-    "low": 54,
-    "precipChance": 67
+    "high": 67,
+    "low": 50,
+    "precipChance": 83
    },
    {
     "date": "2026-12-29",
-    "high": 59,
-    "low": 51,
-    "precipChance": 67
+    "high": 57,
+    "low": 50,
+    "precipChance": 83
    },
    {
     "date": "2026-12-30",
-    "high": 57,
-    "low": 52,
-    "precipChance": 81
+    "high": 55,
+    "low": 51,
+    "precipChance": 87
    },
    {
     "date": "2026-12-31",
-    "high": 56,
-    "low": 53,
-    "precipChance": 84
+    "high": 57,
+    "low": 54,
+    "precipChance": 93
    },
    {
     "date": "2027-01-01",
     "high": 56,
-    "low": 50,
-    "precipChance": 81
+    "low": 47,
+    "precipChance": 93
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 69,
-    "low": 42,
+    "high": 70,
+    "low": 40,
     "precipChance": 0,
-    "summary": "Clear skies. Highs around 69 and lows around 42.",
-    "wind": "8 mph",
+    "summary": "Clear skies. Highs around 70 and lows around 40.",
+    "wind": "7 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 69,
-    "low": 45,
+    "high": 70,
+    "low": 48,
     "precipChance": 0,
-    "summary": "Clear skies. Highs around 69 and lows around 45.",
+    "summary": "Clear skies. Highs around 70 and lows around 48.",
     "wind": "7 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-26T11:53:54.105471Z",
+  "fetchedAt": "2026-12-27T05:53:20.198682Z",
   "location": "Upland, CA"
  }
 }

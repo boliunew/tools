@@ -1,6 +1,6 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-26T11:55:56.383665Z",
+ "eventsUpdatedAt": "2026-12-27T05:54:21.787180Z",
  "ranges": {
   "today": "2026-12-26",
   "sat": "2026-12-26",
@@ -193,66 +193,66 @@
  "weather": {
   "current": {
    "temp": 50,
-   "feelsLike": 44,
+   "feelsLike": 48,
    "high": 59,
-   "low": 46,
-   "description": "Overcast",
+   "low": 48,
+   "description": "Clear",
    "precipChance": 100,
-   "humidity": 76,
-   "wind": "10 mph",
-   "uvIndex": 0,
-   "airQualityIndex": 24,
+   "humidity": 95,
+   "wind": "5 mph",
+   "uvIndex": 1,
+   "airQualityIndex": 25,
    "airQualityDescription": "Good"
   },
   "today": {
    "date": "2026-12-26",
    "high": 59,
-   "low": 46,
+   "low": 48,
    "precipChance": 100,
-   "summary": "Rain. Highs around 59 and lows around 46."
+   "summary": "Light rain. Highs around 59 and lows around 48."
   },
   "daily": [
    {
     "date": "2026-12-26",
     "high": 59,
-    "low": 46,
+    "low": 48,
     "precipChance": 100
    },
    {
     "date": "2026-12-27",
-    "high": 58,
-    "low": 42,
+    "high": 61,
+    "low": 46,
     "precipChance": 0
    },
    {
     "date": "2026-12-28",
-    "high": 58,
-    "low": 46,
-    "precipChance": 98
+    "high": 56,
+    "low": 48,
+    "precipChance": 99
    },
    {
     "date": "2026-12-29",
-    "high": 57,
-    "low": 46,
-    "precipChance": 93
+    "high": 56,
+    "low": 47,
+    "precipChance": 98
    },
    {
     "date": "2026-12-30",
     "high": 59,
-    "low": 52,
-    "precipChance": 99
+    "low": 51,
+    "precipChance": 98
    },
    {
     "date": "2026-12-31",
-    "high": 55,
-    "low": 48,
-    "precipChance": 96
+    "high": 56,
+    "low": 51,
+    "precipChance": 92
    },
    {
     "date": "2027-01-01",
-    "high": 56,
-    "low": 48,
-    "precipChance": 75
+    "high": 52,
+    "low": 46,
+    "precipChance": 78
    }
   ],
   "weekend": [
@@ -260,24 +260,24 @@
     "date": "2026-12-26",
     "day": "sat",
     "high": 59,
-    "low": 46,
+    "low": 48,
     "precipChance": 100,
-    "summary": "Rain. Highs around 59 and lows around 46.",
-    "wind": "16 mph",
+    "summary": "Light rain. Highs around 59 and lows around 48.",
+    "wind": "15 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 58,
-    "low": 42,
+    "high": 61,
+    "low": 46,
     "precipChance": 0,
-    "summary": "Overcast. Highs around 58 and lows around 42.",
-    "wind": "5 mph",
+    "summary": "Foggy. Highs around 61 and lows around 46.",
+    "wind": "9 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-26T11:53:12.417728Z",
+  "fetchedAt": "2026-12-27T05:52:57.254242Z",
   "location": "San Jose, CA"
  }
 }

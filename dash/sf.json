@@ -1,6 +1,6 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-26T11:55:56.382788Z",
+ "eventsUpdatedAt": "2026-12-27T05:54:21.786160Z",
  "ranges": {
   "today": "2026-12-26",
   "sat": "2026-12-26",
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 54,
-   "feelsLike": 50,
-   "high": 60,
+   "temp": 49,
+   "feelsLike": 47,
+   "high": 58,
    "low": 48,
-   "description": "Overcast",
+   "description": "Clear",
    "precipChance": 100,
    "humidity": 85,
-   "wind": "10 mph",
+   "wind": "3 mph",
    "uvIndex": 1,
-   "airQualityIndex": 36,
+   "airQualityIndex": 39,
    "airQualityDescription": "Good"
   },
   "today": {
    "date": "2026-12-26",
-   "high": 60,
+   "high": 58,
    "low": 48,
    "precipChance": 100,
-   "summary": "Heavy rain. Highs around 60 and lows around 48."
+   "summary": "Heavy rain. Highs around 58 and lows around 48."
   },
   "daily": [
    {
     "date": "2026-12-26",
-    "high": 60,
+    "high": 58,
     "low": 48,
     "precipChance": 100
    },
    {
     "date": "2026-12-27",
-    "high": 55,
-    "low": 46,
-    "precipChance": 4
+    "high": 56,
+    "low": 45,
+    "precipChance": 0
    },
    {
     "date": "2026-12-28",
-    "high": 58,
+    "high": 54,
     "low": 50,
-    "precipChance": 99
+    "precipChance": 100
    },
    {
     "date": "2026-12-29",
-    "high": 58,
-    "low": 50,
-    "precipChance": 96
+    "high": 56,
+    "low": 51,
+    "precipChance": 100
    },
    {
     "date": "2026-12-30",
     "high": 59,
-    "low": 53,
-    "precipChance": 98
+    "low": 54,
+    "precipChance": 97
    },
    {
     "date": "2026-12-31",
-    "high": 57,
-    "low": 50,
-    "precipChance": 97
+    "high": 56,
+    "low": 51,
+    "precipChance": 95
    },
    {
     "date": "2027-01-01",
     "high": 54,
-    "low": 48,
-    "precipChance": 86
+    "low": 50,
+    "precipChance": 89
    }
   ],
   "weekend": [
    {
     "date": "2026-12-26",
     "day": "sat",
-    "high": 60,
+    "high": 58,
     "low": 48,
     "precipChance": 100,
-    "summary": "Heavy rain. Highs around 60 and lows around 48.",
-    "wind": "18 mph",
+    "summary": "Heavy rain. Highs around 58 and lows around 48.",
+    "wind": "14 mph",
     "hourly": []
    },
    {
     "date": "2026-12-27",
     "day": "sun",
-    "high": 55,
-    "low": 46,
-    "precipChance": 4,
-    "summary": "Overcast. Highs around 55 and lows around 46.",
-    "wind": "6 mph",
+    "high": 56,
+    "low": 45,
+    "precipChance": 0,
+    "summary": "Partly cloudy. Highs around 56 and lows around 45.",
+    "wind": "9 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-26T11:53:10.122291Z",
+  "fetchedAt": "2026-12-27T05:52:54.980916Z",
   "location": "San Francisco, CA"
  }
 }
