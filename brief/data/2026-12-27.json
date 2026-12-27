@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27T18:59:13Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "德国配音演员抗议Netflix AI合约",
+     "d": "今年初，数百名德国配音演员因担忧AI取代其声音而停工，后通过工会与Netflix达成新合约，要求对AI使用获得明确同意并支付版税。此事凸显AI在内容产业中的版权与劳动保护争议。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "宗教领袖警告AI人格化危害社会",
+     "d": "多位宗教及政治领袖在公开信中反对赋予人工智能人格，称其可能误导公众、操纵情感并破坏家庭关系。此举反映出对AI伦理治理及立法的广泛关注。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/24 周四 收盘：标普500 ETF（SPY）+0.79%，纳指100 ETF（QQQ）+0.53%",
+     "d": "大盘状态「谨慎」：大盘多空信号混杂，可以做，但要控制仓位、严格止损；VIX 恐慌指数 14.8；55% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：GNRC +6.4%、TPR +5.8%、LVS +4.0%；跌幅最大：TER -2.7%、CIEN -2.6%、MRVL -2.4%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。可选消费、信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "1/6 周三的重要财报：STZ（时间未定）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "以色列空袭导致黎巴嫩真主党高官死亡",
+     "d": "以色列军方称在黎巴嫩山地击毙真主党指挥官比拉尔·阿布·伊萨，随后在贝鲁特举行葬礼并引发抗议。此事件加剧了该地区紧张局势，可能导致更广泛的地区冲突升级。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "喀麦隆演唱会出现踩踏事故致21死",
+     "d": "在首都雅温得的Tiakola演唱会入口出现拥挤，导致至少21人死亡、31人受伤。事故凸显大型活动安全管理不足，对当地公共安全政策提出警示。",
+     "src": [
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "以色列亲内塔尼亚胡示威者与警察冲突",
+     "d": "前总理内塔尼亚胡支持者在特拉维夫街头封路、纵火并与警察激烈冲突，约100人被捕。示威反映新政府政治合法性争议，可能影响国内治安与政治稳定。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/world/israel-protest-netanyahu-anti-government-6738291"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "乌克兰警告俄方新年前大规模袭击",
+     "d": "泽连斯基称俄军将在新年前发动大规模袭击，已导致基辅供暖、电力和供水设施受损，至少三人死亡。此警告预示冲突在年末将进一步升级，对地区安全构成压力。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "以色列空袭致黎巴嫩真主党指挥官死亡",
+  "d": "该事件标志着以色列与真主党冲突升级，可能触发更广泛的中东军事对抗，直接影响全球能源供应和地区政治格局。"
+ },
+ "week": []
+}
