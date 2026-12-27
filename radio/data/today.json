@@ -1,36 +1,36 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-26T16:28:37Z",
- "date": "2026-12-26",
+ "generated": "2026-12-27T17:00:00Z",
+ "date": "2026-12-27",
  "engine": "edge",
- "total": 423.5,
- "short": 257.0,
+ "total": 479.9,
+ "short": 254.5,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612260827",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612270858",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月26日 星期六",
-   "dur": 9.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612260827",
+   "sub": "12月27日 星期日",
+   "dur": 10.6,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
-     "t": "周末还出门，辛苦了。星期六，12月26日。通勤电台陪你上路，按下一首可以跳段。"
+     "t": "周末还出门，辛苦了。12月27日，星期日，通勤电台准时上线。不想听的直接按下一首。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 晴 69°/41°F",
-   "dur": 32.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612260827",
+   "sub": "Upland 晴 71°/42°F",
+   "dur": 32.3,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天晴。早上7点出门大约华氏43度，6摄氏度，体感37度。傍晚5点下班大约华氏60度，15摄氏度，体感52度。白天最高69度，约20摄氏度；最低41度。基本不会下雨。白天空气质量中等，指数最高61。今天日落时间是傍晚4点48分。提醒一下：早晚比较冷，多穿一件。"
+     "t": "Upland今天晴。早上7点出门大约华氏42度，5摄氏度，体感35度。傍晚5点下班大约华氏62度，17摄氏度，体感55度。白天最高71度，约22摄氏度；最低42度。基本不会下雨。白天空气质量中等，指数最高51。今天日落时间是傍晚4点48分。提醒一下：早晚比较冷，多穿一件。"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "title": "📊 大盘",
    "sub": "谨慎",
    "dur": 30.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612260827",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
@@ -52,7 +52,7 @@
    "title": "📈 股票池",
    "sub": "13 个候选",
    "dur": 55.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612260827",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
@@ -85,7 +85,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "今明两天清静",
    "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612260827",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
@@ -96,9 +96,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "BBC · Al Jazeera · NPR",
-   "dur": 84.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612260827",
+   "sub": "BBC · NPR · Al Jazeera",
+   "dur": 82.5,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +106,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自BBC，国际，难度B2。大意是：巴西南部养老院发生火灾，至少14名老人遇难。"
+     "t": "第1条，来自BBC，科学，难度B2。大意是：远离数字屏幕是否能让生活更幸福？。"
     },
     {
      "lang": "en",
-     "t": "At least 14 elderly killed in retirement home fire in southern Brazil"
+     "t": "Can putting away digital screens make for a happier life?"
     },
     {
      "lang": "en",
-     "t": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+     "t": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
     },
     {
      "lang": "zh",
-     "t": "第2条，来自Al Jazeera，国际，难度B2。大意是：新西兰野火摧毁 16 栋房屋，迫使数百人疏散。"
+     "t": "第2条，来自NPR，综合，难度B2。大意是：数百万人在圣诞节后返乡，东北风暴可能扰乱出行。"
     },
     {
      "lang": "en",
-     "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate"
+     "t": "Nor'easter could disrupt travel as millions head home after Christmas"
     },
     {
      "lang": "en",
-     "t": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze."
+     "t": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自NPR，综合，难度B1。大意是：重力还不够。斑点灯蛾的排泄系统需要一个弹射器。"
+     "t": "第3条，来自Al Jazeera，国际，难度B2。大意是：尽管多纳鲁马出现重大失误，曼城仍击败纽卡斯尔，而布莱顿再次获胜。"
     },
     {
      "lang": "en",
-     "t": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult"
+     "t": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again"
     },
     {
      "lang": "en",
-     "t": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste."
+     "t": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "breakfast · la piel",
-   "dur": 32.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612260827",
+   "sub": "belong · necesitar",
+   "dur": 30.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +155,15 @@
     },
     {
      "lang": "en",
-     "t": "breakfast"
+     "t": "belong"
     },
     {
      "lang": "zh",
-     "t": "意思是：早餐。拼写是："
+     "t": "意思是：属于。拼写是："
     },
     {
      "lang": "en",
-     "t": "b, r, e, a, k, f, a, s, t"
+     "t": "b, e, l, o, n, g"
     },
     {
      "lang": "zh",
@@ -171,7 +171,7 @@
     },
     {
      "lang": "en",
-     "t": "breakfast"
+     "t": "belong"
     },
     {
      "lang": "zh",
@@ -179,15 +179,15 @@
     },
     {
      "lang": "es",
-     "t": "la piel"
+     "t": "necesitar"
     },
     {
      "lang": "zh",
-     "t": "意思是：皮肤。跟着读一遍。"
+     "t": "意思是：需要。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "la piel"
+     "t": "necesitar"
     }
    ]
   },
@@ -195,8 +195,8 @@
    "id": "quote",
    "title": "🎴 每日一句",
    "sub": "习语",
-   "dur": 21.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612260827",
+   "dur": 22.9,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
@@ -204,11 +204,11 @@
     },
     {
      "lang": "en",
-     "t": "on cloud nine"
+     "t": "the last straw"
     },
     {
      "lang": "zh",
-     "t": "意思是：心花怒放。开心得飘起来了。"
+     "t": "意思是：忍无可忍。让人终于受不了的最后一件事。"
     },
     {
      "lang": "zh",
@@ -216,11 +216,11 @@
     },
     {
      "lang": "en",
-     "t": "She was on cloud nine after winning the prize."
+     "t": "Losing my keys was the last straw."
     },
     {
      "lang": "zh",
-     "t": "她得奖后心花怒放。"
+     "t": "钥匙又丢了，这下我真忍无可忍了。"
     }
    ],
    "opt": true
@@ -228,61 +228,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "对讲机用语",
-   "dur": 62.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612260827",
+   "sub": "报柜号/拼字母",
+   "dur": 96.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：对讲机用语。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：报柜号/拼字母。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "在路上了。"
+     "t": "CSQU 305438-3"
     },
     {
      "lang": "en",
-     "t": "On my way."
+     "t": "C-S-Q-U, three zero five four three eight, three."
     },
     {
      "lang": "en",
-     "t": "On my way."
+     "t": "C-S-Q-U, three zero five four three eight, three."
     },
     {
      "lang": "zh",
-     "t": "我现在在闸口。"
+     "t": "MSCU 472190-6"
     },
     {
      "lang": "en",
-     "t": "I'm at the gate now."
+     "t": "M-S-C-U, four seven two one nine zero, six."
     },
     {
      "lang": "en",
-     "t": "I'm at the gate now."
+     "t": "M-S-C-U, four seven two one nine zero, six."
     },
     {
      "lang": "zh",
-     "t": "五排需要帮忙。"
+     "t": "TGHU 861527-2"
     },
     {
      "lang": "en",
-     "t": "Need a hand at row five."
+     "t": "T-G-H-U, eight six one five two seven, two."
     },
     {
      "lang": "en",
-     "t": "Need a hand at row five."
+     "t": "T-G-H-U, eight six one five two seven, two."
     },
     {
      "lang": "zh",
-     "t": "不对，那个柜子不在这。"
+     "t": "HLXU 612004-7"
     },
     {
      "lang": "en",
-     "t": "Negative, that container's not here."
+     "t": "H-L-X-U, six one two zero zero four, seven."
     },
     {
      "lang": "en",
-     "t": "Negative, that container's not here."
+     "t": "H-L-X-U, six one two zero zero four, seven."
     },
     {
      "lang": "zh",
@@ -294,13 +294,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "车里什么都别露在外面",
-   "dur": 22.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612260827",
+   "sub": "信用卡别刷太满：额度用到 30% 以下",
+   "dur": 28.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：车里什么都别露在外面。防砸窗偷东西。做法：包、电脑、购物袋，哪怕是空袋子都别放在座位上；要放后备箱就出发前放好，别到停车场再搬；充电线、手机支架也收起来，免得暗示车里有电子产品。"
+     "t": "今日一招：信用卡别刷太满：额度用到 30% 以下。额度使用率是信用分的第二大因素。做法：每张卡的账单金额最好低于额度的 30%，想要更高分就压到 10% 以下；大额消费可以在账单日之前先还一部分，让账单上的金额小一点；额度太低的话，用了一年左右可以在 App 里申请提额。"
     }
    ],
    "opt": true
@@ -308,13 +308,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1900 · 1943 · 2025",
-   "dur": 29.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612260827",
+   "sub": "1922 · 1991 · 2024",
+   "dur": 25.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1900年，一队救援人员抵达苏格兰夫兰南群岛灯塔后，发现之前的救援人员全数失踪。1943年，第二次世界大战：在北角海战中，德国沙恩霍斯特号战舰在试图攻击北极船团时被击沉。2025年，以色列与索马里兰建立外交关系，成为首个承认该国的联合国会员国。"
+     "t": "历史上的今天。1922年，大日本帝国海军开始为刚完工的凤翔号航空母舰进行测试航行，成为世界上第一艘专门用作搭载舰载机的航空母舰。1991年，俄罗斯在联合国正式取代苏联的席位。2024年，韩国代理总统兼总理韩悳洙遭国会弹劾。"
     }
    ],
    "opt": true
@@ -322,21 +322,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "赠刘景文",
-   "dur": 31.4,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612260827",
+   "sub": "和子由渑池怀旧",
+   "dur": 52.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：赠刘景文。写于1090年，他53岁，在杭州。"
+     "t": "读一首苏轼：和子由渑池怀旧。写于1061年，他24岁，在赴凤翔途中。"
     },
     {
      "lang": "zh",
-     "t": "荷尽已无擎雨盖，菊残犹有傲霜枝。一年好景君须记，最是橙黄橘绿时。"
+     "t": "人生到处知何似，应似飞鸿踏雪泥。泥上偶然留指爪，鸿飞那复计东西。老僧已死成新塔，坏壁无由见旧题。往日崎岖还记否，路长人困蹇驴嘶。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：荷花谢了，连像伞一样的荷叶也没了；菊花虽然残了，枝干还傲然顶着寒霜。您一定要记住，一年里最好的风景，正是橙子黄、橘子绿的初冬时节。"
+     "t": "白话意思是：人这一辈子四处奔波，像什么呢？就像大雁落在雪地上，偶然留下几个爪印，飞走之后，哪还管自己落在了东边还是西边。当年留宿的老和尚已经去世，变成了一座新塔；我们题诗的那面墙也坏了，旧诗再也看不到了。你还记得当年那段崎岖的路吗？路那么长，人那么累，跛脚的驴一路嘶叫。"
     }
    ],
    "opt": true
@@ -346,7 +346,7 @@
    "title": "👋 结束",
    "sub": "开车注意安全",
    "dur": 5.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612260827",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612270858",
    "text": [
     {
      "lang": "zh",
