@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-28T02:46:48.399523Z",
+ "eventsUpdatedAt": "2026-12-28T13:23:50.902005Z",
  "ranges": {
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Los Angeles Ballet's The Nutcracker",
-   "date": "2026-12-27",
+   "title": "Rose Parade Decorating Places",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "2:00 PM",
+   "dayLabel": "周一",
+   "startTime": "11:00 AM",
    "endTime": null,
-   "venue": "Dolby Theatre",
-   "city": "Los Angeles",
-   "category": "Dance",
+   "venue": "Rosemont Pavilion",
+   "city": "Pasadena",
+   "category": "Family",
    "price": "Tickets",
-   "note": "Final performance of LA Ballet's Nutcracker run.",
-   "sourceUrl": "https://whosly.app/events/los-angeles"
+   "note": "Watch Rose Parade floats being decorated ahead of New Year's Day.",
+   "sourceUrl": "https://otbla.com/events/arts-and-culture/"
   },
   {
    "bucket": "today",
-   "title": "The Lion King",
-   "date": "2026-12-27",
+   "title": "LA Kings Holiday Ice Festival",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "1:00 PM",
+   "dayLabel": "周一",
+   "startTime": "3:00 PM",
    "endTime": null,
-   "venue": "Hollywood Pantages Theatre",
+   "venue": "L.A. LIVE",
    "city": "Los Angeles",
-   "category": "Theatre",
+   "category": "Family",
    "price": "Tickets",
-   "note": "Disney's The Lion King touring production, also at 6:30 PM.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?ac_link=blog&page=19"
+   "note": "Outdoor ice skating and holiday village at L.A. LIVE.",
+   "sourceUrl": "https://www.fig.social/guides/los-angeles/big-ones-dec-28-2026"
   },
   {
    "bucket": "today",
-   "title": "Los Angeles Lakers vs. Memphis Grizzlies",
-   "date": "2026-12-27",
+   "title": "Enchanted Forest of Light",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "6:00 PM",
+   "dayLabel": "周一",
+   "startTime": "5:30 PM",
    "endTime": null,
-   "venue": "Crypto.com Arena",
-   "city": "Los Angeles",
-   "category": "Sports",
+   "venue": "Descanso Gardens",
+   "city": "La Cañada Flintridge",
+   "category": "Lights",
    "price": "Tickets",
-   "note": "Sunday NBA home game, Austin Reaves bobblehead night.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?ac_link=blog&page=19"
+   "note": "Nighttime light walk through Descanso Gardens with a laser show finale.",
+   "sourceUrl": "https://ontown.app/c/los-angeles-united-states/?when=week"
   },
   {
    "bucket": "today",
-   "title": "LA Clippers vs. Philadelphia 76ers",
-   "date": "2026-12-27",
+   "title": "Nikki Glaser at the Hollywood Improv",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "6:00 PM",
+   "dayLabel": "周一",
+   "startTime": "7:15 PM",
    "endTime": null,
-   "venue": "Intuit Dome",
-   "city": "Inglewood",
-   "category": "Sports",
+   "venue": "Hollywood Improv",
+   "city": "Los Angeles",
+   "category": "Comedy",
    "price": "Tickets",
-   "note": "Sunday NBA game at Intuit Dome.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?ac_link=blog&page=19"
+   "note": "Nikki Glaser on The Comedy Spotlight bill.",
+   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-28-to-jan-3-2027/"
   },
   {
    "bucket": "today",
-   "title": "Macy Gray",
-   "date": "2026-12-27",
+   "title": "John Mulaney: Mister Whatever",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "7:00 PM",
+   "dayLabel": "周一",
+   "startTime": "7:30 PM",
    "endTime": null,
-   "venue": "Blue Note Los Angeles",
+   "venue": "The Wiltern",
    "city": "Los Angeles",
-   "category": "Music",
+   "category": "Comedy",
    "price": "Tickets",
-   "note": "Sunday evening show at Blue Note LA.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?ac_link=blog&page=19"
+   "note": "John Mulaney ends the year with a run at the Wiltern; doors 6:30 PM.",
+   "sourceUrl": "https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-28-to-jan-3-2027/"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 64,
-   "feelsLike": 64,
-   "high": 74,
-   "low": 49,
-   "description": "Clear",
-   "precipChance": 0,
-   "humidity": 56,
-   "wind": "0 mph",
-   "uvIndex": 4,
-   "airQualityIndex": 72,
+   "temp": 50,
+   "feelsLike": 42,
+   "high": 70,
+   "low": 50,
+   "description": "Mainly clear",
+   "precipChance": 52,
+   "humidity": 40,
+   "wind": "8 mph",
+   "uvIndex": 3,
+   "airQualityIndex": 58,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-27",
-   "high": 74,
-   "low": 49,
-   "precipChance": 0,
-   "summary": "Mostly Clear. Lows around 49."
+   "date": "2026-12-28",
+   "high": 70,
+   "low": 50,
+   "precipChance": 52,
+   "summary": "Light drizzle. Highs around 70 and lows around 50."
   },
   "daily": [
    {
-    "date": "2026-12-27",
-    "high": 74,
-    "low": 49,
-    "precipChance": 0
-   },
-   {
     "date": "2026-12-28",
-    "high": 71,
+    "high": 70,
     "low": 50,
-    "precipChance": 57
+    "precipChance": 52
    },
    {
     "date": "2026-12-29",
-    "high": 62,
-    "low": 52,
-    "precipChance": 33
+    "high": 59,
+    "low": 50,
+    "precipChance": 66
    },
    {
     "date": "2026-12-30",
-    "high": 63,
-    "low": 54,
-    "precipChance": 97
+    "high": 59,
+    "low": 56,
+    "precipChance": 98
    },
    {
     "date": "2026-12-31",
-    "high": 65,
-    "low": 53,
-    "precipChance": 98
+    "high": 64,
+    "low": 58,
+    "precipChance": 96
    },
    {
     "date": "2027-01-01",
     "high": 62,
-    "low": 45,
-    "precipChance": 98
+    "low": 55,
+    "precipChance": 99
    },
    {
     "date": "2027-01-02",
+    "high": 61,
+    "low": 52,
+    "precipChance": 70
+   },
+   {
+    "date": "2027-01-03",
     "high": 62,
-    "low": 44,
-    "precipChance": 22
+    "low": 52,
+    "precipChance": 23
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 62,
-    "low": 44,
-    "precipChance": 22,
-    "summary": "Slight Chance Light Rain then Sunny. Highs around 62 and lows around 44.",
-    "wind": "5 mph",
+    "high": 61,
+    "low": 52,
+    "precipChance": 70,
+    "summary": "Light drizzle. Highs around 61 and lows around 52.",
+    "wind": "16 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 63,
-    "low": null,
-    "precipChance": 21,
-    "summary": "Mostly Sunny then Slight Chance Light Rain. Highs around 63.",
-    "wind": "0 mph",
+    "high": 62,
+    "low": 52,
+    "precipChance": 23,
+    "summary": "Overcast. Highs around 62 and lows around 52.",
+    "wind": "7 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-28T02:46:23.038585Z",
+  "fetchedAt": "2026-12-28T13:22:36.121775Z",
   "location": "Los Angeles, CA"
  }
 }

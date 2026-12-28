@@ -1,86 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-28T02:46:48.396605Z",
+ "eventsUpdatedAt": "2026-12-28T13:23:50.901315Z",
  "ranges": {
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Discover the Holidays",
-   "date": "2026-12-27",
+   "title": "Winter Celebrations at Children's Discovery Museum",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周一",
    "startTime": "9:30 AM",
    "endTime": "4:30 PM",
-   "venue": "Children's Discovery Museum",
+   "venue": "Children's Discovery Museum of San Jose",
    "city": "San Jose",
    "category": "Family",
    "price": "Tickets",
-   "note": "Indoor iceless skating rink and winter fun at the Purple Museum.",
-   "sourceUrl": "https://getout.social/sanjose/2026-12-27"
+   "note": "Holiday hours with an indoor iceless skating rink at the Purple Museum.",
+   "sourceUrl": "https://littlesweekly.com/bay-area/events/childrens-discovery-museum-of-san-jose/"
   },
   {
    "bucket": "today",
-   "title": "My Very First Nutcracker",
-   "date": "2026-12-27",
+   "title": "Christmas in the Park",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "11:00 AM",
-   "endTime": null,
-   "venue": "California Theatre",
+   "dayLabel": "周一",
+   "startTime": "12:00 PM",
+   "endTime": "9:00 PM",
+   "venue": "Plaza de San José",
    "city": "San Jose",
-   "category": "Dance",
-   "price": "Tickets",
-   "note": "One-act Nutcracker for young children and families.",
-   "sourceUrl": "https://getout.social/sanjose/2026-12-27"
+   "category": "Lights",
+   "price": "Free",
+   "note": "Downtown holiday displays and community-decorated trees; Mon-Thu hours noon-9pm.",
+   "sourceUrl": "https://festiveoutings.com/events/christmas-in-the-park-san-jose"
   },
   {
    "bucket": "today",
-   "title": "San Jose Sea Lions vs. New York Sirens",
-   "date": "2026-12-27",
+   "title": "Winter Wonderland San Jose",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "1:00 PM",
-   "endTime": null,
-   "venue": "SAP Center",
+   "dayLabel": "周一",
+   "startTime": "12:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "Paseo de San Antonio",
    "city": "San Jose",
-   "category": "Sports",
-   "price": "Tickets",
-   "note": "Sunday home game at SAP Center.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/san-jose"
+   "category": "Family",
+   "price": "Free",
+   "note": "Downtown holiday fair with Ferris wheel, carousel and gift fair beside Christmas in the Park.",
+   "sourceUrl": "https://www.vta.org/downtown-holidays"
   },
   {
    "bucket": "today",
-   "title": "Shen Yun Performing Arts",
-   "date": "2026-12-27",
+   "title": "San Jose Holiday Lights",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "2:00 PM",
-   "endTime": null,
-   "venue": "San Jose Center for the Performing Arts",
+   "dayLabel": "周一",
+   "startTime": "4:30 PM",
+   "endTime": "10:30 PM",
+   "venue": "Discovery Meadow",
    "city": "San Jose",
-   "category": "Dance",
+   "category": "Lights",
    "price": "Tickets",
-   "note": "Sunday afternoon Shen Yun performance.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/san-jose"
+   "note": "Walk-through lantern light displays at Discovery Meadow; last entry 10pm.",
+   "sourceUrl": "https://littlesweekly.com/san-jose/events/san-jose-holiday-lights-discovery-meadow/"
   },
   {
    "bucket": "today",
-   "title": "Eddie Griffin",
-   "date": "2026-12-27",
+   "title": "Chess Night at Market Beer Co.",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周一",
    "startTime": "6:00 PM",
-   "endTime": null,
-   "venue": "San Jose Improv",
+   "endTime": "9:00 PM",
+   "venue": "Market Beer Co.",
    "city": "San Jose",
-   "category": "Comedy",
-   "price": "Tickets",
-   "note": "Sunday stand-up show, second show at 8:30 PM.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/san-jose"
+   "category": "Community",
+   "price": "Free",
+   "note": "Monday chess night at Market Beer Co.",
+   "sourceUrl": "https://madeinsanjose.com/events/christmas-in-the-park-downtown-san-jose-2026-12-28"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 52,
-   "feelsLike": 52,
-   "high": 58,
-   "low": 44,
-   "description": "Mostly Clear",
-   "precipChance": 1,
-   "humidity": 87,
-   "wind": "3 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 37,
+   "temp": 49,
+   "feelsLike": 44,
+   "high": 59,
+   "low": 45,
+   "description": "Overcast",
+   "precipChance": 87,
+   "humidity": 85,
+   "wind": "7 mph",
+   "uvIndex": 2,
+   "airQualityIndex": 30,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-27",
-   "high": 58,
-   "low": 44,
-   "precipChance": 1,
-   "summary": "Partly Cloudy. Lows around 44."
+   "date": "2026-12-28",
+   "high": 59,
+   "low": 45,
+   "precipChance": 87,
+   "summary": "Heavy rain. Highs around 59 and lows around 45."
   },
   "daily": [
    {
-    "date": "2026-12-27",
-    "high": 58,
-    "low": 44,
-    "precipChance": 1
-   },
-   {
     "date": "2026-12-28",
-    "high": 60,
-    "low": 41,
-    "precipChance": 99
+    "high": 59,
+    "low": 45,
+    "precipChance": 87
    },
    {
     "date": "2026-12-29",
-    "high": 58,
-    "low": 47,
-    "precipChance": 100
+    "high": 59,
+    "low": 46,
+    "precipChance": 99
    },
    {
     "date": "2026-12-30",
-    "high": 61,
-    "low": 47,
-    "precipChance": 97
+    "high": 60,
+    "low": 56,
+    "precipChance": 96
    },
    {
     "date": "2026-12-31",
-    "high": 60,
-    "low": 42,
-    "precipChance": 98
+    "high": 56,
+    "low": 50,
+    "precipChance": 92
    },
    {
     "date": "2027-01-01",
-    "high": 57,
-    "low": 36,
-    "precipChance": 88
+    "high": 55,
+    "low": 48,
+    "precipChance": 87
    },
    {
     "date": "2027-01-02",
-    "high": 59,
-    "low": 38,
-    "precipChance": 20
+    "high": 56,
+    "low": 49,
+    "precipChance": 32
+   },
+   {
+    "date": "2027-01-03",
+    "high": 57,
+    "low": 50,
+    "precipChance": 77
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 59,
-    "low": 38,
-    "precipChance": 20,
-    "summary": "Slight Chance Light Rain. Highs around 59 and lows around 38.",
-    "wind": "5 mph",
+    "high": 56,
+    "low": 49,
+    "precipChance": 32,
+    "summary": "Light drizzle. Highs around 56 and lows around 49.",
+    "wind": "16 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 60,
-    "low": 43,
-    "precipChance": 78,
-    "summary": "Light Rain. Highs around 60.",
-    "wind": "8 mph",
+    "high": 57,
+    "low": 50,
+    "precipChance": 77,
+    "summary": "Showers. Highs around 57 and lows around 50.",
+    "wind": "11 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-28T02:46:15.807239Z",
+  "fetchedAt": "2026-12-28T13:22:33.966255Z",
   "location": "San Jose, CA"
  }
 }

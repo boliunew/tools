@@ -1,86 +1,86 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-28T02:46:48.393480Z",
+ "eventsUpdatedAt": "2026-12-28T13:23:50.900372Z",
  "ranges": {
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Fort Mason Center Farmers' Market",
-   "date": "2026-12-27",
+   "title": "Celebration: Kwanzaa 2026 — Ujima",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "9:30 AM",
-   "endTime": "1:30 PM",
-   "venue": "Fort Mason Center",
-   "city": "San Francisco",
-   "category": "Market",
-   "price": "Free",
-   "note": "Sunday farmers market with local produce and prepared foods.",
-   "sourceUrl": "https://eventguide.com/sanfrancisco/days/2026/12/27.htm"
-  },
-  {
-   "bucket": "today",
-   "title": "San Francisco Ballet: The Nutcracker",
-   "date": "2026-12-27",
-   "day": "today",
-   "dayLabel": "周日",
-   "startTime": "11:00 AM",
-   "endTime": null,
-   "venue": "War Memorial Opera House",
-   "city": "San Francisco",
-   "category": "Dance",
-   "price": "Tickets",
-   "note": "SF Ballet holiday Nutcracker, also at 4:00 PM.",
-   "sourceUrl": "https://www.sfstation.com/calendar/12-27-2026"
-  },
-  {
-   "bucket": "today",
-   "title": "The Outsiders",
-   "date": "2026-12-27",
-   "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周一",
    "startTime": "1:00 PM",
-   "endTime": null,
-   "venue": "Orpheum Theatre",
+   "endTime": "4:00 PM",
+   "venue": "Koret Auditorium, San Francisco Public Library",
    "city": "San Francisco",
-   "category": "Theatre",
-   "price": "Tickets",
-   "note": "Musical theatrical performance, also at 6:30 PM.",
-   "sourceUrl": "https://www.sfstation.com/calendar/12-27-2026"
+   "category": "Community",
+   "price": "Free",
+   "note": "Third day of Kwanzaa honoring Ujima, with live saxophone and a community feast.",
+   "sourceUrl": "https://www.sfcv.org/events/san-francisco-public-library/celebration-kwanzaa-2026-ujima"
+  },
+  {
+   "bucket": "today",
+   "title": "Film: Repeat Performance",
+   "date": "2026-12-28",
+   "day": "today",
+   "dayLabel": "周一",
+   "startTime": "3:00 PM",
+   "endTime": "4:45 PM",
+   "venue": "Golden Gate Valley Branch, San Francisco Public Library",
+   "city": "San Francisco",
+   "category": "Film",
+   "price": "Free",
+   "note": "Afternoon film screening at the Golden Gate Valley library branch.",
+   "sourceUrl": "https://theemberlist.com/bay-area/things-to-do"
   },
   {
    "bucket": "today",
    "title": "Lightscape at San Francisco Botanical Garden",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
+   "dayLabel": "周一",
    "startTime": "5:00 PM",
-   "endTime": "8:30 PM",
+   "endTime": "8:15 PM",
    "venue": "San Francisco Botanical Garden",
    "city": "San Francisco",
-   "category": "Holiday",
+   "category": "Lights",
    "price": "Tickets",
-   "note": "Evening illuminated garden trail.",
-   "sourceUrl": "https://www.sfstation.com/calendar/12-27-2026"
+   "note": "Nightly illuminated trail through the Botanical Garden, timed entry every 15 minutes.",
+   "sourceUrl": "https://gobayarea.com/events"
   },
   {
    "bucket": "today",
-   "title": "Golden State Warriors vs. Minnesota Timberwolves",
-   "date": "2026-12-27",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-28",
    "day": "today",
-   "dayLabel": "周日",
-   "startTime": "5:30 PM",
+   "dayLabel": "周一",
+   "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "Chase Center",
+   "venue": "Golden Gate Theatre",
    "city": "San Francisco",
-   "category": "Sports",
+   "category": "Comedy",
    "price": "Tickets",
-   "note": "Sunday NBA home game at Chase Center.",
-   "sourceUrl": "https://eventguide.com/sanfrancisco/days/2026/12/27.htm"
+   "note": "Holiday drag comedy show; doors 5:30 PM.",
+   "sourceUrl": "https://www.jinkxanddela.com/"
+  },
+  {
+   "bucket": "today",
+   "title": "Emily Van Dyke",
+   "date": "2026-12-28",
+   "day": "today",
+   "dayLabel": "周一",
+   "startTime": "7:30 PM",
+   "endTime": null,
+   "venue": "Punch Line San Francisco",
+   "city": "San Francisco",
+   "category": "Comedy",
+   "price": "Tickets",
+   "note": "Stand-up with Emily Van Dyke, featuring Andrew Orolfo.",
+   "sourceUrl": "https://theemberlist.com/bay-area/things-to-do"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 55,
-   "feelsLike": 55,
-   "high": 58,
+   "temp": 52,
+   "feelsLike": 49,
+   "high": 59,
    "low": 49,
-   "description": "Mostly Cloudy",
-   "precipChance": 4,
-   "humidity": 77,
-   "wind": "3 mph",
+   "description": "Overcast",
+   "precipChance": 87,
+   "humidity": 92,
+   "wind": "9 mph",
    "uvIndex": 1,
-   "airQualityIndex": 39,
-   "airQualityDescription": "Good"
+   "airQualityIndex": 51,
+   "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-27",
-   "high": 58,
+   "date": "2026-12-28",
+   "high": 59,
    "low": 49,
-   "precipChance": 4,
-   "summary": "Mostly Cloudy. Lows around 49."
+   "precipChance": 87,
+   "summary": "Heavy rain. Highs around 59 and lows around 49."
   },
   "daily": [
    {
-    "date": "2026-12-27",
-    "high": 58,
-    "low": 49,
-    "precipChance": 4
-   },
-   {
     "date": "2026-12-28",
-    "high": 58,
-    "low": 48,
-    "precipChance": 100
+    "high": 59,
+    "low": 49,
+    "precipChance": 87
    },
    {
     "date": "2026-12-29",
     "high": 59,
-    "low": 52,
+    "low": 47,
     "precipChance": 100
    },
    {
     "date": "2026-12-30",
-    "high": 61,
-    "low": 52,
+    "high": 59,
+    "low": 53,
     "precipChance": 98
    },
    {
     "date": "2026-12-31",
-    "high": 59,
-    "low": 48,
-    "precipChance": 99
+    "high": 55,
+    "low": 52,
+    "precipChance": 95
    },
    {
     "date": "2027-01-01",
-    "high": 56,
-    "low": 46,
-    "precipChance": 92
+    "high": 54,
+    "low": 50,
+    "precipChance": 89
    },
    {
     "date": "2027-01-02",
-    "high": 57,
-    "low": 48,
-    "precipChance": 27
+    "high": 56,
+    "low": 51,
+    "precipChance": 35
+   },
+   {
+    "date": "2027-01-03",
+    "high": 60,
+    "low": 53,
+    "precipChance": 88
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 57,
-    "low": 48,
-    "precipChance": 27,
-    "summary": "Chance Light Rain. Highs around 57 and lows around 48.",
-    "wind": "9 mph",
+    "high": 56,
+    "low": 51,
+    "precipChance": 35,
+    "summary": "Light drizzle. Highs around 56 and lows around 51.",
+    "wind": "26 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 58,
-    "low": null,
-    "precipChance": 85,
-    "summary": "Light Rain. Highs around 58.",
-    "wind": "10 mph",
+    "high": 60,
+    "low": 53,
+    "precipChance": 88,
+    "summary": "Showers. Highs around 60 and lows around 53.",
+    "wind": "27 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-28T02:46:09.585149Z",
+  "fetchedAt": "2026-12-28T13:22:31.901521Z",
   "location": "San Francisco, CA"
  }
 }
