@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T23:53:53Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "新加坡起诉Megaspeed非法转移价值1.618亿美元的Nvidia AI服…",
+     "d": "新加坡警方指控云计算公司Megaspeed International涉嫌与Aperia International合谋，非法转移576台含Nvidia AI芯片的服务器至本地公司Superphi，涉及价值约1.618亿美元的资产，案件已延期至2027年2月22日审理。此案加剧了对Megaspeed在美国与中国之间规避出口限制的调查，凸…",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "印度法院逾5千万案堆积，AI平台助力提速",
+     "d": "印度法院积压逾5千万未结案件，导致审判周期极长。由牛津与MIT支持的Adalat AI等初创公司已在12个州、约6500间法庭部署AI系统，实现自动转录、电子立案等功能，使案件处理速度提升33%，每日证词撰写量增加至4‑6篇。此举展示AI在缓解司法拥堵、提升审判效率方面的潜在价值。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "美国总统将主管版权局局长任命",
+     "d": "美国将版权局局长的任命权交给总统，引发业界担忧或使AI与版权争议政治化，关系到内容创作与AI模型训练的法律环境。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/24 周四 收盘：标普500 ETF（SPY）+0.79%，纳指100 ETF（QQQ）+0.53%",
+     "d": "大盘状态「谨慎」：大盘多空信号混杂，可以做，但要控制仓位、严格止损；VIX 恐慌指数 14.8；55% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：GNRC +6.4%、TPR +5.8%、LVS +4.0%；跌幅最大：TER -2.7%、CIEN -2.6%、MRVL -2.4%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。可选消费、信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "1/6 周三的重要财报：STZ（时间未定）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "普京为俄导弹侵入芬兰领空致歉并称技术故障所致",
+     "d": "俄罗斯总统普京在与芬兰总统斯图布通话中承认俄军Kh-101巡航导弹误入芬兰领空并被击落，归因于技术故障，并表示将展开彻底调查，以防再犯。此事件是自俄乌冲突以来首次有北约成员国击落俄巡航导弹，凸显俄欧安全紧张局势升级的风险。",
+     "src": [
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss"
+      },
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "新加坡首例针对Megaspeed的Nvidia芯片案指控",
+     "d": "新加坡对Megaspeed提出刑事指控，聚焦在全球AI芯片走私与监管漏洞，可能促使各国收紧技术出口审查。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+      },
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+      }
+     ]
+    },
+    {
+     "t": "美国对古巴发动空袭引发全球抗议",
+     "d": "美国在哈瓦那海军舰厂实施空袭，导致全球范围内的抗议浪潮，凸显美古紧张关系升级并可能影响美拉美地区政策。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+      },
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "新加坡指控Megaspeed非法转移Nvidia AI芯片",
+  "d": "该案件涉及美国对AI芯片出口的严查，关系全球AI算力布局和供应链安全，是近期科技与地缘政治交叉的核心议题。"
+ },
+ "week": []
+}
