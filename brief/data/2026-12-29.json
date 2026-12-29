@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T21:25:03Z",
+ "generated": "2026-12-29T22:27:16Z",
  "auto": true,
  "ai": "@cf/openai/gpt-oss-120b",
  "sections": [
@@ -9,8 +9,8 @@
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "新加坡指控Megaspeed非法转移Nvidia AI服务器",
-     "d": "新加坡警方于12月28日以涉嫌欺诈购买和转让价值1.618亿美元、共576台搭载Nvidia AI芯片的服务器为由，对Megaspeed International提出两项指控，案件将于2月22日继续审理。此案凸显了全球对高端AI芯片出口管制的强化与跨国合规风险。",
+     "t": "新加坡起诉Megaspeed非法转让Nvidia AI服务器",
+     "d": "新加坡警方指控云计算公司Megaspeed International涉嫌以欺诈方式将价值1.618亿美元、含Nvidia AI芯片的576台服务器非法转让给另一新加坡公司，涉案公司共七家。此案加剧了对其在美国出口限制规避调查的关注，凸显全球AI芯片供应链监管风险。",
      "src": [
       {
        "n": "NPR",
@@ -20,23 +20,23 @@
      "full": true
     },
     {
-     "t": "新加坡首起对Megaspeed提起刑事指控",
-     "d": "新加坡法院12月28日对Megaspeed及其合作伙伴Aperia International提起两项涉及非法转移价值约1.62亿美元的Nvidia服务器的指控，指控依据反腐败及非法所得转移法。此举标志着全球对AI芯片出口违规的法律追责进入新阶段。",
+     "t": "特朗普拒签限制AI芯片出口法案",
+     "d": "美国总统特朗普表示不会签署《出口管制现代化法》，称该法对美中关系有害并可能引发贸易战，尽管他让法案继续生效。此举显示美国高层在AI芯片出口限制上出现分歧，可能影响全球半导体供应链及地缘政治格局。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
     },
     {
-     "t": "特朗普拒签限制AI芯片出口法案",
-     "d": "美国总统特朗普宣布不签署《出口管制现代化法》，称其会损害美中关系并可能引发贸易冲突，法案旨在限制向中国等对手出口先进半导体设备。此举凸显美中在高科技供应链上的政策分歧。",
+     "t": "AI助力印度法院缓解逾5千万积案",
+     "d": "由牛津与MIT支持的Adalat AI等初创企业在印度法院推行AI工具，已覆盖约25%法庭，提升案件处理效率33%，加速文书工作。此技术创新有望缓解印度司法系统的长期积压，对全球司法数字化转型具有示范意义。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
       }
      ],
      "full": true
@@ -89,12 +89,12 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "普京承认俄导弹误入芬兰领空",
-     "d": "俄总统普京在12月28日确认俄制Kh-101巡航导弹因技术故障误入芬兰，并承诺调查防止类似事故。该事件加剧了北约成员国对俄罗斯军事活动的警惕。",
+     "t": "普京就俄导弹误入芬兰领空致歉",
+     "d": "俄罗斯总统普京承认俄制Kh-101巡航导弹误入芬兰领空并道歉，称事故为技术故障，并称将彻查防止类似事件。此事件加剧了北约与俄罗斯的紧张关系，凸显欧洲安全环境的脆弱性。",
      "src": [
       {
-       "n": "NPR",
-       "u": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss"
       },
       {
        "n": "BBC",
@@ -104,23 +104,22 @@
      "full": true
     },
     {
-     "t": "美在安理会遭批对古巴发动空袭",
-     "d": "美国在联合国安理会紧急会议上为对古巴的精准空袭辩护，指称威胁美国安全，但多数成员国谴责其违反国际法，会议未形成决议。此事显示美国在安理会的否决权仍可阻止多边制裁。",
+     "t": "俄袭乌死亡人数上升并在基辅造成停电",
+     "d": "俄罗斯对乌克兰的攻击致至少四人死亡并导致基辅大面积停电，恰逢假期停火计划前夕，加剧地区紧张局势。",
      "src": [
       {
-       "n": "CBC",
-       "u": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss"
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
       },
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
       }
-     ],
-     "full": true
+     ]
     },
     {
-     "t": "谢赫·哈西娜被拒入境孟加拉国",
-     "d": "被流放的前孟加拉国总理谢赫·哈西娜尝试从印度返回时在边境被拦，面对死亡判决和多起人权指控。此事揭示了该国政治动荡及对前政权的司法追责。",
+     "t": "哈西娜被拒返孟加拉 引发政治分歧",
+     "d": "被判死刑的孟加拉前总理谢赫·哈西娜尝试从印度返回时被边境拦截，导致她被拒入境。她的回国计划在国内引发激烈争论，反映出该国政治分裂与对其过去暴政的深刻矛盾。",
      "src": [
       {
        "n": "BBC",
@@ -137,8 +136,8 @@
   }
  ],
  "pick": {
-  "t": "新加坡起诉 Megaspeed 涉嫌非法转移 Nvidia AI 芯片",
-  "d": "该案关联美国对华 AI 芯片出口限制，涉及全球半导体供应链合规风险，是当前科技监管与地缘政治交叉的关键事件。"
+  "t": "新加坡起诉Megaspeed涉嫌非法转移Nvidia AI芯片",
+  "d": "此案直指美国关键AI芯片的跨境流动与监管漏洞，涉及全球供应链安全，对科技企业及政策制定者具有高度关注价值。"
  },
  "week": []
 }
