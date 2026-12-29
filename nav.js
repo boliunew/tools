@@ -159,12 +159,15 @@
         h += '<a class="tnav-a' + (p[0] === cur ? ' cur' : '') + '" href="' + esc(p[0]) + '"><i>' + p[1] + '</i><span>' + esc(p[2]) + '</span></a>';
       }
     }
+    h += '<div class="tnav-g">🌐 语言 / Idioma</div><div class="tnav-th" id="tnav-lang" style="grid-template-columns:1fr 1fr"></div>';
     h += '<a class="tnav-home" href="./">🏠 回主页</a><div class="tnav-tip">🌀 上下拖能挪位置，往右拉能拉出这里；往左滑关上</div>';
     dr.innerHTML = h;
     var seq = dr.querySelectorAll('.tnav-back,.tnav-g,.tnav-a,.tnav-home');
     for (i = 0; i < seq.length; i++) seq[i].style.setProperty('--i', Math.min(i, 14));
     if (rel.length && !window.NO_REL && !document.getElementById('tnav-rel')) { var rb = document.createElement('div'); rb.innerHTML = relHTML('tnav-rel').replace('<div class="tnav-rel">', '<div class="tnav-rel" id="tnav-rel"><b>🔗 相关</b>'); document.body.appendChild(rb.firstChild); }
     document.body.appendChild(tab); document.body.appendChild(bg); document.body.appendChild(dr);
+    if (!window.__i18n) { var is = document.createElement('script'); is.src = 'i18n.js?v=1'; is.onload = function () { if (window.I18N) { window.I18N.mount(); window.I18N.apply(); } }; document.head.appendChild(is); }
+    else if (window.I18N) { window.I18N.mount(); window.I18N.apply(); }
     dr.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('[data-th]'); if (!b || !window.THEME) return;
       window.THEME.set(b.getAttribute('data-th'));
