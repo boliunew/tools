@@ -1,8 +1,8 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2026-12-28T17:53:18.387792Z",
+ "eventsUpdatedAt": "2026-12-29T14:48:27.212061Z",
  "ranges": {
-  "today": "2026-12-28",
+  "today": "2026-12-29",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
@@ -10,54 +10,24 @@
   {
    "bucket": "today",
    "title": "Radio City Christmas Spectacular",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
-   "startTime": "10:00 AM",
+   "dayLabel": "周二",
+   "startTime": "11:00 AM",
    "endTime": null,
    "venue": "Radio City Music Hall",
    "city": "New York",
    "category": "Family",
    "price": "Tickets",
-   "note": "90-minute holiday spectacular featuring the Rockettes; also 1, 4, 7 and 10 PM.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/28.htm"
-  },
-  {
-   "bucket": "today",
-   "title": "Metropolitan Opera: The Magic Flute",
-   "date": "2026-12-28",
-   "day": "today",
-   "dayLabel": "周一",
-   "startTime": "11:00 AM",
-   "endTime": null,
-   "venue": "Metropolitan Opera House",
-   "city": "New York",
-   "category": "Opera",
-   "price": "Tickets",
-   "note": "Holiday presentation of The Magic Flute.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/28.htm"
-  },
-  {
-   "bucket": "today",
-   "title": "Aladdin",
-   "date": "2026-12-28",
-   "day": "today",
-   "dayLabel": "周一",
-   "startTime": "2:00 PM",
-   "endTime": null,
-   "venue": "New Amsterdam Theatre",
-   "city": "New York",
-   "category": "Theatre",
-   "price": "Tickets",
-   "note": "Broadway musical matinee.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/28.htm"
+   "note": "90-minute holiday spectacular featuring the Rockettes.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/29.htm"
   },
   {
    "bucket": "today",
    "title": "George Balanchine's The Nutcracker",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
+   "dayLabel": "周二",
    "startTime": "2:00 PM",
    "endTime": null,
    "venue": "David H. Koch Theater",
@@ -65,22 +35,52 @@
    "category": "Dance",
    "price": "Tickets",
    "note": "New York City Ballet's Nutcracker matinee.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/28.htm"
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/29.htm"
   },
   {
    "bucket": "today",
-   "title": "Hamilton",
-   "date": "2026-12-28",
+   "title": "Wicked",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
-   "startTime": "7:00 PM",
+   "dayLabel": "周二",
+   "startTime": "2:00 PM",
    "endTime": null,
-   "venue": "Richard Rodgers Theatre",
+   "venue": "Gershwin Theatre",
    "city": "New York",
    "category": "Theatre",
    "price": "Tickets",
-   "note": "Broadway musical evening performance.",
-   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/28.htm"
+   "note": "Broadway musical matinee; also 7:00 PM.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/29.htm"
+  },
+  {
+   "bucket": "today",
+   "title": "New York Rangers vs. Detroit Red Wings",
+   "date": "2026-12-29",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Madison Square Garden",
+   "city": "New York",
+   "category": "Sports",
+   "price": "Tickets",
+   "note": "NHL hockey game.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/29.htm"
+  },
+  {
+   "bucket": "today",
+   "title": "Chris Botti",
+   "date": "2026-12-29",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Blue Note Jazz Club",
+   "city": "New York",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Jazz concert performance.",
+   "sourceUrl": "https://eventguide.com/newyork/days/2026/12/29.htm"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 44,
+   "temp": 39,
    "feelsLike": 31,
-   "high": 47,
-   "low": 41,
-   "description": "Rain",
-   "precipChance": 100,
-   "humidity": 93,
-   "wind": "26 mph",
-   "uvIndex": 0,
-   "airQualityIndex": 70,
-   "airQualityDescription": "Moderate"
+   "high": 43,
+   "low": 37,
+   "description": "Overcast",
+   "precipChance": 35,
+   "humidity": 81,
+   "wind": "11 mph",
+   "uvIndex": 2,
+   "airQualityIndex": 22,
+   "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-28",
-   "high": 47,
-   "low": 41,
-   "precipChance": 100,
-   "summary": "Rain. Highs around 47 and lows around 41."
+   "date": "2026-12-29",
+   "high": 43,
+   "low": 37,
+   "precipChance": 35,
+   "summary": "Drizzle. Highs around 43 and lows around 37."
   },
   "daily": [
    {
-    "date": "2026-12-28",
-    "high": 47,
-    "low": 41,
-    "precipChance": 100
-   },
-   {
     "date": "2026-12-29",
-    "high": 44,
-    "low": 35,
-    "precipChance": 23
+    "high": 43,
+    "low": 37,
+    "precipChance": 35
    },
    {
     "date": "2026-12-30",
-    "high": 42,
-    "low": 34,
-    "precipChance": 74
+    "high": 40,
+    "low": 32,
+    "precipChance": 53
    },
    {
     "date": "2026-12-31",
-    "high": 47,
-    "low": 34,
+    "high": 46,
+    "low": 32,
     "precipChance": 0
    },
    {
     "date": "2027-01-01",
-    "high": 44,
+    "high": 45,
     "low": 36,
-    "precipChance": 11
+    "precipChance": 3
    },
    {
     "date": "2027-01-02",
-    "high": 43,
-    "low": 33,
-    "precipChance": 16
+    "high": 41,
+    "low": 38,
+    "precipChance": 24
    },
    {
     "date": "2027-01-03",
-    "high": 40,
-    "low": 31,
-    "precipChance": 8
+    "high": 42,
+    "low": 33,
+    "precipChance": 14
+   },
+   {
+    "date": "2027-01-04",
+    "high": 39,
+    "low": 30,
+    "precipChance": 7
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 43,
-    "low": 33,
-    "precipChance": 16,
-    "summary": "Light drizzle. Highs around 43 and lows around 33.",
-    "wind": "14 mph",
+    "high": 41,
+    "low": 38,
+    "precipChance": 24,
+    "summary": "Drizzle. Highs around 41 and lows around 38.",
+    "wind": "7 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 40,
-    "low": 31,
-    "precipChance": 8,
-    "summary": "Mainly sunny. Highs around 40 and lows around 31.",
-    "wind": "14 mph",
+    "high": 42,
+    "low": 33,
+    "precipChance": 14,
+    "summary": "Light snow. Highs around 42 and lows around 33.",
+    "wind": "13 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-28T17:52:47.261159Z",
+  "fetchedAt": "2026-12-29T14:47:24.141176Z",
   "location": "New York, NY"
  }
 }

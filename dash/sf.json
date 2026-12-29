@@ -1,86 +1,86 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-28T17:53:18.385696Z",
+ "eventsUpdatedAt": "2026-12-29T14:48:27.209200Z",
  "ranges": {
-  "today": "2026-12-28",
+  "today": "2026-12-29",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Celebration: Kwanzaa 2026 — Ujima",
-   "date": "2026-12-28",
+   "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
-   "startTime": "1:00 PM",
-   "endTime": "4:00 PM",
-   "venue": "Koret Auditorium, San Francisco Public Library",
+   "dayLabel": "周二",
+   "startTime": "2:00 PM",
+   "endTime": "8:00 PM",
+   "venue": "All Over San Francisco",
    "city": "San Francisco",
    "category": "Community",
    "price": "Free",
-   "note": "Third day of Kwanzaa honoring Ujima, with live saxophone and a community feast.",
-   "sourceUrl": "https://www.sfcv.org/events/san-francisco-public-library/celebration-kwanzaa-2026-ujima"
-  },
-  {
-   "bucket": "today",
-   "title": "Film: Repeat Performance",
-   "date": "2026-12-28",
-   "day": "today",
-   "dayLabel": "周一",
-   "startTime": "3:00 PM",
-   "endTime": "4:45 PM",
-   "venue": "Golden Gate Valley Branch, San Francisco Public Library",
-   "city": "San Francisco",
-   "category": "Film",
-   "price": "Free",
-   "note": "Afternoon film screening at the Golden Gate Valley library branch.",
-   "sourceUrl": "https://theemberlist.com/bay-area/things-to-do"
+   "note": "City-wide Kwanzaa celebration.",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/29/"
   },
   {
    "bucket": "today",
    "title": "Lightscape at San Francisco Botanical Garden",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
+   "dayLabel": "周二",
    "startTime": "5:00 PM",
-   "endTime": "8:15 PM",
+   "endTime": null,
    "venue": "San Francisco Botanical Garden",
    "city": "San Francisco",
-   "category": "Lights",
+   "category": "Family",
    "price": "Tickets",
-   "note": "Nightly illuminated trail through the Botanical Garden, timed entry every 15 minutes.",
-   "sourceUrl": "https://gobayarea.com/events"
+   "note": "Evening holiday light trail.",
+   "sourceUrl": "https://onsumn.com/community"
   },
   {
    "bucket": "today",
-   "title": "The Jinkx & DeLa Holiday Show",
-   "date": "2026-12-28",
+   "title": "Noe Valley Night Market",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
-   "startTime": "7:00 PM",
-   "endTime": null,
-   "venue": "Golden Gate Theatre",
+   "dayLabel": "周二",
+   "startTime": "5:00 PM",
+   "endTime": "8:00 PM",
+   "venue": "Noe Valley Town Square",
    "city": "San Francisco",
-   "category": "Comedy",
-   "price": "Tickets",
-   "note": "Holiday drag comedy show; doors 5:30 PM.",
-   "sourceUrl": "https://www.jinkxanddela.com/"
+   "category": "Market",
+   "price": "Free",
+   "note": "Live music, local retail and food vendors.",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/29/"
   },
   {
    "bucket": "today",
-   "title": "Emily Van Dyke",
-   "date": "2026-12-28",
+   "title": "Ruby Setnik",
+   "date": "2026-12-29",
    "day": "today",
-   "dayLabel": "周一",
+   "dayLabel": "周二",
    "startTime": "7:30 PM",
    "endTime": null,
    "venue": "Punch Line San Francisco",
    "city": "San Francisco",
    "category": "Comedy",
    "price": "Tickets",
-   "note": "Stand-up with Emily Van Dyke, featuring Andrew Orolfo.",
-   "sourceUrl": "https://theemberlist.com/bay-area/things-to-do"
+   "note": "Stand-up, ages 18 and up.",
+   "sourceUrl": "https://theemberlist.com/san-francisco-ca/things-to-do"
+  },
+  {
+   "bucket": "today",
+   "title": "Hayes Valley Comedy Night",
+   "date": "2026-12-29",
+   "day": "today",
+   "dayLabel": "周二",
+   "startTime": "7:30 PM",
+   "endTime": "9:00 PM",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "category": "Comedy",
+   "price": "Free",
+   "note": "Free Tuesday comedy night.",
+   "sourceUrl": "https://sf.funcheap.com/2026/12/29/"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 57,
-   "feelsLike": 53,
-   "high": 57,
+   "temp": 50,
+   "feelsLike": 45,
+   "high": 56,
    "low": 49,
-   "description": "Drizzle",
-   "precipChance": 89,
+   "description": "Overcast",
+   "precipChance": 100,
    "humidity": 88,
-   "wind": "12 mph",
-   "uvIndex": 1,
-   "airQualityIndex": 45,
+   "wind": "7 mph",
+   "uvIndex": 0,
+   "airQualityIndex": 32,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-28",
-   "high": 57,
+   "date": "2026-12-29",
+   "high": 56,
    "low": 49,
-   "precipChance": 89,
-   "summary": "Heavy rain. Highs around 57 and lows around 49."
+   "precipChance": 100,
+   "summary": "Light snow. Highs around 56 and lows around 49."
   },
   "daily": [
    {
-    "date": "2026-12-28",
-    "high": 57,
-    "low": 49,
-    "precipChance": 89
-   },
-   {
     "date": "2026-12-29",
-    "high": 58,
-    "low": 46,
+    "high": 56,
+    "low": 49,
     "precipChance": 100
    },
    {
     "date": "2026-12-30",
-    "high": 59,
-    "low": 51,
-    "precipChance": 100
+    "high": 55,
+    "low": 49,
+    "precipChance": 86
    },
    {
     "date": "2026-12-31",
-    "high": 53,
+    "high": 55,
     "low": 48,
-    "precipChance": 96
+    "precipChance": 100
    },
    {
     "date": "2027-01-01",
     "high": 54,
-    "low": 48,
-    "precipChance": 88
+    "low": 50,
+    "precipChance": 89
    },
    {
     "date": "2027-01-02",
-    "high": 55,
-    "low": 49,
-    "precipChance": 29
+    "high": 56,
+    "low": 51,
+    "precipChance": 36
    },
    {
     "date": "2027-01-03",
-    "high": 59,
-    "low": 52,
-    "precipChance": 90
+    "high": 58,
+    "low": 51,
+    "precipChance": 97
+   },
+   {
+    "date": "2027-01-04",
+    "high": 55,
+    "low": 50,
+    "precipChance": 69
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 55,
-    "low": 49,
-    "precipChance": 29,
-    "summary": "Overcast. Highs around 55 and lows around 49.",
-    "wind": "19 mph",
+    "high": 56,
+    "low": 51,
+    "precipChance": 36,
+    "summary": "Light drizzle. Highs around 56 and lows around 51.",
+    "wind": "22 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 59,
-    "low": 52,
-    "precipChance": 90,
-    "summary": "Showers. Highs around 59 and lows around 52.",
-    "wind": "30 mph",
+    "high": 58,
+    "low": 51,
+    "precipChance": 97,
+    "summary": "Showers. Highs around 58 and lows around 51.",
+    "wind": "26 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-28T17:52:40.293791Z",
+  "fetchedAt": "2026-12-29T14:47:17.643215Z",
   "location": "San Francisco, CA"
  }
 }
