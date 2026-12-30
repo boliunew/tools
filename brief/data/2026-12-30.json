@@ -1,23 +1,32 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T20:49:59Z",
+ "generated": "2026-12-30T22:31:59Z",
  "auto": true,
- "ai": "@cf/openai/gpt-oss-120b",
+ "ai": null,
  "sections": [
   {
    "key": "ai",
    "title": "🤖 AI 与科技",
    "items": [
     {
-     "t": "谷歌圣诞节遭黑客入侵 窃取 Gemini 4 代码",
-     "d": "2023年12月24‑25日，黑客利用员工凭证漏洞侵入谷歌的 Gemini 4 Hydrogen 与 Carbon 测试平台，盗取两款先进 AI 模型的代码。谷歌正与 FBI 合作调查，此次泄露为首例大型 AI 公司代码被盗事件，可能削弱其在竞争激烈的AI行业的技术优势。",
+     "t": "为什么 Polymarket 对古巴罢工的适时交易会引起内幕交易的怀疑",
+     "d": "分析师表示，新的Polymarket账户在导弹袭击前几个小时押注美国对古巴的袭击，然后将利润“抛之脑后”",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+      }
+     ]
+    },
+    {
+     "t": "VR 眼镜、新款 Xbox 和 116 英寸电视 - 2027 年值得关注的五款小玩意",
+     "d": "您将了解将于明年推出的五款小工具，以及一些重大的预期公告，以及为什么它们可能成为下一个大事件。",
      "src": [
       {
        "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+       "u": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
       }
-     ],
-     "full": true
+     ]
     }
    ]
   },
@@ -67,8 +76,8 @@
    "title": "🌍 世界大事",
    "items": [
     {
-     "t": "俄乌互换 350 名俘虏 暂停新年停火前行动",
-     "d": "在白俄罗斯的交接点，俄乌各释放 350 名战俘，为即将到来的48小时新年停火铺路，显示冲突双方在关键时刻仍保持对话渠道，影响能源市场与地区安全预期。",
+     "t": "俄罗斯和乌克兰在新年短暂停火前各交换 350 名战俘",
+     "d": "俄罗斯国防部表示，俄罗斯和乌克兰周三在白俄罗斯的一次行动中各交换了 350 名战俘，而此时距离莫斯科和基辅发动远程轰炸数小时，以及 48 小时的新一轮军事行动之前。（7 家媒体同时报道）",
      "src": [
       {
        "n": "法国24",
@@ -81,41 +90,53 @@
      ]
     },
     {
-     "t": "印度航空公司停运延至1月21日 与孟加拉外交争执升级",
-     "d": "印度第二大国内航空公司 SpiceJet 因资金短缺将航班暂停延至1月21日，面临破产风险；与此同时，前孟加拉总理谢赫·哈西娜因被拒入境而引发新德里与达卡的外交冲突。两件事均可能影响印度航空市场格局及地区政治关系。",
+     "t": "Snap 同意为青少年安全和使用限制支付高达 5 亿美元的费用",
+     "d": "Snapchat 的母公司同意达成数百万美元的和解协议，并引入新的保障措施。（4 家媒体同时报道）",
      "src": [
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+      },
       {
        "n": "德国之声",
-       "u": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-asia-5133-rdf"
-      },
-      {
-       "n": "CNA",
-       "u": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826"
+       "u": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf"
       }
-     ],
-     "full": true
+     ]
     },
     {
-     "t": "金正恩称日本为最严重威胁 向特朗普示好",
-     "d": "朝鲜最高领袖金正恩在年终政策讲话中指责日本为东北亚“最严重的安全威胁”，并批评其新版国家安全战略，同时向美国总统特朗普抛出橄榄枝。此表态加剧东亚安全紧张局势，并显示朝美关系可能出现外交互动。",
+     "t": "德国建筑倒塌造成八人死亡 居民接受调查",
+     "d": "遇难者中有一名七岁女孩。警方表示，他们正在调查事件发生前大楼内似乎有发光的录像。（4 家媒体同时报道）",
      "src": [
       {
-       "n": "日本时报",
-       "u": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/"
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "n": "The Diplomat",
-       "u": "https://thediplomat.com/2026/12/kim-signals-goodwill-to-trump-and-total-rejection-of-south-korea/"
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
       }
-     ],
-     "full": true
+     ]
+    },
+    {
+     "t": "加州遭遇另一场冬季风暴，新年游行面临不确定性",
+     "d": "南加州大部分地区正处于洪水警戒状态，预计暴风雨将带来过多降雨并带来强风。（3 家媒体同时报道）",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+      }
+     ]
     }
    ]
   }
  ],
  "pick": {
-  "t": "俄乌互换 350 名俘虏 暂停新年停火前行动",
-  "d": "俘虏互换显示冲突双方仍保留协商空间，短期内可能平抑能源价格波动并为后续外交努力奠定基础，是今年地缘政治的关键信号。"
+  "t": "俄罗斯和乌克兰在新年短暂停火前各交换 350 名战俘",
+  "d": "今天报道媒体最多的一件事。俄罗斯国防部表示，俄罗斯和乌克兰周三在白俄罗斯的一次行动中各交换了 350 名战俘，而此时距离莫斯科和基辅发动远程轰炸数小时，以及 48 小时的新一轮军事行动之前。（7 家媒体同时报道）"
  },
  "week": []
 }
