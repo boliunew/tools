@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T20:49:59Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "谷歌圣诞节遭黑客入侵 窃取 Gemini 4 代码",
+     "d": "2023年12月24‑25日，黑客利用员工凭证漏洞侵入谷歌的 Gemini 4 Hydrogen 与 Carbon 测试平台，盗取两款先进 AI 模型的代码。谷歌正与 FBI 合作调查，此次泄露为首例大型 AI 公司代码被盗事件，可能削弱其在竞争激烈的AI行业的技术优势。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/29 周二 收盘：标普500 ETF（SPY）-0.31%，纳指100 ETF（QQQ）-0.58%",
+     "d": "大盘状态「谨慎」：大盘多空信号混杂，可以做，但要控制仓位、严格止损；VIX 恐慌指数 15.6；52% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：MRNA +6.9%、OKTA +5.0%、AKAM +4.0%；跌幅最大：MU -4.5%、RDDT -3.9%、TER -3.4%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "1/6 周三的重要财报：STZ（时间未定）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "俄乌互换 350 名俘虏 暂停新年停火前行动",
+     "d": "在白俄罗斯的交接点，俄乌各释放 350 名战俘，为即将到来的48小时新年停火铺路，显示冲突双方在关键时刻仍保持对话渠道，影响能源市场与地区安全预期。",
+     "src": [
+      {
+       "n": "法国24",
+       "u": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "印度航空公司停运延至1月21日 与孟加拉外交争执升级",
+     "d": "印度第二大国内航空公司 SpiceJet 因资金短缺将航班暂停延至1月21日，面临破产风险；与此同时，前孟加拉总理谢赫·哈西娜因被拒入境而引发新德里与达卡的外交冲突。两件事均可能影响印度航空市场格局及地区政治关系。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-asia-5133-rdf"
+      },
+      {
+       "n": "CNA",
+       "u": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "金正恩称日本为最严重威胁 向特朗普示好",
+     "d": "朝鲜最高领袖金正恩在年终政策讲话中指责日本为东北亚“最严重的安全威胁”，并批评其新版国家安全战略，同时向美国总统特朗普抛出橄榄枝。此表态加剧东亚安全紧张局势，并显示朝美关系可能出现外交互动。",
+     "src": [
+      {
+       "n": "日本时报",
+       "u": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/"
+      },
+      {
+       "n": "The Diplomat",
+       "u": "https://thediplomat.com/2026/12/kim-signals-goodwill-to-trump-and-total-rejection-of-south-korea/"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "俄乌互换 350 名俘虏 暂停新年停火前行动",
+  "d": "俘虏互换显示冲突双方仍保留协商空间，短期内可能平抑能源价格波动并为后续外交努力奠定基础，是今年地缘政治的关键信号。"
+ },
+ "week": []
+}
