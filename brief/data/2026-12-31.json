@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T20:58:25Z",
+ "auto": true,
+ "ai": "@cf/openai/gpt-oss-120b",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "🤖 AI 与科技",
+   "items": [
+    {
+     "t": "Google称圣诞期间黑客窃取AI模型代码",
+     "d": "Google透露黑客在12月24‑25日侵入其测试平台，窃取了Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款AI模型的代码，攻击者利用员工凭证漏洞。此事件是首例公开的AI公司代码被盗案例，可能让竞争对手获取研发线索，加剧AI领域的技术竞争。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "2026年影视节目自曝制作过程",
+     "d": "《House of Stassi》等2026年新剧通过打破第四壁、公开制作细节，探讨真人秀的构造与真实性，反映出在AI和虚假内容泛滥的环境中，观众对真实性的怀疑加深。此趋势显示媒体内容生产的元叙事化，可能影响观众对传统娱乐的接受方式。",
+     "src": [
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "Meta AI高管泄漏音频中辱骂人类并称AI将主导经济",
+     "d": "Meta首席AI官Alexandr Wang在私密活动上使用冒犯性语言称人类“愚蠢”，并预测AI将在商业上超越人类、改变财富分配，随后在社交媒体上道歉。此事凸显AI行业内部对技术影响的争议及公众形象风险，对Meta的品牌与监管审视产生影响。",
+     "src": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📈 美股市场",
+   "items": [
+    {
+     "t": "12/30 周三 收盘：标普500 ETF（SPY）-0.90%，纳指100 ETF（QQQ）-0.75%",
+     "d": "大盘状态「防守」：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望；VIX 恐慌指数 16.8；44% 的股票站在 50 日均线上方。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "涨幅最大：OKTA +4.8%、GEN +4.6%、ABT +4.2%；跌幅最大：SKYD -6.3%、LEN -4.2%、RKT -4.0%",
+     "d": "扫描范围约 514 只股票（标普 500 为主）。信息技术 板块的股票在涨跌榜上占了不止一席。",
+     "src": [
+      {
+       "n": "今日股票池",
+       "u": "https://boliunew.github.io/tools/stocks.html"
+      }
+     ]
+    },
+    {
+     "t": "1/6 周三的重要财报：STZ（时间未定）",
+     "d": "按市值挑出最大的几家，共 1 家公司发布财报。财报日个股波动通常比平时大得多。",
+     "src": [
+      {
+       "n": "财报与经济日历",
+       "u": "https://boliunew.github.io/tools/earnings.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "title": "🏦 宏观经济",
+   "items": []
+  },
+  {
+   "key": "world",
+   "title": "🌍 世界大事",
+   "items": [
+    {
+     "t": "俄乌新年停火两日并交换700名战俘",
+     "d": "俄罗斯与乌克兰在新年期间实施48小时停火，并在白俄罗斯进行700名战俘互换，这是自战争爆发以来规模最大的交换之一。此举旨在增进信任，为后续和平谈判创造氛围，但冲突仍未根本停息。",
+     "src": [
+      {
+       "n": "CBC",
+       "u": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "特朗普签署禁令禁止中国汽车进入美国至2042年",
+     "d": "美国总统特朗普签署法案，禁止中国乘用车至2042年入境，美国商务部亦将中国重卡与巴士禁入至2032年，理由为国家安全与就业保护。该措施将影响中美汽车贸易格局，可能加剧两国经济摩擦。",
+     "src": [
+      {
+       "n": "德国之声",
+       "u": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "full": true
+    },
+    {
+     "t": "2027年全球经济展望受油价冲击与AI热潮影响",
+     "d": "2026年因伊朗战争导致油价飙升与AI投资热潮交织，全球经济虽表现韧性但增长不均，生活成本上升引发欧洲抗议。展望2027年，能源价格波动与债务压力将是主要不确定因素。",
+     "src": [
+      {
+       "n": "半岛电视台",
+       "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss"
+      },
+      {
+       "n": "Sky News",
+       "u": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808"
+      }
+     ],
+     "full": true
+    }
+   ]
+  }
+ ],
+ "pick": {
+  "t": "特朗普签法案禁中车进入美市场至2042年",
+  "d": "该法案直接影响全球汽车供应链和中美技术竞争，对股市和产业格局具有深远意义。"
+ },
+ "week": []
+}
