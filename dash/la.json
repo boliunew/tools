@@ -1,6 +1,6 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-30T23:54:01.548828Z",
+ "eventsUpdatedAt": "2026-12-31T05:54:39.565962Z",
  "ranges": {
   "today": "2026-12-30",
   "sat": "2027-01-02",
@@ -192,14 +192,14 @@
  ],
  "weather": {
   "current": {
-   "temp": 58,
-   "feelsLike": 58,
+   "temp": 63,
+   "feelsLike": 63,
    "high": 60,
-   "low": 53,
-   "description": "Overcast",
-   "precipChance": 71,
-   "humidity": 96,
-   "wind": "7 mph",
+   "low": 55,
+   "description": "Cloudy",
+   "precipChance": 99,
+   "humidity": 83,
+   "wind": "5 mph",
    "uvIndex": 0,
    "airQualityIndex": 58,
    "airQualityDescription": "Moderate"
@@ -207,77 +207,77 @@
   "today": {
    "date": "2026-12-30",
    "high": 60,
-   "low": 53,
-   "precipChance": 71,
-   "summary": "Rain. Highs around 60 and lows around 53."
+   "low": 55,
+   "precipChance": 99,
+   "summary": "Rain. Highs around 60 and lows around 55."
   },
   "daily": [
    {
     "date": "2026-12-30",
     "high": 60,
-    "low": 53,
-    "precipChance": 71
+    "low": 55,
+    "precipChance": 99
    },
    {
     "date": "2026-12-31",
-    "high": 63,
-    "low": 52,
-    "precipChance": 94
+    "high": 64,
+    "low": 54,
+    "precipChance": 99
    },
    {
     "date": "2027-01-01",
-    "high": 61,
-    "low": 50,
+    "high": 62,
+    "low": 47,
     "precipChance": 100
    },
    {
     "date": "2027-01-02",
-    "high": 62,
-    "low": 51,
-    "precipChance": 42
+    "high": 63,
+    "low": 45,
+    "precipChance": 25
    },
    {
     "date": "2027-01-03",
-    "high": 61,
-    "low": 53,
-    "precipChance": 52
+    "high": 62,
+    "low": 48,
+    "precipChance": 40
    },
    {
     "date": "2027-01-04",
-    "high": 63,
-    "low": 58,
-    "precipChance": 52
+    "high": 65,
+    "low": 49,
+    "precipChance": 40
    },
    {
     "date": "2027-01-05",
-    "high": 66,
-    "low": 57,
-    "precipChance": 13
+    "high": 68,
+    "low": 49,
+    "precipChance": 4
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 62,
-    "low": 51,
-    "precipChance": 42,
-    "summary": "Overcast. Highs around 62 and lows around 51.",
-    "wind": "12 mph",
+    "high": 63,
+    "low": 45,
+    "precipChance": 25,
+    "summary": "Chance Light Rain then Sunny. Highs around 63 and lows around 45.",
+    "wind": "5 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 61,
-    "low": 53,
-    "precipChance": 52,
-    "summary": "Overcast. Highs around 61 and lows around 53.",
-    "wind": "7 mph",
+    "high": 62,
+    "low": 48,
+    "precipChance": 40,
+    "summary": "Mostly Sunny then Chance Light Rain. Highs around 62 and lows around 48.",
+    "wind": "5 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-30T23:52:48.208556Z",
+  "fetchedAt": "2026-12-31T05:53:22.392524Z",
   "location": "Los Angeles, CA"
  }
 }
