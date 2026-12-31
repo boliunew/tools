@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="wide.css?v=3">
+<script src="theme.js?v=1"></script>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1D2E2A">
+<title>🌸 听花 · YouTube 播放台</title>
+<style>
+:root{--bg:#eef5f1;--paper:#fbfefc;--ink:#243b35;--soft:#6d857d;--leaf:#3f7f6b;--petal:#f3c9d3;--line:#d8e6de}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d2e2a;--paper:#263a35;--ink:#e6f1ec;--soft:#a3bab2;--leaf:#8cc7b0;--petal:#8d5d6b;--line:#35544a}}
+:root[data-theme="dark"]{--bg:#1d2e2a;--paper:#263a35;--ink:#e6f1ec;--soft:#a3bab2;--leaf:#8cc7b0;--petal:#8d5d6b;--line:#35544a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:40px}
+.wrap{max-width:640px;margin:auto;padding:20px 16px}h1{font-weight:500;letter-spacing:.2em;border-bottom:3px solid var(--petal);display:inline-block;margin:8px 0}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.btn{display:inline-block;background:var(--leaf);color:#fff;border:0;border-radius:24px;padding:12px 22px;font-size:16px;text-decoration:none;cursor:pointer}
+code{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px 8px;word-break:break-all}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;overflow-x:auto;font-size:13px}
+.small{color:var(--soft);font-size:13.5px}ol{padding-left:22px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>🌸 听花</h1>
+<p>手机上的 YouTube 播放台：搜歌、只听声音可以熄屏、看画面、下载音频和视频。跑在 Termux 里，不用装别的 App。</p>
+<div class="box">
+<p><a class="btn" href="yt.sh" download>⬇️ 下载 yt.sh</a></p>
+<p class="small">下载后在 Termux 里运行，或用下面一条命令直接装最新版：</p>
+<pre>curl -fsSL https://boliunew.github.io/tools/yt.sh -o ~/yt.sh && bash ~/yt.sh</pre>
+<button class="btn" id="copy">📋 复制安装命令</button>
+</div>
+<div class="box">
+<p><b>怎么用</b></p>
+<ol>
+<li>先装 Termux（F-Droid 版），打开后粘贴上面的命令。</li>
+<li>第一次会自动装组件，装完浏览器打开听花页面。</li>
+<li>搜歌或粘贴链接，点 🎧 只听声音，点 📺 看画面，点 ⬇️ 下载。</li>
+<li>列表底部有「下一页」，可以一直翻。</li>
+<li>更新组件：<code>bash yt.sh -u</code>；停掉：在 Termux 按 Ctrl+C。</li>
+</ol>
+<p class="small">下载的文件保存在手机的下载文件夹「听花」里。配合 Termux:Widget 可以把听花放到桌面。</p>
+</div>
+</div>
+<script src="nav.js?v=51"></script>
+<script>
+document.getElementById('copy').onclick=function(){var t='curl -fsSL https://boliunew.github.io/tools/yt.sh -o ~/yt.sh && bash ~/yt.sh';
+ if(navigator.clipboard)navigator.clipboard.writeText(t);this.textContent='✅ 已复制';};
+</script>
+</body></html>
