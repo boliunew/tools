@@ -1,78 +1,91 @@
 {
  "clock": "https://github.com/boliunew/tools/releases/download/radio-clock2/",
- "generated": "2026-12-30T17:43:06Z",
- "date": "2026-12-30",
+ "generated": "2026-12-31T17:56:43Z",
+ "date": "2026-12-31",
  "engine": "edge",
- "total": 407.9,
- "short": 257.7,
+ "total": 444.1,
+ "short": 289.5,
  "review_note": "没有设置 VOCAB_GIST_ID（仓库 Settings → Secrets → Actions），电台读不到你的词库进度",
- "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612300941",
+ "full": "https://github.com/boliunew/tools/releases/download/radio/full.mp3?v=202612310955",
  "segments": [
   {
    "id": "intro",
    "title": "☀️ 开场",
-   "sub": "12月30日 星期三",
-   "dur": 9.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612300941",
+   "sub": "12月31日 星期四",
+   "dur": 7.4,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg01.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "一周过半了。12月30日，星期三，通勤电台准时上线。不想听的直接按下一首。"
+     "t": "星期四，12月31日。通勤电台陪你上路，按下一首可以跳段。"
     }
    ]
   },
   {
    "id": "weather",
    "title": "🌤️ 天气",
-   "sub": "Upland 中雨 56°/50°F",
-   "dur": 33.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612300941",
+   "sub": "Upland 大雨 59°/54°F",
+   "dur": 36.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg02.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "Upland今天中雨。早上7点出门大约华氏52度，11摄氏度。傍晚5点下班大约华氏55度，13摄氏度，那时下雨概率40%。白天最高56度，约13摄氏度；最低50度。降雨概率72%。白天空气质量良好，指数最高37。今天日落时间是傍晚4点50分。提醒一下：记得带伞，路面湿滑，车速放慢。"
+     "t": "Upland今天大雨。早上7点出门大约华氏54度，12摄氏度，那时下雨概率73%。傍晚5点下班大约华氏56度，13摄氏度，那时下雨概率79%。白天最高59度，约15摄氏度；最低54度。降雨概率89%。白天空气质量良好，指数最高26。今天日落时间是傍晚4点51分。提醒一下：记得带伞，路面湿滑，车速放慢。"
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "title": "🔭 天象",
+   "sub": "Upland",
+   "dur": 22.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612310955",
+   "text": [
+    {
+     "lang": "zh",
+     "t": "天象提醒。3天后，金星西大距。黎明前在东边，离太阳 47°。3天后，象限仪座流星雨。01/03 夜里到次日凌晨 · 月光不碍事，月亮 10%· 理想每小时 80–120 颗 · 极大很短，看运气。"
     }
    ]
   },
   {
    "id": "market",
    "title": "📊 大盘",
-   "sub": "谨慎",
-   "dur": 30.2,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg03.mp3?v=202612300941",
+   "sub": "防守",
+   "dur": 33.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "先看大盘，数据截至美股12月29日收盘。标普500 ETF 下跌0.3%，纳指100 ETF 下跌0.6%。恐慌指数VIX 15.6，正常水平。标普成分股里，52%站上了50日均线。系统判断当前是「谨慎」环境：大盘多空信号混杂，可以做，但要控制仓位、严格止损。"
+     "t": "先看大盘，数据截至美股12月30日收盘。标普500 ETF 下跌0.9%，纳指100 ETF 下跌0.8%。恐慌指数VIX 16.8，正常水平。标普成分股里，44%站上了50日均线。系统判断当前是「防守」环境：大盘趋势走弱或恐慌指数偏高，突破类信号失败率上升，宜降低仓位，只看超跌反弹或观望。"
     }
    ]
   },
   {
    "id": "pool",
    "title": "📈 股票池",
-   "sub": "13 个候选",
-   "dur": 57.9,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg04.mp3?v=202612300941",
+   "sub": "17 个候选",
+   "dur": 61.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "股票池今天13个候选，评分最高的是Accenture，代码 A C N。不想听细节可以按下一首。"
+     "t": "股票池今天17个候选，评分最高的是Crown Castle，代码 C C I。不想听细节可以按下一首。"
     },
     {
      "lang": "zh",
-     "t": "细节：一共扫描了499只股票，其中回踩金坑12个，血筹码1个。评分最高的三个是："
+     "t": "细节：一共扫描了500只股票，其中RSI2 超跌反弹12个，回踩金坑4个，强势新高1个。评分最高的三个是："
     },
     {
      "lang": "zh",
-     "t": "第1，Accenture，代码 A C N，回踩金坑信号，收盘价230.71美元，止损参考221.19。"
+     "t": "第1，Crown Castle，代码 C C I，RSI2 超跌反弹信号，收盘价89.15美元，止损参考84.25。"
     },
     {
      "lang": "zh",
-     "t": "第2，Tyler Technologies，代码 T Y L，回踩金坑信号，收盘价415.19美元，止损参考404.44。"
+     "t": "第2，Rocket Companies，代码 R K T，RSI2 超跌反弹信号，收盘价14.61美元，止损参考13.13。"
     },
     {
      "lang": "zh",
-     "t": "第3，Moderna，代码 M R N A，回踩金坑信号，收盘价251.00美元，止损参考224.50。"
+     "t": "第3，Carvana，代码 C V N A，RSI2 超跌反弹信号，收盘价78.02美元，止损参考71.25。"
     },
     {
      "lang": "zh",
@@ -85,7 +98,7 @@
    "title": "🗓️ 财报与数据",
    "sub": "今明两天清静",
    "dur": 6.6,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg05.mp3?v=202612300941",
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
@@ -96,9 +109,9 @@
   {
    "id": "news",
    "title": "📰 英文新闻",
-   "sub": "Al Jazeera · NPR · BBC",
-   "dur": 84.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg06.mp3?v=202612300941",
+   "sub": "Al Jazeera · BBC · NPR",
+   "dur": 84.8,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
@@ -106,48 +119,48 @@
     },
     {
      "lang": "zh",
-     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：随着一位加密货币百万富翁将目光投向该岛，尼维斯正在为其未来展开辩论。"
+     "t": "第1条，来自Al Jazeera，国际，难度B2。大意是：曼联凭借连胜重拾信心，以高昂士气结束本年度。"
     },
     {
      "lang": "en",
-     "t": "As a crypto millionaire eyes its coast, Nevis debates its future"
+     "t": "Man United end year on a high as confidence returns with back-to-back wins"
     },
     {
      "lang": "en",
-     "t": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders."
+     "t": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom."
     },
     {
      "lang": "zh",
-     "t": "第2条，来自NPR，综合，难度B2。大意是：加州将迎来强劲风暴，可能伴有大量降雨和降雪。"
+     "t": "第2条，来自BBC，国际，难度B2。大意是：俄罗斯和乌克兰之间的新年停火似乎正在维持。"
     },
     {
      "lang": "en",
-     "t": "Monster storms take aim at California with huge amounts of rain and snow possible"
+     "t": "New year ceasefire between Russia and Ukraine appears to be holding"
     },
     {
      "lang": "en",
-     "t": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter."
+     "t": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
     },
     {
      "lang": "zh",
-     "t": "第3条，来自BBC，科学，难度B2。大意是：“让我夜不能寐的太空任务”。"
+     "t": "第3条，来自NPR，综合，难度B1。大意是：来自伊拉克中部沼泽地的问候，这里的干旱已然结束，水正重返大地。"
     },
     {
      "lang": "en",
-     "t": "'The space mission that's kept me awake at night'"
+     "t": "Greetings from Iraq's central marshes, where water is returning after drought"
     },
     {
      "lang": "en",
-     "t": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
+     "t": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well."
     }
    ]
   },
   {
    "id": "words",
    "title": "🔤 今日单词",
-   "sub": "hurt · tu",
-   "dur": 29.7,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg07.mp3?v=202612300941",
+   "sub": "online · los tenis",
+   "dur": 31.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
@@ -155,15 +168,15 @@
     },
     {
      "lang": "en",
-     "t": "hurt"
+     "t": "online"
     },
     {
      "lang": "zh",
-     "t": "意思是：伤害，疼。拼写是："
+     "t": "意思是：在线的。拼写是："
     },
     {
      "lang": "en",
-     "t": "h, u, r, t"
+     "t": "o, n, l, i, n, e"
     },
     {
      "lang": "zh",
@@ -171,7 +184,7 @@
     },
     {
      "lang": "en",
-     "t": "hurt"
+     "t": "online"
     },
     {
      "lang": "zh",
@@ -179,44 +192,40 @@
     },
     {
      "lang": "es",
-     "t": "tu"
+     "t": "los tenis"
     },
     {
      "lang": "zh",
-     "t": "意思是：你的。跟着读一遍。"
+     "t": "意思是：运动鞋。跟着读一遍。"
     },
     {
      "lang": "es",
-     "t": "tu"
+     "t": "los tenis"
     }
    ]
   },
   {
    "id": "quote",
    "title": "🎴 每日一句",
-   "sub": "易错",
-   "dur": 17.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg08.mp3?v=202612300941",
+   "sub": "口头禅",
+   "dur": 11.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "每日一句，今天说一个常见错误。不要说："
+     "t": "每日一句，今天是一句口头禅。"
     },
     {
      "lang": "en",
-     "t": "close the TV"
+     "t": "That's great"
     },
     {
      "lang": "zh",
-     "t": "应该说："
+     "t": "意思是：太好了"
     },
     {
      "lang": "en",
-     "t": "turn off the TV"
-    },
-    {
-     "lang": "zh",
-     "t": "关电视。关电器用 turn off"
+     "t": "That's great"
     }
    ],
    "opt": true
@@ -224,61 +233,61 @@
   {
    "id": "shadow",
    "title": "🗣️ 跟读",
-   "sub": "指挥倒车与安全",
-   "dur": 64.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg09.mp3?v=202612300941",
+   "sub": "和司机打交道",
+   "dur": 70.2,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "跟读练习，今天的场景是：指挥倒车与安全。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
+     "t": "跟读练习，今天的场景是：和司机打交道。先听中文，再听英文，然后留几秒，你跟着大声说一遍。"
     },
     {
      "lang": "zh",
-     "t": "摘挂前先放轮挡。"
+     "t": "我打电话问一下办公室。"
     },
     {
      "lang": "en",
-     "t": "Chock the wheels before you unhook."
+     "t": "I'll call the office and check."
     },
     {
      "lang": "en",
-     "t": "Chock the wheels before you unhook."
+     "t": "I'll call the office and check."
     },
     {
      "lang": "zh",
-     "t": "请穿安全背心。"
+     "t": "你的货还没准备好。"
     },
     {
      "lang": "en",
-     "t": "Please wear your safety vest."
+     "t": "Your load isn't ready yet."
     },
     {
      "lang": "en",
-     "t": "Please wear your safety vest."
+     "t": "Your load isn't ready yet."
     },
     {
      "lang": "zh",
-     "t": "注意脚下。"
+     "t": "你得先去办公室登记。"
     },
     {
      "lang": "en",
-     "t": "Watch your step."
+     "t": "You need to check in at the office first."
     },
     {
      "lang": "en",
-     "t": "Watch your step."
+     "t": "You need to check in at the office first."
     },
     {
      "lang": "zh",
-     "t": "请留在车里。"
+     "t": "请把单据拿到窗口。"
     },
     {
      "lang": "en",
-     "t": "Stay in your truck, please."
+     "t": "Please take your paperwork to the window."
     },
     {
      "lang": "en",
-     "t": "Stay in your truck, please."
+     "t": "Please take your paperwork to the window."
     },
     {
      "lang": "zh",
@@ -290,13 +299,13 @@
   {
    "id": "tip",
    "title": "💡 今日一招",
-   "sub": "忘了车停在哪",
-   "dur": 13.8,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg10.mp3?v=202612300941",
+   "sub": "旧袜子擦百叶窗",
+   "dur": 15.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "今日一招：忘了车停在哪。大停车场找车。做法：停好车拍一张照片，带上柱子的编号；或者在 Google 地图里点蓝点 → 「保存停车位置」。"
+     "t": "今日一招：旧袜子擦百叶窗。一片一片擦太慢。做法：把叶片调成水平；旧袜子套在手上，稍微沾湿；手指夹住一片叶子，从一头抹到另一头。"
     }
    ],
    "opt": true
@@ -304,13 +313,13 @@
   {
    "id": "otd",
    "title": "📜 历史上的今天",
-   "sub": "1853 · 1896 · 1999",
-   "dur": 26.3,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg11.mp3?v=202612300941",
+   "sub": "1981 · 1996 · 2018",
+   "dur": 28.7,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "历史上的今天。1853年，美国以1,000万美元购买墨西哥希拉河南部与格兰德河西部土地，约有77,700平方公里。1896年，菲律宾民族英雄黎刹在马尼拉被西班牙殖民政府以叛乱罪名枪决处死。1999年，连接厦门岛与海沧区的厦门海沧大桥完工。"
+     "t": "历史上的今天。1981年，马来西亚首相马哈蒂尔·穆罕默德宣布把马来亚半岛时间调快30分钟使之与东马时间相同，新加坡政府也随之更改，一直沿用至今。1996年，艾滋病新疗法鸡尾酒疗法发明。2018年，美国总统唐纳德·特朗普正式签署2018年亚洲再保证倡议法。"
     }
    ],
    "opt": true
@@ -318,21 +327,21 @@
   {
    "id": "poem",
    "title": "🖋️ 读苏轼",
-   "sub": "洗儿戏作",
-   "dur": 28.0,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg12.mp3?v=202612300941",
+   "sub": "惠州一绝（食荔枝）",
+   "dur": 29.0,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "读一首苏轼：洗儿戏作。写于1083年，他46岁，在黄州。"
+     "t": "读一首苏轼：惠州一绝（食荔枝）。写于1096年，他59岁，在惠州。"
     },
     {
      "lang": "zh",
-     "t": "人皆养子望聪明，我被聪明误一生。惟愿孩儿愚且鲁，无灾无难到公卿。"
+     "t": "罗浮山下四时春，卢橘杨梅次第新。日啖荔枝三百颗，不辞长作岭南人。"
     },
     {
      "lang": "zh",
-     "t": "白话意思是：别人养孩子都希望他聪明，我却被「聪明」耽误了一辈子。只希望我的孩子又笨又迟钝，一辈子没灾没难，一路做到大官。"
+     "t": "白话意思是：罗浮山下一年四季都是春天，枇杷、杨梅一样接一样地成熟。每天吃上三百颗荔枝，我情愿一辈子做个岭南人。"
     }
    ],
    "opt": true
@@ -341,12 +350,12 @@
    "id": "outro",
    "title": "👋 结束",
    "sub": "开车注意安全",
-   "dur": 5.5,
-   "url": "https://github.com/boliunew/tools/releases/download/radio/seg13.mp3?v=202612300941",
+   "dur": 6.1,
+   "url": "https://github.com/boliunew/tools/releases/download/radio/seg14.mp3?v=202612310955",
    "text": [
     {
      "lang": "zh",
-     "t": "电台播完了。祝你一路顺风，今天顺顺利利！"
+     "t": "今天的内容就这些。专心开车，安全第一，下次见！"
     }
    ]
   }
