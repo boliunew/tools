@@ -1,86 +1,86 @@
 {
  "location": "San Jose, CA",
- "eventsUpdatedAt": "2026-12-29T14:48:27.210258Z",
+ "eventsUpdatedAt": "2026-12-30T23:54:01.547960Z",
  "ranges": {
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Yuletide Oddities Market",
-   "date": "2026-12-29",
+   "title": "Christmas in the Park",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "10:00 AM",
-   "endTime": "8:00 PM",
-   "venue": "Winchester Mystery House",
+   "dayLabel": "周三",
+   "startTime": "12:00 PM",
+   "endTime": "10:00 PM",
+   "venue": "Plaza de San José",
    "city": "San Jose",
-   "category": "Market",
-   "price": "$5",
-   "note": "Oddities market; mansion tours ticketed separately.",
-   "sourceUrl": "https://dosidequests.com/us/ca/san-jose/events/yuletide-oddities-market--6eOAiu1XT6LHxsbKgHcWUt"
+   "category": "Holiday",
+   "price": "Free",
+   "note": "Downtown holiday display open noon to 10 p.m. on Wednesdays during its Nov. 27–Jan. 3 season.",
+   "sourceUrl": "https://christmasinthepark.com/events/downtown-park/"
   },
   {
    "bucket": "today",
-   "title": "Christmas in the Park",
-   "date": "2026-12-29",
+   "title": "Winter Wonderland",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "12:00 PM",
-   "endTime": "10:00 PM",
-   "venue": "Plaza de San Jose",
+   "dayLabel": "周三",
+   "startTime": "4:00 PM",
+   "endTime": "11:00 PM",
+   "venue": "Downtown San Jose",
    "city": "San Jose",
-   "category": "Family",
+   "category": "Holiday",
    "price": "Free",
-   "note": "Downtown holiday display.",
-   "sourceUrl": "https://madeinsanjose.com/events/christmas-in-the-park-downtown-san-jose-2026-12-29"
+   "note": "Holiday carnival with rides and live music; free admission, rides cost extra, open 4–11 p.m. Dec. 28–Jan. 1.",
+   "sourceUrl": "https://www.thesanjoseblog.com/2026/12/winter-wonderland-runs-through-jan-3-in.html"
   },
   {
    "bucket": "today",
    "title": "San Jose Holiday Lights",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "4:30 PM",
    "endTime": "10:30 PM",
    "venue": "Discovery Meadow",
    "city": "San Jose",
-   "category": "Family",
-   "price": "Tickets",
-   "note": "Holiday lights at Discovery Meadow.",
-   "sourceUrl": "http://madeinsanjose.com/news/whats-on-san-jose-2026-12-28"
+   "category": "Holiday Lights",
+   "price": "$25",
+   "note": "Walk-through light festival open nightly 4:30–10:30 p.m.; weekday general admission is $25.",
+   "sourceUrl": "https://www.sanjoseholidaylights.com/tickets"
   },
   {
    "bucket": "today",
-   "title": "Sharks vs Flames Watch Party",
-   "date": "2026-12-29",
+   "title": "Women's Basketball: San Jose State vs. Grand Canyon",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "5:00 PM",
+   "dayLabel": "周三",
+   "startTime": "7:00 PM",
    "endTime": null,
-   "venue": "The Plex",
+   "venue": "Provident Credit Union Event Center",
    "city": "San Jose",
    "category": "Sports",
-   "price": "Free",
-   "note": "Watch the Sharks take on Calgary on giant screens.",
-   "sourceUrl": "http://madeinsanjose.com/events/sharks-vs-flames-watch-party-2026-12-29"
+   "price": "Tickets",
+   "note": "San José State opens Mountain West play at home against Grand Canyon with a 7 p.m. tip.",
+   "sourceUrl": "https://sjsuspartans.com/news/2026/12/29/spartans-open-mountain-west-play-wednesday-hosting-gcu"
   },
   {
    "bucket": "today",
-   "title": "Santana Row Snow Showers",
-   "date": "2026-12-29",
+   "title": "San Jose Sea Lions vs. Boston Fleet",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "6:00 PM",
-   "endTime": "8:00 PM",
-   "venue": "Santana Row",
+   "dayLabel": "周三",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "SAP Center",
    "city": "San Jose",
-   "category": "Family",
-   "price": "Free",
-   "note": "Snow showers and holiday tunes every 30 minutes.",
-   "sourceUrl": "https://madeinsanjose.com/events/santana-row-snow-showers-2026-12-29"
+   "category": "Sports",
+   "price": "Tickets",
+   "note": "PWHL home game for the San Jose Sea Lions against the Boston Fleet.",
+   "sourceUrl": "https://www.thepwhl.com/en/teams/boston-fleet/schedule"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 48,
-   "feelsLike": 43,
-   "high": 56,
-   "low": 47,
+   "temp": 53,
+   "feelsLike": 50,
+   "high": 57,
+   "low": 49,
    "description": "Overcast",
-   "precipChance": 100,
-   "humidity": 89,
-   "wind": "8 mph",
-   "uvIndex": 2,
-   "airQualityIndex": 24,
+   "precipChance": 86,
+   "humidity": 84,
+   "wind": "5 mph",
+   "uvIndex": 1,
+   "airQualityIndex": 40,
    "airQualityDescription": "Good"
   },
   "today": {
-   "date": "2026-12-29",
-   "high": 56,
-   "low": 47,
-   "precipChance": 100,
-   "summary": "Rain. Highs around 56 and lows around 47."
+   "date": "2026-12-30",
+   "high": 57,
+   "low": 49,
+   "precipChance": 86,
+   "summary": "Rain. Highs around 57 and lows around 49."
   },
   "daily": [
    {
-    "date": "2026-12-29",
-    "high": 56,
-    "low": 47,
-    "precipChance": 100
-   },
-   {
     "date": "2026-12-30",
-    "high": 55,
+    "high": 57,
     "low": 49,
-    "precipChance": 97
+    "precipChance": 86
    },
    {
     "date": "2026-12-31",
-    "high": 54,
-    "low": 49,
-    "precipChance": 81
+    "high": 53,
+    "low": 45,
+    "precipChance": 82
    },
    {
     "date": "2027-01-01",
-    "high": 57,
-    "low": 50,
-    "precipChance": 90
+    "high": 53,
+    "low": 45,
+    "precipChance": 57
    },
    {
     "date": "2027-01-02",
-    "high": 53,
-    "low": 47,
-    "precipChance": 29
+    "high": 56,
+    "low": 46,
+    "precipChance": 42
    },
    {
     "date": "2027-01-03",
-    "high": 53,
-    "low": 47,
-    "precipChance": 89
+    "high": 56,
+    "low": 46,
+    "precipChance": 90
    },
    {
     "date": "2027-01-04",
-    "high": 55,
-    "low": 47,
-    "precipChance": 54
+    "high": 56,
+    "low": 46,
+    "precipChance": 21
+   },
+   {
+    "date": "2027-01-05",
+    "high": 56,
+    "low": 52,
+    "precipChance": 38
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 53,
-    "low": 47,
-    "precipChance": 29,
-    "summary": "Light drizzle. Highs around 53 and lows around 47.",
+    "high": 56,
+    "low": 46,
+    "precipChance": 42,
+    "summary": "Overcast. Highs around 56 and lows around 46.",
     "wind": "10 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 53,
-    "low": 47,
-    "precipChance": 89,
-    "summary": "Showers. Highs around 53 and lows around 47.",
-    "wind": "14 mph",
+    "high": 56,
+    "low": 46,
+    "precipChance": 90,
+    "summary": "Rain. Highs around 56 and lows around 46.",
+    "wind": "15 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-29T14:47:19.758430Z",
+  "fetchedAt": "2026-12-30T23:52:46.012377Z",
   "location": "San Jose, CA"
  }
 }

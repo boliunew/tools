@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-29T14:48:27.211157Z",
+ "eventsUpdatedAt": "2026-12-30T23:54:01.548828Z",
  "ranges": {
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Bandfest",
-   "date": "2026-12-29",
+   "title": "Rose Parade Decorating Places",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
+   "dayLabel": "周三",
    "startTime": "10:00 AM",
+   "endTime": "7:00 PM",
+   "venue": "Rosemont Pavilion",
+   "city": "Pasadena",
+   "category": "Festival",
+   "price": "$31.50",
+   "note": "Watch volunteers finish Rose Parade floats up close, with last entry at 6:00 PM and online-only tickets.",
+   "sourceUrl": "http://www.altadena-now.com/main/town-life/just-two-more-days-remain-for-public-viewing-of-rose-parade-float-decorating/"
+  },
+  {
+   "bucket": "today",
+   "title": "Disney Presents The Lion King (Touring)",
+   "date": "2026-12-30",
+   "day": "today",
+   "dayLabel": "周三",
+   "startTime": "1:00 PM",
    "endTime": null,
-   "venue": "Tournament of Roses Parade",
+   "venue": "Hollywood Pantages Theatre",
    "city": "Los Angeles",
-   "category": "Music",
-   "price": "Tickets",
-   "note": "Rose Parade band performances.",
-   "sourceUrl": "https://discoverevents.us/us/california/los-angeles?day=tomorrow&page=2"
+   "category": "Theatre",
+   "price": "From $178",
+   "note": "Afternoon touring performance of The Lion King at the Hollywood Pantages Theatre.",
+   "sourceUrl": "https://www.ticketslosangeles.org/the-lion-king/2026-12-30/"
   },
   {
    "bucket": "today",
-   "title": "Kwanzaa Celebration & Ujamaa Marketplace",
-   "date": "2026-12-29",
+   "title": "Los Angeles Kings vs. Toronto Maple Leafs",
+   "date": "2026-12-30",
    "day": "today",
-   "dayLabel": "周二",
-   "startTime": "2:00 PM",
-   "endTime": "6:00 PM",
-   "venue": "A C Bilbrew Library",
-   "city": "Los Angeles",
-   "category": "Community",
-   "price": "Free",
-   "note": "Kwanzaa celebration and marketplace; free admission and parking.",
-   "sourceUrl": "https://www.eventbrite.com/e/kwanzaa-celebration-ujamaa-marketplace-tickets-2007891023101?aff=ebdssbdestsearch"
-  },
-  {
-   "bucket": "today",
-   "title": "Los Feliz Night Market",
-   "date": "2026-12-29",
-   "day": "today",
-   "dayLabel": "周二",
-   "startTime": "5:00 PM",
-   "endTime": "10:30 PM",
-   "venue": "6427 Lankershim Blvd, North Hollywood",
-   "city": "Los Angeles",
-   "category": "Market",
-   "price": "Free",
-   "note": "Free open-air street food market.",
-   "sourceUrl": "https://otbla.com/tags/los-angeles/"
-  },
-  {
-   "bucket": "today",
-   "title": "L.A.'s Wildest Holiday Tradition at the LA Zoo",
-   "date": "2026-12-29",
-   "day": "today",
-   "dayLabel": "周二",
-   "startTime": "6:00 PM",
-   "endTime": null,
-   "venue": "Los Angeles Zoo and Botanical Gardens",
-   "city": "Los Angeles",
-   "category": "Family",
-   "price": "Tickets",
-   "note": "Holiday tradition at the LA Zoo, through Dec 29.",
-   "sourceUrl": "https://otbla.com/tags/los-angeles/"
-  },
-  {
-   "bucket": "today",
-   "title": "Houston Rockets at Los Angeles Lakers",
-   "date": "2026-12-29",
-   "day": "today",
-   "dayLabel": "周二",
-   "startTime": "7:30 PM",
+   "dayLabel": "周三",
+   "startTime": "7:00 PM",
    "endTime": null,
    "venue": "Crypto.com Arena",
    "city": "Los Angeles",
    "category": "Sports",
+   "price": "From $61",
+   "note": "The Kings host the Toronto Maple Leafs in an evening NHL game downtown.",
+   "sourceUrl": "https://www.ticketslosangeles.org/los-angeles-kings/2026-12-30/"
+  },
+  {
+   "bucket": "today",
+   "title": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-30",
+   "day": "today",
+   "dayLabel": "周三",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Dolby Theatre",
+   "city": "Hollywood",
+   "category": "Theatre",
    "price": "Tickets",
-   "note": "NBA game.",
-   "sourceUrl": "https://discoverevents.us/us/california/los-angeles?day=tomorrow&page=2"
+   "note": "Jinkx Monsoon and BenDeLaCreme bring their holiday show to the Dolby Theatre.",
+   "sourceUrl": "https://www.ticketmaster.com/venue/74167"
+  },
+  {
+   "bucket": "today",
+   "title": "John Mulaney: Mister Whatever",
+   "date": "2026-12-30",
+   "day": "today",
+   "dayLabel": "周三",
+   "startTime": "7:30 PM",
+   "endTime": null,
+   "venue": "The Wiltern",
+   "city": "Los Angeles",
+   "category": "Comedy",
+   "price": "Tickets",
+   "note": "John Mulaney performs his Mister Whatever stand-up show at The Wiltern.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?ac_link=tmholiday23_gg_fam&page=3&categoryId=KZFzniwnSyZfZ7v7na"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 53,
-   "feelsLike": 52,
-   "high": 61,
-   "low": 52,
-   "description": "Mainly clear",
-   "precipChance": 49,
-   "humidity": 94,
-   "wind": "4 mph",
-   "uvIndex": 3,
-   "airQualityIndex": 66,
+   "temp": 58,
+   "feelsLike": 58,
+   "high": 60,
+   "low": 53,
+   "description": "Overcast",
+   "precipChance": 71,
+   "humidity": 96,
+   "wind": "7 mph",
+   "uvIndex": 0,
+   "airQualityIndex": 58,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-29",
-   "high": 61,
-   "low": 52,
-   "precipChance": 49,
-   "summary": "Drizzle. Highs around 61 and lows around 52."
+   "date": "2026-12-30",
+   "high": 60,
+   "low": 53,
+   "precipChance": 71,
+   "summary": "Rain. Highs around 60 and lows around 53."
   },
   "daily": [
    {
-    "date": "2026-12-29",
-    "high": 61,
-    "low": 52,
-    "precipChance": 49
-   },
-   {
     "date": "2026-12-30",
     "high": 60,
-    "low": 54,
-    "precipChance": 100
+    "low": 53,
+    "precipChance": 71
    },
    {
     "date": "2026-12-31",
     "high": 63,
-    "low": 56,
-    "precipChance": 100
+    "low": 52,
+    "precipChance": 94
    },
    {
     "date": "2027-01-01",
     "high": 61,
-    "low": 55,
+    "low": 50,
     "precipChance": 100
    },
    {
     "date": "2027-01-02",
-    "high": 60,
-    "low": 55,
-    "precipChance": 64
+    "high": 62,
+    "low": 51,
+    "precipChance": 42
    },
    {
     "date": "2027-01-03",
     "high": 61,
-    "low": 55,
-    "precipChance": 57
+    "low": 53,
+    "precipChance": 52
    },
    {
     "date": "2027-01-04",
-    "high": 62,
-    "low": 54,
-    "precipChance": 59
+    "high": 63,
+    "low": 58,
+    "precipChance": 52
+   },
+   {
+    "date": "2027-01-05",
+    "high": 66,
+    "low": 57,
+    "precipChance": 13
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 60,
-    "low": 55,
-    "precipChance": 64,
-    "summary": "Light showers. Highs around 60 and lows around 55.",
-    "wind": "22 mph",
+    "high": 62,
+    "low": 51,
+    "precipChance": 42,
+    "summary": "Overcast. Highs around 62 and lows around 51.",
+    "wind": "12 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
     "high": 61,
-    "low": 55,
-    "precipChance": 57,
-    "summary": "Light drizzle. Highs around 61 and lows around 55.",
-    "wind": "5 mph",
+    "low": 53,
+    "precipChance": 52,
+    "summary": "Overcast. Highs around 61 and lows around 53.",
+    "wind": "7 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-29T14:47:22.029069Z",
+  "fetchedAt": "2026-12-30T23:52:48.208556Z",
   "location": "Los Angeles, CA"
  }
 }
