@@ -1,86 +1,86 @@
 {
  "location": "Los Angeles, CA",
- "eventsUpdatedAt": "2026-12-31T05:54:39.565962Z",
+ "eventsUpdatedAt": "2026-12-31T11:54:43.160594Z",
  "ranges": {
-  "today": "2026-12-30",
+  "today": "2026-12-31",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Rose Parade Decorating Places",
-   "date": "2026-12-30",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "10:00 AM",
-   "endTime": "7:00 PM",
-   "venue": "Rosemont Pavilion",
-   "city": "Pasadena",
-   "category": "Festival",
-   "price": "$31.50",
-   "note": "Watch volunteers finish Rose Parade floats up close, with last entry at 6:00 PM and online-only tickets.",
-   "sourceUrl": "http://www.altadena-now.com/main/town-life/just-two-more-days-remain-for-public-viewing-of-rose-parade-float-decorating/"
-  },
-  {
-   "bucket": "today",
    "title": "Disney Presents The Lion King (Touring)",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周四",
    "startTime": "1:00 PM",
    "endTime": null,
    "venue": "Hollywood Pantages Theatre",
    "city": "Los Angeles",
    "category": "Theatre",
-   "price": "From $178",
-   "note": "Afternoon touring performance of The Lion King at the Hollywood Pantages Theatre.",
-   "sourceUrl": "https://www.ticketslosangeles.org/the-lion-king/2026-12-30/"
-  },
-  {
-   "bucket": "today",
-   "title": "Los Angeles Kings vs. Toronto Maple Leafs",
-   "date": "2026-12-30",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "7:00 PM",
-   "endTime": null,
-   "venue": "Crypto.com Arena",
-   "city": "Los Angeles",
-   "category": "Sports",
-   "price": "From $61",
-   "note": "The Kings host the Toronto Maple Leafs in an evening NHL game downtown.",
-   "sourceUrl": "https://www.ticketslosangeles.org/los-angeles-kings/2026-12-30/"
-  },
-  {
-   "bucket": "today",
-   "title": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
-   "date": "2026-12-30",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "7:00 PM",
-   "endTime": null,
-   "venue": "Dolby Theatre",
-   "city": "Hollywood",
-   "category": "Theatre",
    "price": "Tickets",
-   "note": "Jinkx Monsoon and BenDeLaCreme bring their holiday show to the Dolby Theatre.",
-   "sourceUrl": "https://www.ticketmaster.com/venue/74167"
+   "note": "New Year's Eve matinee of the touring production at the Pantages.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=31"
+  },
+  {
+   "bucket": "today",
+   "title": "A Yacht Rock NYE with Christopher Cross",
+   "date": "2026-12-31",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Walt Disney Concert Hall",
+   "city": "Los Angeles",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Christopher Cross rings in 2027 with a yacht rock New Year's Eve concert.",
+   "sourceUrl": "https://otbla.com/tags/new-years-eve/"
   },
   {
    "bucket": "today",
    "title": "John Mulaney: Mister Whatever",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周四",
    "startTime": "7:30 PM",
    "endTime": null,
    "venue": "The Wiltern",
    "city": "Los Angeles",
    "category": "Comedy",
    "price": "Tickets",
-   "note": "John Mulaney performs his Mister Whatever stand-up show at The Wiltern.",
-   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?ac_link=tmholiday23_gg_fam&page=3&categoryId=KZFzniwnSyZfZ7v7na"
+   "note": "New Year's Eve stand-up at The Wiltern.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=31"
+  },
+  {
+   "bucket": "today",
+   "title": "A New Year's Celebration with Seth MacFarlane & His Orchestra",
+   "date": "2026-12-31",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "8:00 PM",
+   "endTime": null,
+   "venue": "Blue Note Los Angeles",
+   "city": "Los Angeles",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Seth MacFarlane and his orchestra play Blue Note Los Angeles on New Year's Eve.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/los-angeles?msockid=02b74fe7b99d6d31009c58f4b86f6c1f&page=31"
+  },
+  {
+   "bucket": "today",
+   "title": "NYE with Ozomatli and Cut Chemist with Cochemea",
+   "date": "2026-12-31",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "9:15 PM",
+   "endTime": null,
+   "venue": "The Mint",
+   "city": "Los Angeles",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Ozomatli with former member Cut Chemist and Cochemea at The Mint.",
+   "sourceUrl": "https://soundfalcon.ai/concerts/this-week/"
   }
  ],
  "events": [
@@ -192,66 +192,66 @@
  ],
  "weather": {
   "current": {
-   "temp": 63,
-   "feelsLike": 63,
-   "high": 60,
-   "low": 55,
-   "description": "Cloudy",
-   "precipChance": 99,
-   "humidity": 83,
-   "wind": "5 mph",
-   "uvIndex": 0,
-   "airQualityIndex": 58,
+   "temp": 60,
+   "feelsLike": 60,
+   "high": 63,
+   "low": 56,
+   "description": "Rain",
+   "precipChance": 88,
+   "humidity": 95,
+   "wind": "8 mph",
+   "uvIndex": 2,
+   "airQualityIndex": 53,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-30",
-   "high": 60,
-   "low": 55,
-   "precipChance": 99,
-   "summary": "Rain. Highs around 60 and lows around 55."
+   "date": "2026-12-31",
+   "high": 63,
+   "low": 56,
+   "precipChance": 88,
+   "summary": "Heavy rain. Highs around 63 and lows around 56."
   },
   "daily": [
    {
-    "date": "2026-12-30",
-    "high": 60,
-    "low": 55,
-    "precipChance": 99
-   },
-   {
     "date": "2026-12-31",
-    "high": 64,
-    "low": 54,
-    "precipChance": 99
+    "high": 63,
+    "low": 56,
+    "precipChance": 88
    },
    {
     "date": "2027-01-01",
-    "high": 62,
-    "low": 47,
+    "high": 60,
+    "low": 51,
     "precipChance": 100
    },
    {
     "date": "2027-01-02",
     "high": 63,
-    "low": 45,
-    "precipChance": 25
+    "low": 52,
+    "precipChance": 100
    },
    {
     "date": "2027-01-03",
     "high": 62,
-    "low": 48,
-    "precipChance": 40
+    "low": 53,
+    "precipChance": 47
    },
    {
     "date": "2027-01-04",
     "high": 65,
-    "low": 49,
+    "low": 57,
     "precipChance": 40
    },
    {
     "date": "2027-01-05",
-    "high": 68,
-    "low": 49,
+    "high": 65,
+    "low": 59,
+    "precipChance": 5
+   },
+   {
+    "date": "2027-01-06",
+    "high": 69,
+    "low": 58,
     "precipChance": 4
    }
   ],
@@ -260,24 +260,24 @@
     "date": "2027-01-02",
     "day": "sat",
     "high": 63,
-    "low": 45,
-    "precipChance": 25,
-    "summary": "Chance Light Rain then Sunny. Highs around 63 and lows around 45.",
-    "wind": "5 mph",
+    "low": 52,
+    "precipChance": 100,
+    "summary": "Rain. Highs around 63 and lows around 52.",
+    "wind": "18 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
     "high": 62,
-    "low": 48,
-    "precipChance": 40,
-    "summary": "Mostly Sunny then Chance Light Rain. Highs around 62 and lows around 48.",
-    "wind": "5 mph",
+    "low": 53,
+    "precipChance": 47,
+    "summary": "Light drizzle. Highs around 62 and lows around 53.",
+    "wind": "6 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-31T05:53:22.392524Z",
+  "fetchedAt": "2026-12-31T11:52:55.313445Z",
   "location": "Los Angeles, CA"
  }
 }

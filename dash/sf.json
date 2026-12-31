@@ -1,86 +1,86 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-31T05:54:39.564381Z",
+ "eventsUpdatedAt": "2026-12-31T11:54:43.159142Z",
  "ranges": {
-  "today": "2026-12-30",
+  "today": "2026-12-31",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Japanese Tea Garden’s Free Admission Hour",
-   "date": "2026-12-30",
+   "title": "American Bach Soloists: A Baroque New Year's Eve",
+   "date": "2026-12-31",
    "day": "today",
-   "dayLabel": "周三",
-   "startTime": "9:00 AM",
-   "endTime": "10:00 AM",
-   "venue": "Japanese Tea Garden",
-   "city": "San Francisco",
-   "category": "Outdoors",
-   "price": "Free",
-   "note": "Free admission hour at the Japanese Tea Garden in Golden Gate Park.",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/30/"
-  },
-  {
-   "bucket": "today",
-   "title": "Free Admission Day at Yerba Buena Center for the Arts (YBCA)",
-   "date": "2026-12-30",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "11:00 AM",
-   "endTime": "5:00 PM",
-   "venue": "Yerba Buena Center for the Arts",
-   "city": "San Francisco",
-   "category": "Art & Museums",
-   "price": "Free",
-   "note": "Free admission day at YBCA for contemporary art, performance, and film.",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/30/"
-  },
-  {
-   "bucket": "today",
-   "title": "Golden State Warriors vs. Houston Rockets",
-   "date": "2026-12-30",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "7:00 PM",
+   "dayLabel": "周四",
+   "startTime": "4:00 PM",
    "endTime": null,
-   "venue": "Chase Center",
-   "city": "San Francisco",
-   "category": "Sports",
-   "price": "Tickets",
-   "note": "The Warriors host the Houston Rockets at Chase Center.",
-   "sourceUrl": "https://www.chasecenter.com/events/20261230-gsw-vs-hou/"
-  },
-  {
-   "bucket": "today",
-   "title": "SF Chamber Orchestra: Rising Stars, A New Year’s Celebration",
-   "date": "2026-12-30",
-   "day": "today",
-   "dayLabel": "周三",
-   "startTime": "7:30 PM",
-   "endTime": "9:30 PM",
    "venue": "Herbst Theatre",
    "city": "San Francisco",
-   "category": "Classical Music",
-   "price": "Free",
-   "note": "Free concert featuring pianist Isabel Feng and Mozart’s Jupiter Symphony.",
-   "sourceUrl": "https://sf.funcheap.com/2026/12/30/"
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Early-evening Baroque concert at Herbst Theatre, 401 Van Ness Avenue.",
+   "sourceUrl": "https://www.experism.com/san-francisco/new-years-eve"
+  },
+  {
+   "bucket": "today",
+   "title": "Kali Uchis (18+)",
+   "date": "2026-12-31",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "5:00 PM",
+   "endTime": null,
+   "venue": "Pier 80",
+   "city": "San Francisco",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "New Year's Eve show at Pier 80, ages 18+.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-francisco?ac_link=blog&page=37"
+  },
+  {
+   "bucket": "today",
+   "title": "Paula West New Year's Eve Concert",
+   "date": "2026-12-31",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Feinstein's at The Nikko",
+   "city": "San Francisco",
+   "category": "Music",
+   "price": "Tickets",
+   "note": "Paula West plays a New Year's Eve concert at Feinstein's.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-francisco?ac_link=blog&page=37"
+  },
+  {
+   "bucket": "today",
+   "title": "Greg Proops: New Year's Eve Show",
+   "date": "2026-12-31",
+   "day": "today",
+   "dayLabel": "周四",
+   "startTime": "7:00 PM",
+   "endTime": null,
+   "venue": "Punch Line Comedy Club",
+   "city": "San Francisco",
+   "category": "Comedy",
+   "price": "Tickets",
+   "note": "New Year's Eve stand-up at Punch Line Comedy Club.",
+   "sourceUrl": "https://www.ticketmaster.com/discover/san-francisco?ac_link=blog&page=37"
   },
   {
    "bucket": "today",
    "title": "ILLENIUM (18+)",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "day": "today",
-   "dayLabel": "周三",
+   "dayLabel": "周四",
    "startTime": "8:00 PM",
    "endTime": null,
    "venue": "Bill Graham Civic Auditorium",
    "city": "San Francisco",
-   "category": "Concert",
+   "category": "Music",
    "price": "Tickets",
-   "note": "Electronic artist ILLENIUM performs an 18-and-over concert at Bill Graham Civic Auditorium.",
-   "sourceUrl": "https://www.concertaddicts.com/new/concert-event-listings/usa/n-california-n-nevada/illenium--bill-graham-civic-auditorium--2026-12-30--G5vYZ_Kj0LtB6"
+   "note": "New Year's Eve night two of a two-night stand, ages 18+.",
+   "sourceUrl": "https://www.experism.com/san-francisco/new-years-eve"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 54,
-   "feelsLike": 54,
-   "high": 57,
-   "low": 49,
-   "description": "Light Rain",
-   "precipChance": 96,
-   "humidity": 73,
-   "wind": "9 mph",
-   "uvIndex": 2,
-   "airQualityIndex": 45,
-   "airQualityDescription": "Good"
+   "temp": 52,
+   "feelsLike": 46,
+   "high": 55,
+   "low": 48,
+   "description": "Overcast",
+   "precipChance": 85,
+   "humidity": 84,
+   "wind": "12 mph",
+   "uvIndex": 3,
+   "airQualityIndex": 51,
+   "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-30",
-   "high": 57,
-   "low": 49,
-   "precipChance": 96,
-   "summary": "Light Rain. Highs around 57 and lows around 49."
+   "date": "2026-12-31",
+   "high": 55,
+   "low": 48,
+   "precipChance": 85,
+   "summary": "Rain. Highs around 55 and lows around 48."
   },
   "daily": [
    {
-    "date": "2026-12-30",
-    "high": 57,
-    "low": 49,
-    "precipChance": 96
-   },
-   {
     "date": "2026-12-31",
-    "high": 56,
-    "low": 45,
-    "precipChance": 88
+    "high": 55,
+    "low": 48,
+    "precipChance": 85
    },
    {
     "date": "2027-01-01",
-    "high": 54,
+    "high": 52,
     "low": 46,
-    "precipChance": 62
+    "precipChance": 27
    },
    {
     "date": "2027-01-02",
-    "high": 56,
-    "low": 48,
-    "precipChance": 12
+    "high": 55,
+    "low": 51,
+    "precipChance": 90
    },
    {
     "date": "2027-01-03",
-    "high": 59,
-    "low": 47,
-    "precipChance": 99
+    "high": 58,
+    "low": 51,
+    "precipChance": 94
    },
    {
     "date": "2027-01-04",
-    "high": 57,
-    "low": 47,
-    "precipChance": 30
+    "high": 60,
+    "low": 52,
+    "precipChance": 50
    },
    {
     "date": "2027-01-05",
-    "high": 59,
-    "low": 51,
-    "precipChance": 57
+    "high": 60,
+    "low": 57,
+    "precipChance": 70
+   },
+   {
+    "date": "2027-01-06",
+    "high": 61,
+    "low": 60,
+    "precipChance": 56
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 56,
-    "low": 48,
-    "precipChance": 12,
-    "summary": "Mostly Sunny. Highs around 56 and lows around 48.",
-    "wind": "14 mph",
+    "high": 55,
+    "low": 51,
+    "precipChance": 90,
+    "summary": "Drizzle. Highs around 55 and lows around 51.",
+    "wind": "26 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 59,
-    "low": 47,
-    "precipChance": 99,
-    "summary": "Rain. Highs around 59 and lows around 47.",
-    "wind": "15 mph",
+    "high": 58,
+    "low": 51,
+    "precipChance": 94,
+    "summary": "Showers. Highs around 58 and lows around 51.",
+    "wind": "27 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-31T05:53:06.795395Z",
+  "fetchedAt": "2026-12-31T11:52:51.036786Z",
   "location": "San Francisco, CA"
  }
 }
