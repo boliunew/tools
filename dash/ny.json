@@ -1,86 +1,86 @@
 {
  "location": "New York, NY",
- "eventsUpdatedAt": "2027-01-01T01:01:10.631897Z",
+ "eventsUpdatedAt": "2027-01-01T05:53:59.149911Z",
  "ranges": {
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "sat": "2027-01-02",
   "sun": "2027-01-03"
  },
  "todayEvents": [
   {
    "bucket": "today",
-   "title": "Christmas Spectacular Starring the Radio City Rockettes",
-   "date": "2026-12-31",
+   "title": "Coney Island Polar Bear Plunge",
+   "date": "2027-01-01",
    "day": "today",
-   "dayLabel": "周四",
+   "dayLabel": "周五",
    "startTime": "11:00 AM",
+   "endTime": "1:30 PM",
+   "venue": "Coney Island Beach at Stillwell Ave",
+   "city": "Brooklyn",
+   "category": "Festival",
+   "price": "Free",
+   "note": "124th annual New Year's Day plunge; watching is free.",
+   "sourceUrl": "https://recs.nyc/day/2027-01-01"
+  },
+  {
+   "bucket": "today",
+   "title": "Winter Village at Bryant Park",
+   "date": "2027-01-01",
+   "day": "today",
+   "dayLabel": "周五",
+   "startTime": "11:00 AM",
+   "endTime": "8:00 PM",
+   "venue": "Bryant Park",
+   "city": "New York",
+   "category": "Market",
+   "price": "Free",
+   "note": "Holiday shops open 11 AM to 8 PM on New Year's Day; rink open to midnight.",
+   "sourceUrl": "https://themoveweekly.com/nyc/new-years-day-date-plans/"
+  },
+  {
+   "bucket": "today",
+   "title": "Big Apple Circus",
+   "date": "2027-01-01",
+   "day": "today",
+   "dayLabel": "周五",
+   "startTime": "12:00 PM",
+   "endTime": null,
+   "venue": "Marx Brothers Playground",
+   "city": "New York",
+   "category": "Circus",
+   "price": "Tickets",
+   "note": "New Year's Day shows at noon and 4 PM.",
+   "sourceUrl": "https://whosly.app/events/new-york/new-years-day"
+  },
+  {
+   "bucket": "today",
+   "title": "Christmas Spectacular Starring the Radio City Rockettes",
+   "date": "2027-01-01",
+   "day": "today",
+   "dayLabel": "周五",
+   "startTime": "1:00 PM",
    "endTime": null,
    "venue": "Radio City Music Hall",
    "city": "New York",
    "category": "Theatre",
    "price": "Tickets",
-   "note": "New Year's Eve performances at 11:00 AM and 2:00 PM.",
-   "sourceUrl": "https://7days7nights.com/events"
+   "note": "New Year's Day performances at 1, 4 and 7 PM.",
+   "sourceUrl": "https://whosly.app/events/new-york/new-years-day"
   },
   {
    "bucket": "today",
-   "title": "Harlem Gospel Choir — New Year's Eve Brunch Show",
-   "date": "2026-12-31",
+   "title": "New Year's Day Poetry Marathon",
+   "date": "2027-01-01",
    "day": "today",
-   "dayLabel": "周四",
-   "startTime": "1:30 PM",
-   "endTime": null,
-   "venue": "Blue Note Jazz Club",
+   "dayLabel": "周五",
+   "startTime": "1:00 PM",
+   "endTime": "12:00 AM",
+   "venue": "St. Mark's Church in-the-Bowery",
    "city": "New York",
-   "category": "Music",
+   "category": "Poetry",
    "price": "Tickets",
-   "note": "The Harlem Gospel Choir plays a New Year's Eve brunch set at Blue Note.",
-   "sourceUrl": "http://7days7nights.com/events/city/new-york"
-  },
-  {
-   "bucket": "today",
-   "title": "George Balanchine's The Nutcracker — New Year's Eve Matinee",
-   "date": "2026-12-31",
-   "day": "today",
-   "dayLabel": "周四",
-   "startTime": "2:00 PM",
-   "endTime": null,
-   "venue": "David H. Koch Theater",
-   "city": "New York",
-   "category": "Ballet",
-   "price": "Tickets",
-   "note": "New York City Ballet's Nutcracker plays a New Year's Eve matinee at Lincoln Center.",
-   "sourceUrl": "http://7days7nights.com/events/city/new-york"
-  },
-  {
-   "bucket": "today",
-   "title": "New Year's Eve in Times Square",
-   "date": "2026-12-31",
-   "day": "today",
-   "dayLabel": "周四",
-   "startTime": "3:00 PM",
-   "endTime": "11:59 PM",
-   "venue": "Times Square",
-   "city": "New York",
-   "category": "Festival",
-   "price": "Free",
-   "note": "Viewing areas open at 3 PM for the Times Square ball drop at 11:59 PM.",
-   "sourceUrl": "https://stumblday.com/things-to-do/nyc/new-years-eve-weekend"
-  },
-  {
-   "bucket": "today",
-   "title": "Zarna Garg: Million Dollar Excuses",
-   "date": "2026-12-31",
-   "day": "today",
-   "dayLabel": "周四",
-   "startTime": "5:30 PM",
-   "endTime": null,
-   "venue": "Beacon Theatre",
-   "city": "New York",
-   "category": "Comedy",
-   "price": "Tickets",
-   "note": "Zarna Garg performs at the Beacon Theatre on New Year's Eve; doors at 4:30 PM.",
-   "sourceUrl": "http://7days7nights.com/events/city/new-york"
+   "note": "The Poetry Project's 53rd New Year's Day Marathon, 1 PM until midnight.",
+   "sourceUrl": "https://whosly.app/events/new-york/new-years-day"
   }
  ],
  "events": [
@@ -192,92 +192,92 @@
  ],
  "weather": {
   "current": {
-   "temp": 43,
-   "feelsLike": 40,
-   "high": 46,
-   "low": 30,
+   "temp": 31,
+   "feelsLike": 25,
+   "high": 43,
+   "low": 31,
    "description": "Clear",
-   "precipChance": 0,
-   "humidity": 38,
-   "wind": "5 mph",
+   "precipChance": 2,
+   "humidity": 70,
+   "wind": "4 mph",
    "uvIndex": 2,
-   "airQualityIndex": 52,
+   "airQualityIndex": 63,
    "airQualityDescription": "Moderate"
   },
   "today": {
-   "date": "2026-12-31",
-   "high": 46,
-   "low": 30,
-   "precipChance": 0,
-   "summary": "Clear. Highs around 46 and lows around 30."
+   "date": "2027-01-01",
+   "high": 43,
+   "low": 31,
+   "precipChance": 2,
+   "summary": "Overcast. Highs around 43 and lows around 31."
   },
   "daily": [
    {
-    "date": "2026-12-31",
-    "high": 46,
-    "low": 30,
-    "precipChance": 0
-   },
-   {
     "date": "2027-01-01",
-    "high": 46,
-    "low": 39,
-    "precipChance": 1
+    "high": 43,
+    "low": 31,
+    "precipChance": 2
    },
    {
     "date": "2027-01-02",
-    "high": 44,
-    "low": 33,
-    "precipChance": 35
+    "high": 38,
+    "low": 34,
+    "precipChance": 43
    },
    {
     "date": "2027-01-03",
-    "high": 43,
+    "high": 41,
     "low": 31,
-    "precipChance": 1
+    "precipChance": 0
    },
    {
     "date": "2027-01-04",
-    "high": 41,
+    "high": 43,
     "low": 32,
     "precipChance": 0
    },
    {
     "date": "2027-01-05",
-    "high": 43,
+    "high": 46,
     "low": 36,
-    "precipChance": 1
+    "precipChance": 3
    },
    {
     "date": "2027-01-06",
     "high": 47,
-    "low": 41,
-    "precipChance": 17
+    "low": 38,
+    "precipChance": 21
+   },
+   {
+    "date": "2027-01-07",
+    "high": 51,
+    "low": 43,
+    "precipChance": 30
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 44,
-    "low": 33,
-    "precipChance": 35,
-    "summary": "Chance Rain And Snow. Highs around 44 and lows around 33.",
-    "wind": "6 mph",
+    "high": 38,
+    "low": 34,
+    "precipChance": 43,
+    "summary": "Light drizzle. Highs around 38 and lows around 34.",
+    "wind": "14 mph",
     "hourly": []
    },
    {
     "date": "2027-01-03",
     "day": "sun",
-    "high": 43,
+    "high": 41,
     "low": 31,
-    "precipChance": 1,
-    "summary": "Sunny. Highs around 43 and lows around 31.",
-    "wind": "10 mph",
+    "precipChance": 0,
+    "summary": "Clear skies. Highs around 41 and lows around 31.",
+    "wind": "16 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2027-01-01T01:00:48.593835Z",
+  "fetchedAt": "2027-01-01T05:52:53.718223Z",
   "location": "New York, NY"
  }
 }
