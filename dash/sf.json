@@ -1,6 +1,6 @@
 {
  "location": "San Francisco, CA",
- "eventsUpdatedAt": "2026-12-31T17:55:17.474977Z",
+ "eventsUpdatedAt": "2027-01-01T01:01:10.622969Z",
  "ranges": {
   "today": "2026-12-31",
   "sat": "2027-01-02",
@@ -192,13 +192,13 @@
  ],
  "weather": {
   "current": {
-   "temp": 51,
-   "feelsLike": 51,
+   "temp": 55,
+   "feelsLike": 55,
    "high": 57,
    "low": 45,
-   "description": "Light Rain",
-   "precipChance": 89,
-   "humidity": 100,
+   "description": "Mostly Cloudy",
+   "precipChance": 12,
+   "humidity": 76,
    "wind": "12 mph",
    "uvIndex": 3,
    "airQualityIndex": 52,
@@ -208,15 +208,15 @@
    "date": "2026-12-31",
    "high": 57,
    "low": 45,
-   "precipChance": 89,
-   "summary": "Light Rain. Highs around 57 and lows around 45."
+   "precipChance": 12,
+   "summary": "Mostly Cloudy. Highs around 57 and lows around 45."
   },
   "daily": [
    {
     "date": "2026-12-31",
     "high": 57,
     "low": 45,
-    "precipChance": 89
+    "precipChance": 12
    },
    {
     "date": "2027-01-01",
@@ -226,43 +226,43 @@
    },
    {
     "date": "2027-01-02",
-    "high": 57,
+    "high": 56,
     "low": 48,
-    "precipChance": 11
+    "precipChance": 17
    },
    {
     "date": "2027-01-03",
     "high": 59,
-    "low": 48,
-    "precipChance": 98
+    "low": 49,
+    "precipChance": 97
    },
    {
     "date": "2027-01-04",
-    "high": 57,
-    "low": 50,
-    "precipChance": 43
+    "high": 59,
+    "low": 52,
+    "precipChance": 66
    },
    {
     "date": "2027-01-05",
-    "high": 60,
-    "low": 52,
-    "precipChance": 76
+    "high": 61,
+    "low": 54,
+    "precipChance": 85
    },
    {
     "date": "2027-01-06",
     "high": 62,
     "low": 53,
-    "precipChance": 68
+    "precipChance": 76
    }
   ],
   "weekend": [
    {
     "date": "2027-01-02",
     "day": "sat",
-    "high": 57,
+    "high": 56,
     "low": 48,
-    "precipChance": 11,
-    "summary": "Sunny. Highs around 57 and lows around 48.",
+    "precipChance": 17,
+    "summary": "Sunny then Slight Chance Light Rain. Highs around 56 and lows around 48.",
     "wind": "9 mph",
     "hourly": []
    },
@@ -270,14 +270,14 @@
     "date": "2027-01-03",
     "day": "sun",
     "high": 59,
-    "low": 48,
-    "precipChance": 98,
-    "summary": "Rain. Highs around 59 and lows around 48.",
-    "wind": "10 mph",
+    "low": 49,
+    "precipChance": 97,
+    "summary": "Showers And Thunderstorms then Rain. Highs around 59 and lows around 49.",
+    "wind": "8 mph",
     "hourly": []
    }
   ],
-  "fetchedAt": "2026-12-31T17:53:38.605056Z",
+  "fetchedAt": "2027-01-01T01:00:28.347829Z",
   "location": "San Francisco, CA"
  }
 }
